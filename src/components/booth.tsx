@@ -79,7 +79,9 @@ function Deck({ id, mount, dict, snap, cues, ready }: {
 }) {
   const started = snap.index >= 0;
   const isLive = snap.liveDeck ? snap.liveDeck === id : id === "A";
-  const cue = cues[started ? snap.deckCue[id] : id === "A" ? 0 : 1];
+  // before the first song plays, show what is being loaded; before that, what is planned
+  const active = snap.deckCue.A >= 0 || snap.deckCue.B >= 0;
+  const cue = cues[active ? snap.deckCue[id] : id === "A" ? 0 : 1];
   const color = id === "A" ? "var(--color-a)" : "var(--color-b)";
   return (
     <div className="deck min-w-0" data-deck={id} data-live={isLive}>

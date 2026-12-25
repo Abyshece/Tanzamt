@@ -2,7 +2,7 @@
 // Drives the real UI in Chromium against a simulated YouTube player that runs 5x faster.
 // Checks the things a party would notice: silence, two songs at once, getting stuck.
 //
-// Run: npm run build && npx next start -p 3210 &   then   node tests/engine.mjs [playback|broken|wifi|iphone]
+// Run: npm run build && npx next start -p 3210 &   then   node tests/engine.mjs [playback|broken|start|wifi|iphone]
 import fs from "node:fs";
 import { createRequire } from "node:module";
 const { chromium } = createRequire(import.meta.url)("playwright");
@@ -12,7 +12,7 @@ const durations = JSON.parse(fs.readFileSync(new URL("../data/youtube-durations.
 
 const stub = `(() => {
   const SPEED = 5, DUR = ${JSON.stringify(durations)};
-  window.__bad = new Set(); window.__hang = new Set(); window.__decks = []; window.__blockAll = false;
+  window.__bad = new Set(); window.__hang = new Set(); window.__decks = []; window.__blockAll = !!window.__startBlocked;
   class Player {
     constructor(el, o) {
       this.o = o; this.vol = 100; this.m = false; this.st = -1; this.t = 0; this.at = 0; this.id = null;
@@ -43,10 +43,11 @@ const stub = `(() => {
 
 const scenarios = {};
 const browser = await chromium.launch();
-async function open({ ua, lang = "en" } = {}) {
+async function open({ ua, lang = "en", startBlocked = false } = {}) {
   const ctx = await browser.newContext({ viewport: { width: 1200, height: 900 }, ...(ua ? { userAgent: ua } : {}) });
   const page = await ctx.newPage();
   page.errors = [];
+  if (startBlocked) await page.addInitScript(() => (window.__startBlocked = true));
   page.on("pageerror", (e) => page.errors.push(e.message));
   await page.route("https://www.youtube.com/iframe_api", (r) => r.fulfill({ contentType: "text/javascript", body: stub }));
   await page.goto(`${BASE}/${lang}`);
@@ -163,6 +164,34 @@ scenarios.broken = async (check) => { // ---------- broken videos ----------
   check("keeps the music on while the next song hangs", (await silence(page, t1)) < 200, `${await silence(page, t1)} ms`);
   check("no script errors", !page.errors.length, page.errors.join("; "));
   await ctx.close();
+};
+
+scenarios.start = async (check) => { // ---------- the first songs of the set don't load ----------
+  const songs = JSON.parse(fs.readFileSync(new URL("../src/data/songs.json", import.meta.url), "utf8"));
+  const { ctx, page } = await open({ startBlocked: true });
+  const seen = () => page.evaluate(() => ({ id: window.__decks[0]?.id, title: document.querySelector('[data-deck="A"] .display.truncate')?.textContent }));
+  const titleOf = (id) => songs.find((s) => s.youtube.includes(id))?.title;
+  await page.waitForFunction(() => window.__decks?.[0]?.id);
+  const first = (await seen()).id;
+  await page.waitForFunction((id) => window.__decks[0].id !== id && document.querySelector('[data-deck="A"] .display.truncate'), first);
+  await page.evaluate(() => { window.__blockAll = false; });
+  await page.waitForFunction(() => Math.max(...(window.__log.at(-1)?.v ?? [0])) === 100, null, { timeout: 10000 });
+  const s = await seen();
+  check("starts with the first song that works", s.id !== first);
+  check("deck A names the song it really holds", s.title === titleOf(s.id), `${s.title} / ${titleOf(s.id)}`);
+  check("no script errors", !page.errors.length, page.errors.join("; "));
+  await ctx.close();
+  // and while still loading
+  const again = await open({ startBlocked: true });
+  await again.page.waitForFunction(() => window.__decks?.[0]?.id);
+  let wrong = 0, n = 0;
+  for (let i = 0; i < 12; i++) {
+    const r = await again.page.evaluate(() => new Promise((res) => requestAnimationFrame(() => requestAnimationFrame(() => res({ id: window.__decks[0].id, st: window.__decks[0].st, title: document.querySelector('[data-deck="A"] .display.truncate')?.textContent })))));
+    if (r.st === 3) { n++; if (r.title !== titleOf(r.id)) wrong++; }
+    await again.page.waitForTimeout(60);
+  }
+  check("also while it is still loading", n > 3 && wrong <= 1, `${wrong} of ${n} samples wrong`);
+  await again.ctx.close();
 };
 
 scenarios.wifi = async (check) => { // ---------- bad Wi-Fi ----------
