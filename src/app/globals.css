@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* Deck A is always coral, deck B is always sky blue. Those two colours are reserved
+   for "which deck is this", plus coral for the one primary action per screen. */
+@theme inline {
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+  --color-ground: #10131f;
+  --color-panel: #191d2d;
+  --color-raised: #232840;
+  --color-line: #323958;
+  --color-ink: #f1f2f8;
+  --color-mute: #a7adc8;
+  --color-a: #ff5a4e;
+  --color-b: #59c3ff;
+}
+
+html {
+  color-scheme: dark;
+  background: var(--color-ground);
+  color: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+:focus-visible {
+  outline: 3px solid var(--color-b);
+  outline-offset: 3px;
+}
+
+@utility display {
+  font-stretch: 66%;
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+
+/* One song as a line, with the part that gets played filled in. */
+.strip {
+  position: relative;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-raised);
+  overflow: hidden;
+}
+.strip > i {
+  position: absolute;
+  inset-block: 0;
+  border-radius: 3px;
+}
+
+/* Both YouTube players. Side by side from 768 px; on phones they share one cell and the
+   live one is on top, so the visible player never drops below YouTube's 200 px minimum. */
+.deck {
+  grid-area: 1 / 1;
+  transition: opacity 1.2s ease;
+}
+.deck-screen {
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+  width: 100%;
+  background: #05060b;
+}
+.deck-screen iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.deck[data-live="false"] {
+  opacity: 0;
+  z-index: 0;
+}
+.deck[data-live="true"] {
+  z-index: 1;
+}
+@media (min-width: 768px) {
+  .booth {
+    grid-template-columns: minmax(0, 1fr) 176px minmax(0, 1fr);
+  }
+  .deck[data-deck="A"] {
+    grid-area: 1 / 1;
+  }
+  .deck[data-deck="B"] {
+    grid-area: 1 / 3;
+  }
+  .mixer {
+    grid-area: 1 / 2;
+  }
+  .deck[data-live="false"] {
+    opacity: 0.55;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

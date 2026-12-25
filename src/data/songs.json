@@ -1,0 +1,12440 @@
+[
+ {
+  "id": "atemlos-durch-die-nacht-helene-fischer",
+  "title": "Atemlos durch die Nacht",
+  "artist": "Helene Fischer",
+  "lang": "de",
+  "genre": "schlager",
+  "year": 2013,
+  "energy": 8,
+  "tags": [
+   "ballermann",
+   "oktoberfest",
+   "apres-ski",
+   "hochzeit"
+  ],
+  "youtube": [
+   "haECT-SerHk"
+  ],
+  "trackSec": 220,
+  "videoSec": null,
+  "entry": 66,
+  "exit": 101,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 172,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 179,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 215,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 217,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 220,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 222,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 234,
+    "entry": 121,
+    "exit": 186,
+    "late": true
+   },
+   {
+    "len": 302,
+    "entry": 46,
+    "exit": 110
+   },
+   {
+    "len": 309,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 330,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 373,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 375,
+    "entry": 65,
+    "exit": 102
+   }
+  ]
+ },
+ {
+  "id": "verdammt-ich-lieb-dich-matthias-reim",
+  "title": "Verdammt, ich lieb' dich",
+  "artist": "Matthias Reim",
+  "lang": "de",
+  "genre": "schlager",
+  "year": 1990,
+  "energy": 7,
+  "tags": [
+   "ballermann"
+  ],
+  "youtube": [
+   "x6q0ciiqyG0"
+  ],
+  "trackSec": 220,
+  "videoSec": null,
+  "entry": 47,
+  "exit": 91,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 144,
+    "entry": 83,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 207,
+    "entry": 47,
+    "exit": 91
+   },
+   {
+    "len": 210,
+    "entry": 47,
+    "exit": 91
+   },
+   {
+    "len": 213,
+    "entry": 47,
+    "exit": 91
+   },
+   {
+    "len": 216,
+    "entry": 47,
+    "exit": 91
+   },
+   {
+    "len": 218,
+    "entry": 43,
+    "exit": 85
+   },
+   {
+    "len": 220,
+    "entry": 47,
+    "exit": 91
+   },
+   {
+    "len": 223,
+    "entry": 47,
+    "exit": 91
+   },
+   {
+    "len": 234,
+    "entry": 46,
+    "exit": 91
+   },
+   {
+    "len": 290,
+    "entry": 47,
+    "exit": 91
+   }
+  ]
+ },
+ {
+  "id": "cordula-grun-josh",
+  "title": "Cordula Grün",
+  "artist": "Josh.",
+  "lang": "de",
+  "genre": "ballermann",
+  "year": 2018,
+  "energy": 8,
+  "tags": [
+   "oktoberfest",
+   "apres-ski"
+  ],
+  "youtube": [
+   "uSbxCX2LVps"
+  ],
+  "trackSec": 214,
+  "videoSec": null,
+  "entry": 59,
+  "exit": 100,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 212,
+    "entry": 59,
+    "exit": 100
+   },
+   {
+    "len": 214,
+    "entry": 59,
+    "exit": 100
+   },
+   {
+    "len": 219,
+    "entry": 59,
+    "exit": 100
+   }
+  ]
+ },
+ {
+  "id": "moskau-dschinghis-khan",
+  "title": "Moskau",
+  "artist": "Dschinghis Khan",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1979,
+  "energy": 9,
+  "tags": [
+   "karneval",
+   "ballermann"
+  ],
+  "youtube": [
+   "EPdn9_h2dCY"
+  ],
+  "trackSec": 270,
+  "videoSec": null,
+  "entry": 75,
+  "exit": 140,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 221,
+    "entry": 74,
+    "exit": 139
+   },
+   {
+    "len": 268,
+    "entry": 75,
+    "exit": 140
+   },
+   {
+    "len": 270,
+    "entry": 75,
+    "exit": 140
+   },
+   {
+    "len": 272,
+    "entry": 75,
+    "exit": 140
+   },
+   {
+    "len": 354,
+    "entry": 72,
+    "exit": 112
+   },
+   {
+    "len": 359,
+    "entry": 119,
+    "exit": 157
+   },
+   {
+    "len": 361,
+    "entry": 75,
+    "exit": 140
+   },
+   {
+    "len": 456,
+    "entry": 43,
+    "exit": 99
+   }
+  ]
+ },
+ {
+  "id": "99-luftballons-nena",
+  "title": "99 Luftballons",
+  "artist": "Nena",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1983,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "hIIVK0NgK38",
+   "Fpu5a0Bl8eY"
+  ],
+  "trackSec": 231,
+  "videoSec": null,
+  "entry": 70,
+  "exit": 135,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 206,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 213,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 216,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 229,
+    "entry": 7,
+    "exit": 77
+   },
+   {
+    "len": 231,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 233,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 236,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 239,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 242,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 247,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 260,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 312,
+    "entry": 70,
+    "exit": 135
+   }
+  ]
+ },
+ {
+  "id": "der-kommissar-falco",
+  "title": "Der Kommissar",
+  "artist": "Falco",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1981,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "8-bgiiTxhzM",
+   "dPCu8mQZWqU"
+  ],
+  "trackSec": 228,
+  "videoSec": 228,
+  "entry": 66,
+  "exit": 130,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 189,
+    "entry": 42,
+    "exit": 117
+   },
+   {
+    "len": 225,
+    "entry": 66,
+    "exit": 129
+   },
+   {
+    "len": 228,
+    "entry": 66,
+    "exit": 130
+   },
+   {
+    "len": 231,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 233,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 235,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 360,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 365,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 387,
+    "entry": 65,
+    "exit": 129
+   }
+  ]
+ },
+ {
+  "id": "rock-me-amadeus-falco",
+  "title": "Rock Me Amadeus",
+  "artist": "Falco",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1985,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "eXs93KbBCgY"
+  ],
+  "trackSec": 202,
+  "videoSec": null,
+  "entry": 42,
+  "exit": 106,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 192,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 195,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 199,
+    "entry": 42,
+    "exit": 105
+   },
+   {
+    "len": 202,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 225,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 227,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 245,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 247,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 249,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 292,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 349,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 373,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 427,
+    "entry": 42,
+    "exit": 106
+   },
+   {
+    "len": 504,
+    "entry": 42,
+    "exit": 106
+   }
+  ]
+ },
+ {
+  "id": "major-tom-peter-schilling",
+  "title": "Major Tom (Völlig losgelöst)",
+  "artist": "Peter Schilling",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1983,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "wO0A0XcWy88"
+  ],
+  "trackSec": 246,
+  "videoSec": 246,
+  "entry": 75,
+  "exit": 110,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 202,
+    "entry": 75,
+    "exit": 110
+   },
+   {
+    "len": 216,
+    "entry": 75,
+    "exit": 110
+   },
+   {
+    "len": 240,
+    "entry": 75,
+    "exit": 110
+   },
+   {
+    "len": 243,
+    "entry": 75,
+    "exit": 110
+   },
+   {
+    "len": 246,
+    "entry": 75,
+    "exit": 110
+   },
+   {
+    "len": 264,
+    "entry": 75,
+    "exit": 138
+   },
+   {
+    "len": 274,
+    "entry": 75,
+    "exit": 138
+   },
+   {
+    "len": 286,
+    "entry": 75,
+    "exit": 110
+   },
+   {
+    "len": 290,
+    "entry": 87,
+    "exit": 171
+   },
+   {
+    "len": 298,
+    "entry": 75,
+    "exit": 138
+   },
+   {
+    "len": 300,
+    "entry": 76,
+    "exit": 138
+   },
+   {
+    "len": 302,
+    "entry": 75,
+    "exit": 110
+   },
+   {
+    "len": 488,
+    "entry": 75,
+    "exit": 110
+   }
+  ]
+ },
+ {
+  "id": "bruttosozialprodukt-geier-sturzflug",
+  "title": "Bruttosozialprodukt",
+  "artist": "Geier Sturzflug",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1983,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "RUdyqJuJOAs"
+  ],
+  "trackSec": 182,
+  "videoSec": null,
+  "entry": 14,
+  "exit": 54,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 124,
+    "entry": 14,
+    "exit": 66
+   },
+   {
+    "len": 175,
+    "entry": 14,
+    "exit": 54
+   },
+   {
+    "len": 180,
+    "entry": 14,
+    "exit": 54
+   },
+   {
+    "len": 182,
+    "entry": 14,
+    "exit": 54
+   },
+   {
+    "len": 184,
+    "entry": 14,
+    "exit": 54
+   },
+   {
+    "len": 186,
+    "entry": 17,
+    "exit": 55
+   },
+   {
+    "len": 188,
+    "entry": 14,
+    "exit": 54
+   },
+   {
+    "len": 194,
+    "entry": 14,
+    "exit": 54
+   }
+  ]
+ },
+ {
+  "id": "roller-apache-207",
+  "title": "Roller",
+  "artist": "Apache 207",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2019,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "Fo3DAhiNKQo"
+  ],
+  "trackSec": 157,
+  "videoSec": null,
+  "entry": 51,
+  "exit": 86,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 110,
+    "entry": 51,
+    "exit": 86,
+    "late": true
+   },
+   {
+    "len": 157,
+    "entry": 51,
+    "exit": 86
+   },
+   {
+    "len": 159,
+    "entry": 51,
+    "exit": 86
+   },
+   {
+    "len": 161,
+    "entry": 51,
+    "exit": 117
+   },
+   {
+    "len": 177,
+    "entry": 51,
+    "exit": 117
+   }
+  ]
+ },
+ {
+  "id": "was-du-liebe-nennst-bausa",
+  "title": "Was du Liebe nennst",
+  "artist": "Bausa",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2017,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "TSkVVVBS9k8"
+  ],
+  "trackSec": 204,
+  "videoSec": null,
+  "entry": 15,
+  "exit": 94,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 164,
+    "entry": 15,
+    "exit": 94
+   },
+   {
+    "len": 199,
+    "entry": 15,
+    "exit": 94
+   },
+   {
+    "len": 204,
+    "entry": 15,
+    "exit": 94
+   },
+   {
+    "len": 226,
+    "entry": 15,
+    "exit": 94
+   },
+   {
+    "len": 236,
+    "entry": 40,
+    "exit": 119
+   }
+  ]
+ },
+ {
+  "id": "neymar-capital-bra",
+  "title": "Neymar",
+  "artist": "Capital Bra & Ufo361",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2018,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "csA3Ie-VIbs"
+  ],
+  "trackSec": 289,
+  "videoSec": 289,
+  "entry": 15,
+  "exit": 63,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 219,
+    "entry": 67,
+    "exit": 102
+   },
+   {
+    "len": 264,
+    "entry": 15,
+    "exit": 63
+   },
+   {
+    "len": 289,
+    "entry": 15,
+    "exit": 63
+   }
+  ]
+ },
+ {
+  "id": "die-da-die-fantastischen-vier",
+  "title": "Die Da!?!",
+  "artist": "Die Fantastischen Vier",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 1992,
+  "energy": 7,
+  "tags": [
+   "ndw"
+  ],
+  "youtube": [
+   "VUosAGDM8Sg"
+  ],
+  "trackSec": 217,
+  "videoSec": 219,
+  "entry": 72,
+  "exit": 136,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 215,
+    "entry": 72,
+    "exit": 136
+   },
+   {
+    "len": 217,
+    "entry": 72,
+    "exit": 136
+   },
+   {
+    "len": 223,
+    "entry": 61,
+    "exit": 123
+   },
+   {
+    "len": 251,
+    "entry": 72,
+    "exit": 136
+   },
+   {
+    "len": 265,
+    "entry": 72,
+    "exit": 136
+   }
+  ]
+ },
+ {
+  "id": "alles-neu-peter-fox",
+  "title": "Alles neu",
+  "artist": "Peter Fox",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2008,
+  "energy": 8,
+  "tags": [
+   "deutschrap"
+  ],
+  "youtube": [
+   "qdtLCfEcPL4"
+  ],
+  "trackSec": 258,
+  "videoSec": null,
+  "entry": 61,
+  "exit": 99,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 239,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 245,
+    "entry": 61,
+    "exit": 105
+   },
+   {
+    "len": 250,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 252,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 254,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 258,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 261,
+    "entry": 61,
+    "exit": 105
+   },
+   {
+    "len": 264,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 267,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 271,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 333,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 349,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 354,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 418,
+    "entry": 61,
+    "exit": 105
+   }
+  ]
+ },
+ {
+  "id": "je-ne-parle-pas-francais-namika",
+  "title": "Je ne parle pas français",
+  "artist": "Namika",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2018,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "Cz1rJtlGHVs"
+  ],
+  "trackSec": 181,
+  "videoSec": 246,
+  "entry": 36,
+  "exit": 98,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 181,
+    "entry": 36,
+    "exit": 98
+   },
+   {
+    "len": 183,
+    "entry": 36,
+    "exit": 98
+   },
+   {
+    "len": 185,
+    "entry": 33,
+    "exit": 95
+   },
+   {
+    "len": 190,
+    "entry": 36,
+    "exit": 98
+   },
+   {
+    "len": 220,
+    "entry": 36,
+    "exit": 98
+   },
+   {
+    "len": 222,
+    "entry": 36,
+    "exit": 98
+   },
+   {
+    "len": 238,
+    "entry": 36,
+    "exit": 98
+   }
+  ]
+ },
+ {
+  "id": "das-boot-u96",
+  "title": "Das Boot",
+  "artist": "U96",
+  "lang": "de",
+  "genre": "edm",
+  "year": 1991,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "YVxXbTk-zsQ"
+  ],
+  "trackSec": 208,
+  "videoSec": 208,
+  "entry": 23,
+  "exit": 65,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 117,
+    "entry": 23,
+    "exit": 65
+   },
+   {
+    "len": 208,
+    "entry": 23,
+    "exit": 65
+   },
+   {
+    "len": 212,
+    "entry": 23,
+    "exit": 88
+   },
+   {
+    "len": 227,
+    "entry": 23,
+    "exit": 65
+   },
+   {
+    "len": 277,
+    "entry": 23,
+    "exit": 65
+   },
+   {
+    "len": 309,
+    "entry": 21,
+    "exit": 86
+   },
+   {
+    "len": 312,
+    "entry": 20,
+    "exit": 85
+   },
+   {
+    "len": 314,
+    "entry": 23,
+    "exit": 65
+   },
+   {
+    "len": 316,
+    "entry": 23,
+    "exit": 65
+   },
+   {
+    "len": 318,
+    "entry": 23,
+    "exit": 65
+   }
+  ]
+ },
+ {
+  "id": "shut-up-and-dance-walk-the-moon",
+  "title": "Shut Up and Dance",
+  "artist": "Walk the Moon",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2014,
+  "energy": 8,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "6JCLY0Rlx6Q"
+  ],
+  "trackSec": 199,
+  "videoSec": null,
+  "entry": 40,
+  "exit": 108,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 194,
+    "entry": 40,
+    "exit": 108
+   },
+   {
+    "len": 197,
+    "entry": 41,
+    "exit": 108
+   },
+   {
+    "len": 199,
+    "entry": 40,
+    "exit": 108
+   },
+   {
+    "len": 201,
+    "entry": 40,
+    "exit": 108
+   },
+   {
+    "len": 221,
+    "entry": 40,
+    "exit": 108
+   },
+   {
+    "len": 246,
+    "entry": 19,
+    "exit": 84
+   }
+  ]
+ },
+ {
+  "id": "levitating-dua-lipa",
+  "title": "Levitating",
+  "artist": "Dua Lipa",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2020,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "TUVcZfQe-Kw"
+  ],
+  "trackSec": 204,
+  "videoSec": null,
+  "entry": 27,
+  "exit": 93,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 201,
+    "entry": 27,
+    "exit": 93
+   },
+   {
+    "len": 204,
+    "entry": 27,
+    "exit": 93
+   },
+   {
+    "len": 221,
+    "entry": 27,
+    "exit": 93
+   },
+   {
+    "len": 230,
+    "entry": 22,
+    "exit": 85
+   },
+   {
+    "len": 258,
+    "entry": 27,
+    "exit": 62
+   },
+   {
+    "len": 265,
+    "entry": 62,
+    "exit": 127
+   }
+  ]
+ },
+ {
+  "id": "don-t-start-now-dua-lipa",
+  "title": "Don't Start Now",
+  "artist": "Dua Lipa",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2019,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "oygrmJFKYZY"
+  ],
+  "trackSec": 183,
+  "videoSec": null,
+  "entry": 28,
+  "exit": 63,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 179,
+    "entry": 22,
+    "exit": 62
+   },
+   {
+    "len": 181,
+    "entry": 23,
+    "exit": 64
+   },
+   {
+    "len": 183,
+    "entry": 28,
+    "exit": 63
+   },
+   {
+    "len": 187,
+    "entry": 23,
+    "exit": 63
+   },
+   {
+    "len": 189,
+    "entry": 23,
+    "exit": 64
+   },
+   {
+    "len": 200,
+    "entry": 23,
+    "exit": 64
+   },
+   {
+    "len": 216,
+    "entry": 23,
+    "exit": 64
+   }
+  ]
+ },
+ {
+  "id": "blinding-lights-the-weeknd",
+  "title": "Blinding Lights",
+  "artist": "The Weeknd",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2019,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "4NRXx6U8ABQ"
+  ],
+  "trackSec": 263,
+  "videoSec": 263,
+  "entry": 76,
+  "exit": 140,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 110,
+    "entry": 53,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 170,
+    "entry": 53,
+    "exit": 117
+   },
+   {
+    "len": 200,
+    "entry": 53,
+    "exit": 96
+   },
+   {
+    "len": 202,
+    "entry": 53,
+    "exit": 117
+   },
+   {
+    "len": 204,
+    "entry": 53,
+    "exit": 136
+   },
+   {
+    "len": 216,
+    "entry": 53,
+    "exit": 117
+   },
+   {
+    "len": 254,
+    "entry": 104,
+    "exit": 168
+   },
+   {
+    "len": 261,
+    "entry": 36,
+    "exit": 100
+   },
+   {
+    "len": 263,
+    "entry": 76,
+    "exit": 140
+   },
+   {
+    "len": 280,
+    "entry": 53,
+    "exit": 118
+   }
+  ]
+ },
+ {
+  "id": "as-it-was-harry-styles",
+  "title": "As It Was",
+  "artist": "Harry Styles",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2022,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "H5v3kku4y6Q"
+  ],
+  "trackSec": 167,
+  "videoSec": null,
+  "entry": 36,
+  "exit": 99,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 164,
+    "entry": 34,
+    "exit": 70
+   },
+   {
+    "len": 167,
+    "entry": 36,
+    "exit": 99
+   },
+   {
+    "len": 170,
+    "entry": 35,
+    "exit": 71
+   },
+   {
+    "len": 185,
+    "entry": 34,
+    "exit": 71
+   },
+   {
+    "len": 235,
+    "entry": 37,
+    "exit": 99
+   },
+   {
+    "len": 261,
+    "entry": 37,
+    "exit": 99
+   },
+   {
+    "len": 444,
+    "entry": 37,
+    "exit": 99
+   }
+  ]
+ },
+ {
+  "id": "watermelon-sugar-harry-styles",
+  "title": "Watermelon Sugar",
+  "artist": "Harry Styles",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2019,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "7-x3uD5z1bQ",
+   "E07s5ZYygMg"
+  ],
+  "trackSec": 174,
+  "videoSec": 174,
+  "entry": 60,
+  "exit": 126,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 174,
+    "entry": 60,
+    "exit": 126
+   }
+  ]
+ },
+ {
+  "id": "shake-it-off-taylor-swift",
+  "title": "Shake It Off",
+  "artist": "Taylor Swift",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2014,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "nfWlot6h_JM"
+  ],
+  "trackSec": 242,
+  "videoSec": 242,
+  "entry": 88,
+  "exit": 140,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 215,
+    "entry": 88,
+    "exit": 139
+   },
+   {
+    "len": 219,
+    "entry": 88,
+    "exit": 140
+   },
+   {
+    "len": 223,
+    "entry": 88,
+    "exit": 140
+   },
+   {
+    "len": 225,
+    "entry": 88,
+    "exit": 140
+   },
+   {
+    "len": 231,
+    "entry": 88,
+    "exit": 140
+   },
+   {
+    "len": 241,
+    "entry": 88,
+    "exit": 140
+   }
+  ]
+ },
+ {
+  "id": "can-t-stop-the-feeling-justin-timberlake",
+  "title": "Can't Stop the Feeling!",
+  "artist": "Justin Timberlake",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2016,
+  "energy": 8,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "ru0K8uYEZWw"
+  ],
+  "trackSec": 286,
+  "videoSec": 286,
+  "entry": 26,
+  "exit": 86,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 103,
+    "entry": 29,
+    "exit": 87
+   },
+   {
+    "len": 144,
+    "entry": 29,
+    "exit": 87
+   },
+   {
+    "len": 203,
+    "entry": 29,
+    "exit": 87
+   },
+   {
+    "len": 222,
+    "entry": 29,
+    "exit": 87
+   },
+   {
+    "len": 236,
+    "entry": 26,
+    "exit": 86
+   },
+   {
+    "len": 238,
+    "entry": 29,
+    "exit": 87
+   },
+   {
+    "len": 240,
+    "entry": 27,
+    "exit": 87
+   },
+   {
+    "len": 259,
+    "entry": 26,
+    "exit": 87
+   },
+   {
+    "len": 267,
+    "entry": 28,
+    "exit": 86
+   },
+   {
+    "len": 286,
+    "entry": 26,
+    "exit": 86
+   },
+   {
+    "len": 472,
+    "entry": 29,
+    "exit": 87
+   }
+  ]
+ },
+ {
+  "id": "happy-pharrell-williams",
+  "title": "Happy",
+  "artist": "Pharrell Williams",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2013,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "ZbZSe6N_BXs"
+  ],
+  "trackSec": 241,
+  "videoSec": 241,
+  "entry": 30,
+  "exit": 115,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 230,
+    "entry": 25,
+    "exit": 90
+   },
+   {
+    "len": 233,
+    "entry": 25,
+    "exit": 90
+   },
+   {
+    "len": 235,
+    "entry": 25,
+    "exit": 92
+   },
+   {
+    "len": 238,
+    "entry": 25,
+    "exit": 110
+   },
+   {
+    "len": 241,
+    "entry": 30,
+    "exit": 115
+   },
+   {
+    "len": 246,
+    "entry": 38,
+    "exit": 122
+   },
+   {
+    "len": 364,
+    "entry": 24,
+    "exit": 98
+   }
+  ]
+ },
+ {
+  "id": "firework-katy-perry",
+  "title": "Firework",
+  "artist": "Katy Perry",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2010,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "QGJuMBdaqIw"
+  ],
+  "trackSec": 233,
+  "videoSec": 233,
+  "entry": 37,
+  "exit": 87,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 143,
+    "entry": 37,
+    "exit": 87
+   },
+   {
+    "len": 224,
+    "entry": 28,
+    "exit": 66
+   },
+   {
+    "len": 226,
+    "entry": 37,
+    "exit": 87
+   },
+   {
+    "len": 228,
+    "entry": 37,
+    "exit": 87
+   },
+   {
+    "len": 233,
+    "entry": 37,
+    "exit": 87
+   },
+   {
+    "len": 238,
+    "entry": 43,
+    "exit": 93
+   },
+   {
+    "len": 269,
+    "entry": 37,
+    "exit": 87
+   }
+  ]
+ },
+ {
+  "id": "dynamite-bts",
+  "title": "Dynamite",
+  "artist": "BTS",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2020,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "0rUO0pxJKdw",
+   "2bfxLPBakzg",
+   "7O4FqXvBgeo",
+   "BflFNMl_UWY",
+   "bqv8_7Parj4",
+   "BV2FdDmGiW0",
+   "fgk2KxK4iAo",
+   "gdZLi9oWNZg",
+   "gzJBaC9P2Eg",
+   "HBlpq7H7VIw",
+   "nQEnj84irFc",
+   "NvK9APEhcdk",
+   "SIsm0N18AIc",
+   "u9FjPUjqirY",
+   "WRoZgfjzGNQ"
+  ],
+  "trackSec": 199,
+  "videoSec": 199,
+  "entry": 25,
+  "exit": 60,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 197,
+    "entry": 25,
+    "exit": 60
+   },
+   {
+    "len": 199,
+    "entry": 25,
+    "exit": 60
+   },
+   {
+    "len": 201,
+    "entry": 24,
+    "exit": 60
+   },
+   {
+    "len": 207,
+    "entry": 25,
+    "exit": 60
+   },
+   {
+    "len": 216,
+    "entry": 25,
+    "exit": 60
+   },
+   {
+    "len": 219,
+    "entry": 38,
+    "exit": 74
+   },
+   {
+    "len": 223,
+    "entry": 23,
+    "exit": 84
+   }
+  ]
+ },
+ {
+  "id": "bad-romance-lady-gaga",
+  "title": "Bad Romance",
+  "artist": "Lady Gaga",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2009,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "qrO4YZeyl0I"
+  ],
+  "trackSec": 308,
+  "videoSec": 308,
+  "entry": 12,
+  "exit": 48,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 239,
+    "entry": 8,
+    "exit": 87
+   },
+   {
+    "len": 241,
+    "entry": 9,
+    "exit": 74
+   },
+   {
+    "len": 259,
+    "entry": 39,
+    "exit": 99
+   },
+   {
+    "len": 261,
+    "entry": 56,
+    "exit": 115
+   },
+   {
+    "len": 263,
+    "entry": 41,
+    "exit": 98
+   },
+   {
+    "len": 287,
+    "entry": 56,
+    "exit": 115
+   },
+   {
+    "len": 292,
+    "entry": 56,
+    "exit": 115
+   },
+   {
+    "len": 294,
+    "entry": 56,
+    "exit": 115
+   },
+   {
+    "len": 296,
+    "entry": 56,
+    "exit": 115
+   },
+   {
+    "len": 308,
+    "entry": 12,
+    "exit": 48
+   },
+   {
+    "len": 361,
+    "entry": 53,
+    "exit": 116
+   }
+  ]
+ },
+ {
+  "id": "poker-face-lady-gaga",
+  "title": "Poker Face",
+  "artist": "Lady Gaga",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2008,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "bESGLojNYSo"
+  ],
+  "trackSec": 214,
+  "videoSec": 214,
+  "entry": 39,
+  "exit": 82,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 214,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 216,
+    "entry": 39,
+    "exit": 83
+   },
+   {
+    "len": 221,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 230,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 237,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 239,
+    "entry": 40,
+    "exit": 83
+   },
+   {
+    "len": 242,
+    "entry": 43,
+    "exit": 85
+   },
+   {
+    "len": 250,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 259,
+    "entry": 42,
+    "exit": 89
+   },
+   {
+    "len": 301,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 390,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 470,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 484,
+    "entry": 39,
+    "exit": 82
+   },
+   {
+    "len": 493,
+    "entry": 39,
+    "exit": 82
+   }
+  ]
+ },
+ {
+  "id": "party-in-the-u-s-a-miley-cyrus",
+  "title": "Party in the U.S.A.",
+  "artist": "Miley Cyrus",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2009,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "M11SvDtPBhA"
+  ],
+  "trackSec": 207,
+  "videoSec": 207,
+  "entry": 30,
+  "exit": 72,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 60,
+    "entry": 29,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 109,
+    "entry": 29,
+    "exit": 71
+   },
+   {
+    "len": 148,
+    "entry": 29,
+    "exit": 71
+   },
+   {
+    "len": 198,
+    "entry": 29,
+    "exit": 71
+   },
+   {
+    "len": 202,
+    "entry": 29,
+    "exit": 71
+   },
+   {
+    "len": 205,
+    "entry": 29,
+    "exit": 71
+   },
+   {
+    "len": 207,
+    "entry": 30,
+    "exit": 72
+   },
+   {
+    "len": 210,
+    "entry": 29,
+    "exit": 71
+   }
+  ]
+ },
+ {
+  "id": "espresso-sabrina-carpenter",
+  "title": "Espresso",
+  "artist": "Sabrina Carpenter",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2024,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "eVli-tstM5E"
+  ],
+  "trackSec": 201,
+  "videoSec": 201,
+  "entry": 8,
+  "exit": 89,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 175,
+    "entry": 8,
+    "exit": 90
+   },
+   {
+    "len": 201,
+    "entry": 8,
+    "exit": 89
+   },
+   {
+    "len": 255,
+    "entry": 8,
+    "exit": 89
+   },
+   {
+    "len": 296,
+    "entry": 54,
+    "exit": 136
+   }
+  ]
+ },
+ {
+  "id": "dance-monkey-tones-and-i",
+  "title": "Dance Monkey",
+  "artist": "Tones and I",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2019,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "q0hyYWKXF0Q"
+  ],
+  "trackSec": 236,
+  "videoSec": 236,
+  "entry": 38,
+  "exit": 84,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 209,
+    "entry": 23,
+    "exit": 69
+   },
+   {
+    "len": 221,
+    "entry": 23,
+    "exit": 69
+   },
+   {
+    "len": 237,
+    "entry": 38,
+    "exit": 84
+   },
+   {
+    "len": 246,
+    "entry": 23,
+    "exit": 69
+   }
+  ]
+ },
+ {
+  "id": "sugar-maroon-5",
+  "title": "Sugar",
+  "artist": "Maroon 5",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2015,
+  "energy": 7,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "09R8_2nJtjg"
+  ],
+  "trackSec": 301,
+  "videoSec": 301,
+  "entry": 58,
+  "exit": 108,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 232,
+    "entry": 22,
+    "exit": 73
+   },
+   {
+    "len": 234,
+    "entry": 23,
+    "exit": 72
+   },
+   {
+    "len": 236,
+    "entry": 23,
+    "exit": 72
+   },
+   {
+    "len": 240,
+    "entry": 24,
+    "exit": 74
+   },
+   {
+    "len": 264,
+    "entry": 23,
+    "exit": 72
+   },
+   {
+    "len": 301,
+    "entry": 58,
+    "exit": 108
+   },
+   {
+    "len": 343,
+    "entry": 23,
+    "exit": 72
+   }
+  ]
+ },
+ {
+  "id": "moves-like-jagger-maroon-5",
+  "title": "Moves Like Jagger",
+  "artist": "Maroon 5",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2011,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "iEPTlhBmwRg"
+  ],
+  "trackSec": 279,
+  "videoSec": 279,
+  "entry": 103,
+  "exit": 166,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 183,
+    "entry": 65,
+    "exit": 128
+   },
+   {
+    "len": 189,
+    "entry": 43,
+    "exit": 106
+   },
+   {
+    "len": 201,
+    "entry": 43,
+    "exit": 106
+   },
+   {
+    "len": 203,
+    "entry": 43,
+    "exit": 106
+   },
+   {
+    "len": 205,
+    "entry": 42,
+    "exit": 105
+   },
+   {
+    "len": 214,
+    "entry": 43,
+    "exit": 106
+   },
+   {
+    "len": 224,
+    "entry": 43,
+    "exit": 106
+   },
+   {
+    "len": 226,
+    "entry": 65,
+    "exit": 128
+   },
+   {
+    "len": 279,
+    "entry": 103,
+    "exit": 166
+   },
+   {
+    "len": 300,
+    "entry": 43,
+    "exit": 106
+   },
+   {
+    "len": 450,
+    "entry": 41,
+    "exit": 105
+   }
+  ]
+ },
+ {
+  "id": "counting-stars-onerepublic",
+  "title": "Counting Stars",
+  "artist": "OneRepublic",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2013,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "hT_nvWreIhg"
+  ],
+  "trackSec": 283,
+  "videoSec": 283,
+  "entry": 61,
+  "exit": 112,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 231,
+    "entry": 45,
+    "exit": 112
+   },
+   {
+    "len": 253,
+    "entry": 60,
+    "exit": 111
+   },
+   {
+    "len": 257,
+    "entry": 45,
+    "exit": 107
+   },
+   {
+    "len": 259,
+    "entry": 45,
+    "exit": 107
+   },
+   {
+    "len": 283,
+    "entry": 61,
+    "exit": 112
+   },
+   {
+    "len": 374,
+    "entry": 45,
+    "exit": 107
+   },
+   {
+    "len": 493,
+    "entry": 45,
+    "exit": 112
+   }
+  ]
+ },
+ {
+  "id": "i-gotta-feeling-the-black-eyed-peas",
+  "title": "I Gotta Feeling",
+  "artist": "The Black Eyed Peas",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2009,
+  "energy": 9,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "uSD4vsh1zDA"
+  ],
+  "trackSec": 291,
+  "videoSec": 291,
+  "entry": 34,
+  "exit": 109,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 119,
+    "entry": 32,
+    "exit": 91
+   },
+   {
+    "len": 177,
+    "entry": 32,
+    "exit": 91
+   },
+   {
+    "len": 185,
+    "entry": 32,
+    "exit": 91
+   },
+   {
+    "len": 245,
+    "entry": 17,
+    "exit": 61
+   },
+   {
+    "len": 247,
+    "entry": 32,
+    "exit": 91
+   },
+   {
+    "len": 268,
+    "entry": 32,
+    "exit": 91
+   },
+   {
+    "len": 289,
+    "entry": 32,
+    "exit": 91
+   },
+   {
+    "len": 292,
+    "entry": 33,
+    "exit": 107
+   }
+  ]
+ },
+ {
+  "id": "treasure-bruno-mars",
+  "title": "Treasure",
+  "artist": "Bruno Mars",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2013,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "nPvuNsRccVw"
+  ],
+  "trackSec": 191,
+  "videoSec": 191,
+  "entry": 26,
+  "exit": 67,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 176,
+    "entry": 20,
+    "exit": 61
+   },
+   {
+    "len": 179,
+    "entry": 22,
+    "exit": 64
+   },
+   {
+    "len": 191,
+    "entry": 26,
+    "exit": 67
+   }
+  ]
+ },
+ {
+  "id": "24k-magic-bruno-mars",
+  "title": "24K Magic",
+  "artist": "Bruno Mars",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2016,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "UqyT8IEBkvY"
+  ],
+  "trackSec": 227,
+  "videoSec": 227,
+  "entry": 27,
+  "exit": 98,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 102,
+    "entry": 27,
+    "exit": null
+   },
+   {
+    "len": 196,
+    "entry": 27,
+    "exit": 97
+   },
+   {
+    "len": 200,
+    "entry": 27,
+    "exit": 97
+   },
+   {
+    "len": 220,
+    "entry": 27,
+    "exit": 97
+   },
+   {
+    "len": 226,
+    "entry": 27,
+    "exit": 97
+   },
+   {
+    "len": 228,
+    "entry": 23,
+    "exit": 98
+   },
+   {
+    "len": 230,
+    "entry": 28,
+    "exit": 97
+   },
+   {
+    "len": 261,
+    "entry": 28,
+    "exit": 97
+   }
+  ]
+ },
+ {
+  "id": "apt-rose",
+  "title": "APT.",
+  "artist": "ROSÉ & Bruno Mars",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2024,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "ekr2nIex040"
+  ],
+  "trackSec": 174,
+  "videoSec": 173,
+  "entry": 9,
+  "exit": 58,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 164,
+    "entry": 10,
+    "exit": 59
+   },
+   {
+    "len": 169,
+    "entry": 10,
+    "exit": 59
+   },
+   {
+    "len": 174,
+    "entry": 9,
+    "exit": 58
+   },
+   {
+    "len": 180,
+    "entry": 9,
+    "exit": 59
+   },
+   {
+    "len": 201,
+    "entry": 10,
+    "exit": 59
+   },
+   {
+    "len": 234,
+    "entry": 10,
+    "exit": 59
+   },
+   {
+    "len": 250,
+    "entry": 10,
+    "exit": 59
+   },
+   {
+    "len": 293,
+    "entry": 10,
+    "exit": 59
+   }
+  ]
+ },
+ {
+  "id": "cake-by-the-ocean-dnce",
+  "title": "Cake by the Ocean",
+  "artist": "DNCE",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2015,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "M4T_k33CI1M",
+   "vWaRiD5ym74"
+  ],
+  "trackSec": 219,
+  "videoSec": 219,
+  "entry": 23,
+  "exit": 74,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 215,
+    "entry": 23,
+    "exit": 75
+   },
+   {
+    "len": 217,
+    "entry": 23,
+    "exit": 74
+   },
+   {
+    "len": 219,
+    "entry": 23,
+    "exit": 74
+   },
+   {
+    "len": 221,
+    "entry": 23,
+    "exit": 75
+   },
+   {
+    "len": 235,
+    "entry": 31,
+    "exit": 83
+   },
+   {
+    "len": 257,
+    "entry": 59,
+    "exit": 110
+   },
+   {
+    "len": 292,
+    "entry": 23,
+    "exit": 75
+   }
+  ]
+ },
+ {
+  "id": "hips-don-t-lie-shakira",
+  "title": "Hips Don't Lie",
+  "artist": "Shakira",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2006,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "DUT5rEU6pqM"
+  ],
+  "trackSec": 218,
+  "videoSec": 218,
+  "entry": 56,
+  "exit": 97,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 215,
+    "entry": 74,
+    "exit": 145
+   },
+   {
+    "len": 218,
+    "entry": 56,
+    "exit": 97
+   },
+   {
+    "len": 221,
+    "entry": 57,
+    "exit": 98
+   },
+   {
+    "len": 223,
+    "entry": 58,
+    "exit": 98
+   },
+   {
+    "len": 230,
+    "entry": 57,
+    "exit": 97
+   },
+   {
+    "len": 414,
+    "entry": 57,
+    "exit": 97
+   }
+  ]
+ },
+ {
+  "id": "waka-waka-shakira",
+  "title": "Waka Waka (This Time for Africa)",
+  "artist": "Shakira",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2010,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "pRpeEdMmmQ0"
+  ],
+  "trackSec": 211,
+  "videoSec": 211,
+  "entry": 47,
+  "exit": 120,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 151,
+    "entry": 59,
+    "exit": 132
+   },
+   {
+    "len": 184,
+    "entry": 50,
+    "exit": 114
+   },
+   {
+    "len": 192,
+    "entry": 44,
+    "exit": 106
+   },
+   {
+    "len": 196,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 200,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 202,
+    "entry": 46,
+    "exit": 120
+   },
+   {
+    "len": 204,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 208,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 211,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 286,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 296,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 357,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 397,
+    "entry": 47,
+    "exit": 120
+   },
+   {
+    "len": 491,
+    "entry": 47,
+    "exit": 120
+   }
+  ]
+ },
+ {
+  "id": "rolling-in-the-deep-adele",
+  "title": "Rolling in the Deep",
+  "artist": "Adele",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2010,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "rYEDA3JcQqw"
+  ],
+  "trackSec": 234,
+  "videoSec": 234,
+  "entry": 55,
+  "exit": 117,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 170,
+    "entry": 52,
+    "exit": 132
+   },
+   {
+    "len": 205,
+    "entry": 52,
+    "exit": 132
+   },
+   {
+    "len": 215,
+    "entry": 52,
+    "exit": 132
+   },
+   {
+    "len": 218,
+    "entry": 52,
+    "exit": 132
+   },
+   {
+    "len": 223,
+    "entry": 51,
+    "exit": 114
+   },
+   {
+    "len": 228,
+    "entry": 55,
+    "exit": 117
+   },
+   {
+    "len": 233,
+    "entry": 55,
+    "exit": 121
+   },
+   {
+    "len": 244,
+    "entry": 52,
+    "exit": 132
+   },
+   {
+    "len": 290,
+    "entry": 56,
+    "exit": 119
+   },
+   {
+    "len": 311,
+    "entry": 52,
+    "exit": 132
+   }
+  ]
+ },
+ {
+  "id": "rock-dj-robbie-williams",
+  "title": "Rock DJ",
+  "artist": "Robbie Williams",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2000,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "BnO3nijfYmU"
+  ],
+  "trackSec": 257,
+  "videoSec": 257,
+  "entry": 36,
+  "exit": 99,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 254,
+    "entry": 37,
+    "exit": 102
+   },
+   {
+    "len": 256,
+    "entry": 36,
+    "exit": 99
+   },
+   {
+    "len": 259,
+    "entry": 37,
+    "exit": 103
+   },
+   {
+    "len": 261,
+    "entry": 37,
+    "exit": 103
+   },
+   {
+    "len": 266,
+    "entry": 37,
+    "exit": 99
+   },
+   {
+    "len": 322,
+    "entry": 37,
+    "exit": 103
+   },
+   {
+    "len": 338,
+    "entry": 50,
+    "exit": 89
+   },
+   {
+    "len": 376,
+    "entry": 37,
+    "exit": 103
+   }
+  ]
+ },
+ {
+  "id": "let-me-entertain-you-robbie-williams",
+  "title": "Let Me Entertain You",
+  "artist": "Robbie Williams",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1997,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "ymPu2PdLW3I"
+  ],
+  "trackSec": 262,
+  "videoSec": null,
+  "entry": 38,
+  "exit": 86,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 224,
+    "entry": 30,
+    "exit": 76
+   },
+   {
+    "len": 233,
+    "entry": 38,
+    "exit": 86
+   },
+   {
+    "len": 237,
+    "entry": 38,
+    "exit": 86
+   },
+   {
+    "len": 262,
+    "entry": 38,
+    "exit": 86
+   },
+   {
+    "len": 264,
+    "entry": 38,
+    "exit": 86
+   },
+   {
+    "len": 351,
+    "entry": 187,
+    "exit": 249,
+    "late": true
+   },
+   {
+    "len": 467,
+    "entry": 100,
+    "exit": 182
+   }
+  ]
+ },
+ {
+  "id": "in-da-club-50-cent",
+  "title": "In Da Club",
+  "artist": "50 Cent",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2003,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "5qm8PH4xAss"
+  ],
+  "trackSec": 248,
+  "videoSec": 248,
+  "entry": 57,
+  "exit": 120,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 164,
+    "entry": 14,
+    "exit": 77
+   },
+   {
+    "len": 193,
+    "entry": 14,
+    "exit": 77
+   },
+   {
+    "len": 197,
+    "entry": 15,
+    "exit": 77
+   },
+   {
+    "len": 220,
+    "entry": 14,
+    "exit": 77
+   },
+   {
+    "len": 222,
+    "entry": 14,
+    "exit": 77
+   },
+   {
+    "len": 226,
+    "entry": 14,
+    "exit": 77
+   },
+   {
+    "len": 242,
+    "entry": 14,
+    "exit": 77
+   },
+   {
+    "len": 248,
+    "entry": 57,
+    "exit": 120
+   }
+  ]
+ },
+ {
+  "id": "crazy-in-love-beyonce",
+  "title": "Crazy in Love",
+  "artist": "Beyoncé",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2003,
+  "energy": 8,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "ViwtNLUqkMY"
+  ],
+  "trackSec": 237,
+  "videoSec": 237,
+  "entry": 94,
+  "exit": 157,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 96,
+    "entry": 15,
+    "exit": 80
+   },
+   {
+    "len": 190,
+    "entry": 15,
+    "exit": 80
+   },
+   {
+    "len": 220,
+    "entry": 15,
+    "exit": 80
+   },
+   {
+    "len": 222,
+    "entry": 15,
+    "exit": 80
+   },
+   {
+    "len": 225,
+    "entry": 15,
+    "exit": 80
+   },
+   {
+    "len": 227,
+    "entry": 15,
+    "exit": 80
+   },
+   {
+    "len": 233,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 236,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 240,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 244,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 246,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 250,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 252,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 254,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 367,
+    "entry": 94,
+    "exit": 158
+   },
+   {
+    "len": 415,
+    "entry": 94,
+    "exit": 158
+   }
+  ]
+ },
+ {
+  "id": "yeah-usher",
+  "title": "Yeah!",
+  "artist": "Usher",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2004,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "GxBSyx85Kp8"
+  ],
+  "trackSec": 253,
+  "videoSec": 253,
+  "entry": 57,
+  "exit": 120,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 215,
+    "entry": 57,
+    "exit": 120
+   },
+   {
+    "len": 243,
+    "entry": 57,
+    "exit": 120
+   },
+   {
+    "len": 249,
+    "entry": 10,
+    "exit": 84
+   },
+   {
+    "len": 252,
+    "entry": 57,
+    "exit": 120
+   },
+   {
+    "len": 261,
+    "entry": 57,
+    "exit": 120
+   },
+   {
+    "len": 3005,
+    "entry": 57,
+    "exit": 120
+   }
+  ]
+ },
+ {
+  "id": "hey-ya-outkast",
+  "title": "Hey Ya!",
+  "artist": "OutKast",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2003,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "PWgvGjAhvIw"
+  ],
+  "trackSec": 304,
+  "videoSec": 304,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 235,
+    "entry": 34,
+    "exit": 69
+   },
+   {
+    "len": 240,
+    "entry": 38,
+    "exit": 101
+   }
+  ]
+ },
+ {
+  "id": "hot-in-herre-nelly",
+  "title": "Hot in Herre",
+  "artist": "Nelly",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2002,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "GeZZr_p6vB8"
+  ],
+  "trackSec": 245,
+  "videoSec": 245,
+  "entry": 65,
+  "exit": 129,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 213,
+    "entry": 50,
+    "exit": 113
+   },
+   {
+    "len": 216,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 225,
+    "entry": 58,
+    "exit": 122
+   },
+   {
+    "len": 228,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 232,
+    "entry": 66,
+    "exit": 149
+   },
+   {
+    "len": 234,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 238,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 245,
+    "entry": 65,
+    "exit": 129
+   },
+   {
+    "len": 297,
+    "entry": 65,
+    "exit": 129
+   }
+  ]
+ },
+ {
+  "id": "gold-digger-kanye-west",
+  "title": "Gold Digger",
+  "artist": "Kanye West",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2005,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "6vwNcNOTVzY"
+  ],
+  "trackSec": 221,
+  "videoSec": 221,
+  "entry": 20,
+  "exit": 82,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 170,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 175,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 180,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 193,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 198,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 202,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 208,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 210,
+    "entry": 16,
+    "exit": 79
+   },
+   {
+    "len": 213,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 221,
+    "entry": 20,
+    "exit": 82
+   },
+   {
+    "len": 252,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 293,
+    "entry": 15,
+    "exit": 79
+   },
+   {
+    "len": 317,
+    "entry": 16,
+    "exit": 80
+   }
+  ]
+ },
+ {
+  "id": "lose-yourself-eminem",
+  "title": "Lose Yourself",
+  "artist": "Eminem",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2002,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "_Yhyp-_hX2s"
+  ],
+  "trackSec": 323,
+  "videoSec": 323,
+  "entry": 98,
+  "exit": 162,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 240,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 248,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 253,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 260,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 296,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 299,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 315,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 317,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 320,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 322,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 327,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 332,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 338,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 361,
+    "entry": 98,
+    "exit": 162
+   },
+   {
+    "len": 434,
+    "entry": 98,
+    "exit": 162
+   }
+  ]
+ },
+ {
+  "id": "without-me-eminem",
+  "title": "Without Me",
+  "artist": "Eminem",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2002,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "YVkUvmDQ3HY"
+  ],
+  "trackSec": 298,
+  "videoSec": 298,
+  "entry": 90,
+  "exit": 169,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 138,
+    "entry": 30,
+    "exit": 93
+   },
+   {
+    "len": 181,
+    "entry": 30,
+    "exit": 93
+   },
+   {
+    "len": 219,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 235,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 251,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 259,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 286,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 290,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 292,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 294,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 298,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 301,
+    "entry": 90,
+    "exit": 169
+   },
+   {
+    "len": 408,
+    "entry": 90,
+    "exit": 169
+   }
+  ]
+ },
+ {
+  "id": "empire-state-of-mind-jay-z",
+  "title": "Empire State of Mind",
+  "artist": "Jay-Z",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2009,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "vk6014HuxcE",
+   "_ydMlTassYc"
+  ],
+  "trackSec": 282,
+  "videoSec": 282,
+  "entry": 55,
+  "exit": 119,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 100,
+    "entry": 54,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 180,
+    "entry": 54,
+    "exit": 118
+   },
+   {
+    "len": 277,
+    "entry": 54,
+    "exit": 119
+   },
+   {
+    "len": 281,
+    "entry": 55,
+    "exit": 119
+   },
+   {
+    "len": 299,
+    "entry": 54,
+    "exit": 118
+   },
+   {
+    "len": 1030,
+    "entry": 54,
+    "exit": 118
+   }
+  ]
+ },
+ {
+  "id": "humble-kendrick-lamar",
+  "title": "HUMBLE.",
+  "artist": "Kendrick Lamar",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2017,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "tvTRZJ-4EyI"
+  ],
+  "trackSec": 184,
+  "videoSec": 184,
+  "entry": 64,
+  "exit": 126,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 177,
+    "entry": 57,
+    "exit": 120
+   },
+   {
+    "len": 181,
+    "entry": 57,
+    "exit": 120
+   },
+   {
+    "len": 183,
+    "entry": 64,
+    "exit": 127
+   }
+  ]
+ },
+ {
+  "id": "not-like-us-kendrick-lamar",
+  "title": "Not Like Us",
+  "artist": "Kendrick Lamar",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2024,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "H58vbez_m4E",
+   "phLb_SoPBlA",
+   "T6eK-2OQtew"
+  ],
+  "trackSec": 354,
+  "videoSec": 354,
+  "entry": 74,
+  "exit": 138,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 200,
+    "entry": 74,
+    "exit": 138
+   },
+   {
+    "len": 243,
+    "entry": 74,
+    "exit": 138
+   },
+   {
+    "len": 274,
+    "entry": 74,
+    "exit": 138
+   },
+   {
+    "len": 354,
+    "entry": 74,
+    "exit": 138
+   }
+  ]
+ },
+ {
+  "id": "god-s-plan-drake",
+  "title": "God's Plan",
+  "artist": "Drake",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2018,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "xpVfcZ0ZcFM"
+  ],
+  "trackSec": 357,
+  "videoSec": 357,
+  "entry": 96,
+  "exit": 169,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 142,
+    "entry": 60,
+    "exit": 123,
+    "late": true
+   },
+   {
+    "len": 187,
+    "entry": 60,
+    "exit": 123
+   },
+   {
+    "len": 199,
+    "entry": 60,
+    "exit": 123
+   },
+   {
+    "len": 203,
+    "entry": 60,
+    "exit": 123
+   },
+   {
+    "len": 223,
+    "entry": 60,
+    "exit": 123
+   },
+   {
+    "len": 256,
+    "entry": 96,
+    "exit": 169
+   },
+   {
+    "len": 356,
+    "entry": 59,
+    "exit": 122
+   }
+  ]
+ },
+ {
+  "id": "sicko-mode-travis-scott",
+  "title": "Sicko Mode",
+  "artist": "Travis Scott",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2018,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "6ONRf7h3Mdk"
+  ],
+  "trackSec": 323,
+  "videoSec": 323,
+  "entry": 96,
+  "exit": 162,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 229,
+    "entry": 97,
+    "exit": 162,
+    "late": true
+   },
+   {
+    "len": 304,
+    "entry": 94,
+    "exit": 161
+   },
+   {
+    "len": 313,
+    "entry": 97,
+    "exit": 162
+   },
+   {
+    "len": 315,
+    "entry": 96,
+    "exit": 162
+   },
+   {
+    "len": 323,
+    "entry": 96,
+    "exit": 162
+   }
+  ]
+ },
+ {
+  "id": "old-town-road-lil-nas-x",
+  "title": "Old Town Road",
+  "artist": "Lil Nas X",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2019,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "9YpvNgCSaCU",
+   "w2Ov5jzm3j8",
+   "7ysFgElQtjI"
+  ],
+  "trackSec": 113,
+  "videoSec": 113,
+  "entry": 11,
+  "exit": 73,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 113,
+    "entry": 11,
+    "exit": 73
+   },
+   {
+    "len": 116,
+    "entry": 13,
+    "exit": 75
+   },
+   {
+    "len": 123,
+    "entry": 11,
+    "exit": 73
+   },
+   {
+    "len": 157,
+    "entry": 12,
+    "exit": 74
+   },
+   {
+    "len": 171,
+    "entry": 11,
+    "exit": 73
+   }
+  ]
+ },
+ {
+  "id": "low-flo-rida",
+  "title": "Low",
+  "artist": "Flo Rida",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2007,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "U2waT9TxPU0"
+  ],
+  "trackSec": 231,
+  "videoSec": 231,
+  "entry": 18,
+  "exit": 82,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 227,
+    "entry": 17,
+    "exit": 80
+   },
+   {
+    "len": 231,
+    "entry": 18,
+    "exit": 82
+   },
+   {
+    "len": 233,
+    "entry": 16,
+    "exit": 79
+   },
+   {
+    "len": 235,
+    "entry": 21,
+    "exit": 83
+   },
+   {
+    "len": 240,
+    "entry": 24,
+    "exit": 87
+   },
+   {
+    "len": 324,
+    "entry": 18,
+    "exit": 82
+   }
+  ]
+ },
+ {
+  "id": "party-rock-anthem-lmfao",
+  "title": "Party Rock Anthem",
+  "artist": "LMFAO",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2011,
+  "energy": 9,
+  "tags": [
+   "edm"
+  ],
+  "youtube": [
+   "KQ6zr6kCPj8"
+  ],
+  "trackSec": 273,
+  "videoSec": 376,
+  "entry": 29,
+  "exit": 92,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 181,
+    "entry": 30,
+    "exit": 92
+   },
+   {
+    "len": 231,
+    "entry": 30,
+    "exit": 92
+   },
+   {
+    "len": 233,
+    "entry": 30,
+    "exit": 92
+   },
+   {
+    "len": 235,
+    "entry": 30,
+    "exit": 92
+   },
+   {
+    "len": 245,
+    "entry": 15,
+    "exit": 77
+   },
+   {
+    "len": 261,
+    "entry": 29,
+    "exit": 92
+   },
+   {
+    "len": 263,
+    "entry": 30,
+    "exit": 92
+   },
+   {
+    "len": 273,
+    "entry": 29,
+    "exit": 92
+   },
+   {
+    "len": 351,
+    "entry": 30,
+    "exit": 92
+   },
+   {
+    "len": 432,
+    "entry": 30,
+    "exit": 92
+   }
+  ]
+ },
+ {
+  "id": "super-bass-nicki-minaj",
+  "title": "Super Bass",
+  "artist": "Nicki Minaj",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2011,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "4JipHEz53sU"
+  ],
+  "trackSec": 218,
+  "videoSec": 218,
+  "entry": 39,
+  "exit": 78,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 197,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 200,
+    "entry": 38,
+    "exit": 78
+   },
+   {
+    "len": 204,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 218,
+    "entry": 39,
+    "exit": 78
+   }
+  ]
+ },
+ {
+  "id": "umbrella-rihanna",
+  "title": "Umbrella",
+  "artist": "Rihanna",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2007,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "CvBfHwUxHIk",
+   "xXD5tltX9Pg"
+  ],
+  "trackSec": 254,
+  "videoSec": 254,
+  "entry": 56,
+  "exit": 101,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 214,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 224,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 238,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 242,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 251,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 254,
+    "entry": 56,
+    "exit": 101
+   },
+   {
+    "len": 257,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 263,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 268,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 274,
+    "entry": 56,
+    "exit": 104
+   },
+   {
+    "len": 276,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 280,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 283,
+    "entry": 59,
+    "exit": 103
+   },
+   {
+    "len": 308,
+    "entry": 59,
+    "exit": 103
+   }
+  ]
+ },
+ {
+  "id": "work-rihanna",
+  "title": "Work",
+  "artist": "Rihanna",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2016,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "HL1UzIK-flA"
+  ],
+  "trackSec": 454,
+  "videoSec": 454,
+  "entry": 19,
+  "exit": 88,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 200,
+    "entry": 10,
+    "exit": 79
+   },
+   {
+    "len": 214,
+    "entry": 10,
+    "exit": 79
+   },
+   {
+    "len": 216,
+    "entry": 10,
+    "exit": 79
+   },
+   {
+    "len": 219,
+    "entry": 10,
+    "exit": 79
+   },
+   {
+    "len": 229,
+    "entry": 10,
+    "exit": 79
+   },
+   {
+    "len": 289,
+    "entry": 10,
+    "exit": 79
+   },
+   {
+    "len": 454,
+    "entry": 10,
+    "exit": 79
+   }
+  ]
+ },
+ {
+  "id": "drop-it-like-it-s-hot-snoop-dogg",
+  "title": "Drop It Like It's Hot",
+  "artist": "Snoop Dogg",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2004,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "RaCodgL9cvk"
+  ],
+  "trackSec": 273,
+  "videoSec": 275,
+  "entry": 22,
+  "exit": 86,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 184,
+    "entry": 24,
+    "exit": 109
+   },
+   {
+    "len": 217,
+    "entry": 85,
+    "exit": 148
+   },
+   {
+    "len": 248,
+    "entry": 85,
+    "exit": 148
+   },
+   {
+    "len": 261,
+    "entry": 24,
+    "exit": 109
+   },
+   {
+    "len": 266,
+    "entry": 85,
+    "exit": 148
+   },
+   {
+    "len": 268,
+    "entry": 85,
+    "exit": 149
+   },
+   {
+    "len": 270,
+    "entry": 85,
+    "exit": 148
+   },
+   {
+    "len": 272,
+    "entry": 24,
+    "exit": 109
+   }
+  ]
+ },
+ {
+  "id": "california-love-2pac",
+  "title": "California Love",
+  "artist": "2Pac",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 1995,
+  "energy": 8,
+  "tags": [
+   "throwback"
+  ],
+  "youtube": [
+   "5wBTdfAkqGU"
+  ],
+  "trackSec": 348,
+  "videoSec": null,
+  "entry": 13,
+  "exit": 77,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 79,
+    "entry": 13,
+    "exit": null
+   },
+   {
+    "len": 242,
+    "entry": 12,
+    "exit": 77
+   },
+   {
+    "len": 247,
+    "entry": 85,
+    "exit": 138
+   },
+   {
+    "len": 254,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 283,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 285,
+    "entry": 12,
+    "exit": 76
+   },
+   {
+    "len": 287,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 334,
+    "entry": 13,
+    "exit": 75
+   },
+   {
+    "len": 336,
+    "entry": 13,
+    "exit": 75
+   },
+   {
+    "len": 348,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 388,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 392,
+    "entry": 28,
+    "exit": 88
+   },
+   {
+    "len": 407,
+    "entry": 92,
+    "exit": 157
+   },
+   {
+    "len": 762,
+    "entry": 13,
+    "exit": 77
+   }
+  ]
+ },
+ {
+  "id": "gangsta-s-paradise-coolio",
+  "title": "Gangsta's Paradise",
+  "artist": "Coolio",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 1995,
+  "energy": 6,
+  "tags": [
+   "throwback"
+  ],
+  "youtube": [
+   "fPO76Jlnz6c",
+   "6-IRnDofg6Y",
+   "SQCSxqScSVQ"
+  ],
+  "trackSec": 256,
+  "videoSec": 256,
+  "entry": 61,
+  "exit": 127,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 141,
+    "entry": 48,
+    "exit": 114
+   },
+   {
+    "len": 168,
+    "entry": 48,
+    "exit": 114
+   },
+   {
+    "len": 222,
+    "entry": 48,
+    "exit": 114
+   },
+   {
+    "len": 224,
+    "entry": 48,
+    "exit": 114
+   },
+   {
+    "len": 241,
+    "entry": 48,
+    "exit": 114
+   },
+   {
+    "len": 243,
+    "entry": 50,
+    "exit": 115
+   },
+   {
+    "len": 248,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 256,
+    "entry": 61,
+    "exit": 127
+   },
+   {
+    "len": 1085,
+    "entry": 47,
+    "exit": 113
+   }
+  ]
+ },
+ {
+  "id": "no-diggity-blackstreet",
+  "title": "No Diggity",
+  "artist": "Blackstreet",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 1996,
+  "energy": 7,
+  "tags": [
+   "throwback"
+  ],
+  "youtube": [
+   "3KL9mRus19o"
+  ],
+  "trackSec": 270,
+  "videoSec": 271,
+  "entry": 86,
+  "exit": 149,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 253,
+    "entry": 86,
+    "exit": 149
+   },
+   {
+    "len": 270,
+    "entry": 86,
+    "exit": 149
+   },
+   {
+    "len": 273,
+    "entry": 86,
+    "exit": 149
+   },
+   {
+    "len": 305,
+    "entry": 86,
+    "exit": 149
+   }
+  ]
+ },
+ {
+  "id": "mo-bamba-sheck-wes",
+  "title": "Mo Bamba",
+  "artist": "Sheck Wes",
+  "lang": "en",
+  "genre": "hiphop",
+  "year": 2017,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "VWoIpDVkOH0"
+  ],
+  "trackSec": 186,
+  "videoSec": 186,
+  "entry": 62,
+  "exit": 125,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 179,
+    "entry": 75,
+    "exit": 137,
+    "late": true
+   },
+   {
+    "len": 181,
+    "entry": 62,
+    "exit": 125
+   },
+   {
+    "len": 184,
+    "entry": 75,
+    "exit": 137
+   },
+   {
+    "len": 186,
+    "entry": 62,
+    "exit": 125
+   },
+   {
+    "len": 193,
+    "entry": 75,
+    "exit": 137
+   },
+   {
+    "len": 259,
+    "entry": 75,
+    "exit": 137
+   }
+  ]
+ },
+ {
+  "id": "titanium-david-guetta",
+  "title": "Titanium",
+  "artist": "David Guetta",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2011,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "JRfuAukYTKg"
+  ],
+  "trackSec": 245,
+  "videoSec": 245,
+  "entry": 46,
+  "exit": 116,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 80,
+    "entry": 38,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 86,
+    "entry": 38,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 197,
+    "entry": 38,
+    "exit": 103
+   },
+   {
+    "len": 211,
+    "entry": 36,
+    "exit": 103
+   },
+   {
+    "len": 217,
+    "entry": 37,
+    "exit": 103
+   },
+   {
+    "len": 236,
+    "entry": 46,
+    "exit": 115
+   },
+   {
+    "len": 238,
+    "entry": 45,
+    "exit": 80
+   },
+   {
+    "len": 242,
+    "entry": 45,
+    "exit": 115
+   },
+   {
+    "len": 246,
+    "entry": 45,
+    "exit": 113
+   },
+   {
+    "len": 346,
+    "entry": 36,
+    "exit": 103
+   },
+   {
+    "len": 406,
+    "entry": 127,
+    "exit": 192
+   }
+  ]
+ },
+ {
+  "id": "levels-avicii",
+  "title": "Levels",
+  "artist": "Avicii",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2011,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "_ovdm2yX4MA"
+  ],
+  "trackSec": 198,
+  "videoSec": 198,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "wake-me-up-avicii",
+  "title": "Wake Me Up",
+  "artist": "Avicii",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2013,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "IcrbM1l_BoI"
+  ],
+  "trackSec": 272,
+  "videoSec": 272,
+  "entry": 37,
+  "exit": 102,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 209,
+    "entry": 37,
+    "exit": 110
+   },
+   {
+    "len": 241,
+    "entry": 37,
+    "exit": 102
+   },
+   {
+    "len": 243,
+    "entry": 38,
+    "exit": 103
+   },
+   {
+    "len": 246,
+    "entry": 38,
+    "exit": 103
+   },
+   {
+    "len": 250,
+    "entry": 37,
+    "exit": 102
+   },
+   {
+    "len": 252,
+    "entry": 38,
+    "exit": 103
+   },
+   {
+    "len": 269,
+    "entry": 106,
+    "exit": 171
+   },
+   {
+    "len": 272,
+    "entry": 37,
+    "exit": 102
+   },
+   {
+    "len": 424,
+    "entry": 106,
+    "exit": 171
+   },
+   {
+    "len": 426,
+    "entry": 105,
+    "exit": 170
+   }
+  ]
+ },
+ {
+  "id": "the-nights-avicii",
+  "title": "The Nights",
+  "artist": "Avicii",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2014,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "UtF6Jej8yb4"
+  ],
+  "trackSec": 191,
+  "videoSec": 191,
+  "entry": 26,
+  "exit": 62,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 173,
+    "entry": 29,
+    "exit": 94
+   },
+   {
+    "len": 175,
+    "entry": 10,
+    "exit": 75
+   },
+   {
+    "len": 177,
+    "entry": 17,
+    "exit": 81
+   },
+   {
+    "len": 191,
+    "entry": 26,
+    "exit": 62
+   },
+   {
+    "len": 215,
+    "entry": 29,
+    "exit": 94
+   },
+   {
+    "len": 261,
+    "entry": 29,
+    "exit": 94
+   },
+   {
+    "len": 264,
+    "entry": 29,
+    "exit": 94
+   }
+  ]
+ },
+ {
+  "id": "waiting-for-love-avicii",
+  "title": "Waiting for Love",
+  "artist": "Avicii",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2015,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "cHHLHGNpCSA"
+  ],
+  "trackSec": 230,
+  "videoSec": 230,
+  "entry": 37,
+  "exit": 79,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 201,
+    "entry": 37,
+    "exit": 73
+   },
+   {
+    "len": 226,
+    "entry": 39,
+    "exit": 81
+   },
+   {
+    "len": 228,
+    "entry": 36,
+    "exit": 76
+   },
+   {
+    "len": 231,
+    "entry": 37,
+    "exit": 73
+   },
+   {
+    "len": 234,
+    "entry": 37,
+    "exit": 73
+   },
+   {
+    "len": 239,
+    "entry": 37,
+    "exit": 73
+   },
+   {
+    "len": 245,
+    "entry": 37,
+    "exit": 73
+   },
+   {
+    "len": 274,
+    "entry": 67,
+    "exit": 136
+   },
+   {
+    "len": 299,
+    "entry": 37,
+    "exit": 73
+   },
+   {
+    "len": 316,
+    "entry": 59,
+    "exit": 124
+   }
+  ]
+ },
+ {
+  "id": "don-t-you-worry-child-swedish-house-mafia",
+  "title": "Don't You Worry Child",
+  "artist": "Swedish House Mafia",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2012,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "1y6smkh6c-0"
+  ],
+  "trackSec": 335,
+  "videoSec": 335,
+  "entry": 36,
+  "exit": 107,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 209,
+    "entry": 38,
+    "exit": 103
+   },
+   {
+    "len": 211,
+    "entry": 39,
+    "exit": 103
+   },
+   {
+    "len": 213,
+    "entry": 37,
+    "exit": 103
+   },
+   {
+    "len": 215,
+    "entry": 37,
+    "exit": 95
+   },
+   {
+    "len": 233,
+    "entry": 37,
+    "exit": 103
+   },
+   {
+    "len": 238,
+    "entry": 38,
+    "exit": 107
+   },
+   {
+    "len": 244,
+    "entry": 37,
+    "exit": 103
+   },
+   {
+    "len": 258,
+    "entry": 39,
+    "exit": 103
+   },
+   {
+    "len": 329,
+    "entry": 39,
+    "exit": 103
+   },
+   {
+    "len": 333,
+    "entry": 39,
+    "exit": 103
+   },
+   {
+    "len": 335,
+    "entry": 36,
+    "exit": 107
+   },
+   {
+    "len": 404,
+    "entry": 101,
+    "exit": 173
+   }
+  ]
+ },
+ {
+  "id": "lean-on-major-lazer",
+  "title": "Lean On",
+  "artist": "Major Lazer",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2015,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "YqeW9_5kURI"
+  ],
+  "trackSec": 179,
+  "videoSec": 179,
+  "entry": 24,
+  "exit": 88,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 143,
+    "entry": 24,
+    "exit": 86
+   },
+   {
+    "len": 147,
+    "entry": 20,
+    "exit": 82
+   },
+   {
+    "len": 176,
+    "entry": 24,
+    "exit": 86
+   },
+   {
+    "len": 178,
+    "entry": 24,
+    "exit": 86
+   },
+   {
+    "len": 180,
+    "entry": 24,
+    "exit": 86
+   }
+  ]
+ },
+ {
+  "id": "animals-martin-garrix",
+  "title": "Animals",
+  "artist": "Martin Garrix",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2013,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "gCYcHz2k5x0"
+  ],
+  "trackSec": 192,
+  "videoSec": 192,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "summer-calvin-harris",
+  "title": "Summer",
+  "artist": "Calvin Harris",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2014,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "ebXbLfLACGM"
+  ],
+  "trackSec": 234,
+  "videoSec": 234,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "we-found-love-rihanna",
+  "title": "We Found Love",
+  "artist": "Rihanna",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2011,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "tg00YEETFzg"
+  ],
+  "trackSec": 276,
+  "videoSec": 276,
+  "entry": 7,
+  "exit": 56,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 150,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 209,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 214,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 216,
+    "entry": 7,
+    "exit": 55
+   },
+   {
+    "len": 218,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 222,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 228,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 230,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 232,
+    "entry": 15,
+    "exit": 93
+   },
+   {
+    "len": 276,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 326,
+    "entry": 7,
+    "exit": 56
+   },
+   {
+    "len": 345,
+    "entry": 100,
+    "exit": 167
+   },
+   {
+    "len": 357,
+    "entry": 7,
+    "exit": 56
+   }
+  ]
+ },
+ {
+  "id": "this-is-what-you-came-for-calvin-harris",
+  "title": "This Is What You Came For",
+  "artist": "Calvin Harris",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2016,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "kOkQ4T5WO9E"
+  ],
+  "trackSec": 239,
+  "videoSec": 239,
+  "entry": 16,
+  "exit": 95,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 157,
+    "entry": 108,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 206,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 209,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 211,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 214,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 219,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 222,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 224,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 230,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 235,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 239,
+    "entry": 16,
+    "exit": 95
+   },
+   {
+    "len": 258,
+    "entry": 108,
+    "exit": 171,
+    "late": true
+   },
+   {
+    "len": 287,
+    "entry": 108,
+    "exit": 171
+   }
+  ]
+ },
+ {
+  "id": "one-kiss-calvin-harris",
+  "title": "One Kiss",
+  "artist": "Calvin Harris & Dua Lipa",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2018,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "DkeiKbqa02g"
+  ],
+  "trackSec": 223,
+  "videoSec": 223,
+  "entry": 8,
+  "exit": 80,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 191,
+    "entry": 37,
+    "exit": 101
+   },
+   {
+    "len": 210,
+    "entry": 38,
+    "exit": 101
+   },
+   {
+    "len": 213,
+    "entry": 37,
+    "exit": 101
+   },
+   {
+    "len": 215,
+    "entry": 38,
+    "exit": 100
+   },
+   {
+    "len": 223,
+    "entry": 8,
+    "exit": 80
+   },
+   {
+    "len": 253,
+    "entry": 37,
+    "exit": 101
+   }
+  ]
+ },
+ {
+  "id": "turn-down-for-what-dj-snake",
+  "title": "Turn Down for What",
+  "artist": "DJ Snake & Lil Jon",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2013,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "HMUDVMiITOU"
+  ],
+  "trackSec": 59,
+  "videoSec": null,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "clarity-zedd",
+  "title": "Clarity",
+  "artist": "Zedd",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2012,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "IxxstCcJlsc"
+  ],
+  "trackSec": 275,
+  "videoSec": 275,
+  "entry": 38,
+  "exit": 117,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 152,
+    "entry": 47,
+    "exit": 88
+   },
+   {
+    "len": 201,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 204,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 208,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 235,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 242,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 267,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 269,
+    "entry": 39,
+    "exit": 117
+   },
+   {
+    "len": 271,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 275,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 354,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 357,
+    "entry": 38,
+    "exit": 117
+   },
+   {
+    "len": 397,
+    "entry": 38,
+    "exit": 117
+   }
+  ]
+ },
+ {
+  "id": "prayer-in-c-lilly-wood-and-the-prick",
+  "title": "Prayer in C",
+  "artist": "Lilly Wood and the Prick & Robin Schulz",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2014,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "fiore9Z5iUg"
+  ],
+  "trackSec": 194,
+  "videoSec": 194,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "sugar-robin-schulz",
+  "title": "Sugar",
+  "artist": "Robin Schulz",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2015,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "bvC_0foemLY"
+  ],
+  "trackSec": 224,
+  "videoSec": 224,
+  "entry": 46,
+  "exit": 95,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 215,
+    "entry": 46,
+    "exit": 95
+   },
+   {
+    "len": 219,
+    "entry": 46,
+    "exit": 95
+   },
+   {
+    "len": 221,
+    "entry": 46,
+    "exit": 95
+   },
+   {
+    "len": 224,
+    "entry": 46,
+    "exit": 95
+   },
+   {
+    "len": 227,
+    "entry": 58,
+    "exit": 95
+   }
+  ]
+ },
+ {
+  "id": "i-m-good-david-guetta",
+  "title": "I'm Good (Blue)",
+  "artist": "David Guetta & Bebe Rexha",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2022,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "NN1f066QTMU"
+  ],
+  "trackSec": 177,
+  "videoSec": 177,
+  "entry": 16,
+  "exit": 63,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 164,
+    "entry": 16,
+    "exit": 63
+   },
+   {
+    "len": 175,
+    "entry": 16,
+    "exit": 63
+   },
+   {
+    "len": 178,
+    "entry": 20,
+    "exit": 63
+   },
+   {
+    "len": 210,
+    "entry": 16,
+    "exit": 63
+   },
+   {
+    "len": 219,
+    "entry": 54,
+    "exit": 100
+   },
+   {
+    "len": 281,
+    "entry": 16,
+    "exit": 63
+   }
+  ]
+ },
+ {
+  "id": "tsunami-dvbbs",
+  "title": "Tsunami",
+  "artist": "DVBBS & Borgeous",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2013,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "I41CX0RdmPQ"
+  ],
+  "trackSec": 147,
+  "videoSec": 147,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "blue-eiffel-65",
+  "title": "Blue (Da Ba Dee)",
+  "artist": "Eiffel 65",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1998,
+  "energy": 8,
+  "tags": [
+   "edm"
+  ],
+  "youtube": [
+   "68ugkg9RePc",
+   "eM5DWw3J4BI"
+  ],
+  "trackSec": 219,
+  "videoSec": 219,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 210,
+    "entry": 16,
+    "exit": 83
+   },
+   {
+    "len": 213,
+    "entry": 16,
+    "exit": 83
+   },
+   {
+    "len": 220,
+    "entry": 24,
+    "exit": 87
+   },
+   {
+    "len": 232,
+    "entry": 16,
+    "exit": 83
+   },
+   {
+    "len": 251,
+    "entry": 55,
+    "exit": 119
+   },
+   {
+    "len": 286,
+    "entry": 16,
+    "exit": 83
+   },
+   {
+    "len": 307,
+    "entry": 16,
+    "exit": 83
+   }
+  ]
+ },
+ {
+  "id": "children-robert-miles",
+  "title": "Children",
+  "artist": "Robert Miles",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1995,
+  "energy": 7,
+  "tags": [
+   "edm"
+  ],
+  "youtube": [
+   "CC5ca6Hsb2Q"
+  ],
+  "trackSec": null,
+  "videoSec": 453,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "sandstorm-darude",
+  "title": "Sandstorm",
+  "artist": "Darude",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1999,
+  "energy": 9,
+  "tags": [
+   "edm"
+  ],
+  "youtube": [
+   "y6120QOlsfU",
+   "hQ5ufAE3d7w"
+  ],
+  "trackSec": null,
+  "videoSec": 232,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "freed-from-desire-gala",
+  "title": "Freed from Desire",
+  "artist": "Gala",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1996,
+  "energy": 9,
+  "tags": [
+   "edm",
+   "ballermann"
+  ],
+  "youtube": [
+   "p3l7fgvrEKM",
+   "kwEXhlVeDUw"
+  ],
+  "trackSec": 214,
+  "videoSec": 214,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "wannabe-spice-girls",
+  "title": "Wannabe",
+  "artist": "Spice Girls",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1996,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "gJLIiF15wjQ"
+  ],
+  "trackSec": 236,
+  "videoSec": 236,
+  "entry": 8,
+  "exit": 64,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 156,
+    "entry": 34,
+    "exit": 105
+   },
+   {
+    "len": 173,
+    "entry": 34,
+    "exit": 105
+   },
+   {
+    "len": 175,
+    "entry": 35,
+    "exit": 107
+   },
+   {
+    "len": 191,
+    "entry": 34,
+    "exit": 106
+   },
+   {
+    "len": 203,
+    "entry": 34,
+    "exit": 105
+   },
+   {
+    "len": 236,
+    "entry": 8,
+    "exit": 64
+   },
+   {
+    "len": 379,
+    "entry": 34,
+    "exit": 105
+   },
+   {
+    "len": 381,
+    "entry": 19,
+    "exit": 60
+   },
+   {
+    "len": 815,
+    "entry": 34,
+    "exit": 105
+   }
+  ]
+ },
+ {
+  "id": "baby-one-more-time-britney-spears",
+  "title": "...Baby One More Time",
+  "artist": "Britney Spears",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1998,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "C-u5WLJ9Yk4"
+  ],
+  "trackSec": 237,
+  "videoSec": 237,
+  "entry": 83,
+  "exit": 153,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 211,
+    "entry": 83,
+    "exit": 153
+   },
+   {
+    "len": 213,
+    "entry": 83,
+    "exit": 153
+   },
+   {
+    "len": 217,
+    "entry": 88,
+    "exit": 158
+   },
+   {
+    "len": 224,
+    "entry": 10,
+    "exit": 80
+   },
+   {
+    "len": 236,
+    "entry": 47,
+    "exit": 82
+   },
+   {
+    "len": 491,
+    "entry": 31,
+    "exit": 95
+   }
+  ]
+ },
+ {
+  "id": "toxic-britney-spears",
+  "title": "Toxic",
+  "artist": "Britney Spears",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 2003,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "LOZuxwVk7TU",
+   "tVdr_JWmnsA"
+  ],
+  "trackSec": 212,
+  "videoSec": 212,
+  "entry": 56,
+  "exit": 121,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 199,
+    "entry": 56,
+    "exit": 121
+   },
+   {
+    "len": 202,
+    "entry": 55,
+    "exit": 117
+   },
+   {
+    "len": 204,
+    "entry": 56,
+    "exit": 118
+   },
+   {
+    "len": 208,
+    "entry": 55,
+    "exit": 117
+   },
+   {
+    "len": 212,
+    "entry": 56,
+    "exit": 121
+   }
+  ]
+ },
+ {
+  "id": "everybody-backstreet-boys",
+  "title": "Everybody (Backstreet's Back)",
+  "artist": "Backstreet Boys",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1997,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "6M6samPEMpM"
+  ],
+  "trackSec": 225,
+  "videoSec": null,
+  "entry": 54,
+  "exit": 139,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 215,
+    "entry": 54,
+    "exit": 139
+   },
+   {
+    "len": 223,
+    "entry": 44,
+    "exit": 86
+   },
+   {
+    "len": 225,
+    "entry": 54,
+    "exit": 139
+   },
+   {
+    "len": 227,
+    "entry": 44,
+    "exit": 82
+   },
+   {
+    "len": 229,
+    "entry": 44,
+    "exit": 86
+   },
+   {
+    "len": 247,
+    "entry": 44,
+    "exit": 86
+   },
+   {
+    "len": 286,
+    "entry": 52,
+    "exit": 134
+   },
+   {
+    "len": 288,
+    "entry": 52,
+    "exit": 136
+   },
+   {
+    "len": 290,
+    "entry": 44,
+    "exit": 86
+   },
+   {
+    "len": 363,
+    "entry": 43,
+    "exit": 82
+   }
+  ]
+ },
+ {
+  "id": "i-want-it-that-way-backstreet-boys",
+  "title": "I Want It That Way",
+  "artist": "Backstreet Boys",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1999,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "4fndeDfaWCg"
+  ],
+  "trackSec": 219,
+  "videoSec": 219,
+  "entry": 47,
+  "exit": 108,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 144,
+    "entry": 47,
+    "exit": 108
+   },
+   {
+    "len": 202,
+    "entry": 47,
+    "exit": 108
+   },
+   {
+    "len": 210,
+    "entry": 47,
+    "exit": 108
+   },
+   {
+    "len": 213,
+    "entry": 47,
+    "exit": 108
+   },
+   {
+    "len": 216,
+    "entry": 47,
+    "exit": 108
+   },
+   {
+    "len": 218,
+    "entry": 47,
+    "exit": 108
+   },
+   {
+    "len": 220,
+    "entry": 47,
+    "exit": 108
+   },
+   {
+    "len": 224,
+    "entry": 47,
+    "exit": 108
+   },
+   {
+    "len": 239,
+    "entry": 47,
+    "exit": 108
+   }
+  ]
+ },
+ {
+  "id": "mambo-no-5-lou-bega",
+  "title": "Mambo No. 5",
+  "artist": "Lou Bega",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1999,
+  "energy": 9,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "EK_LN3XEcnw"
+  ],
+  "trackSec": 221,
+  "videoSec": null,
+  "entry": 49,
+  "exit": 96,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 214,
+    "entry": 122,
+    "exit": 165,
+    "late": true
+   },
+   {
+    "len": 219,
+    "entry": 50,
+    "exit": 92
+   },
+   {
+    "len": 221,
+    "entry": 49,
+    "exit": 96
+   },
+   {
+    "len": 223,
+    "entry": 45,
+    "exit": 89
+   },
+   {
+    "len": 314,
+    "entry": 48,
+    "exit": 94
+   },
+   {
+    "len": 317,
+    "entry": 49,
+    "exit": 95
+   },
+   {
+    "len": 362,
+    "entry": 49,
+    "exit": 92
+   }
+  ]
+ },
+ {
+  "id": "barbie-girl-aqua",
+  "title": "Barbie Girl",
+  "artist": "Aqua",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1997,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "ZyhrYis509A"
+  ],
+  "trackSec": 198,
+  "videoSec": null,
+  "entry": 9,
+  "exit": 73,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 154,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 194,
+    "entry": 8,
+    "exit": 43
+   },
+   {
+    "len": 196,
+    "entry": 9,
+    "exit": 44
+   },
+   {
+    "len": 198,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 202,
+    "entry": 14,
+    "exit": 77
+   },
+   {
+    "len": 211,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 214,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 230,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 258,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 375,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 479,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 520,
+    "entry": 9,
+    "exit": 73
+   },
+   {
+    "len": 527,
+    "entry": 9,
+    "exit": 73
+   }
+  ]
+ },
+ {
+  "id": "what-is-love-haddaway",
+  "title": "What Is Love",
+  "artist": "Haddaway",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1993,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "HEXWRTEbj1I"
+  ],
+  "trackSec": 271,
+  "videoSec": null,
+  "entry": 54,
+  "exit": 117,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 241,
+    "entry": 57,
+    "exit": 92
+   },
+   {
+    "len": 250,
+    "entry": 54,
+    "exit": 104
+   },
+   {
+    "len": 268,
+    "entry": 53,
+    "exit": 88
+   },
+   {
+    "len": 271,
+    "entry": 54,
+    "exit": 117
+   },
+   {
+    "len": 302,
+    "entry": 24,
+    "exit": 65
+   },
+   {
+    "len": 371,
+    "entry": 68,
+    "exit": 118
+   },
+   {
+    "len": 402,
+    "entry": 84,
+    "exit": 152
+   }
+  ]
+ },
+ {
+  "id": "the-rhythm-of-the-night-corona",
+  "title": "The Rhythm of the Night",
+  "artist": "Corona",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1993,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "OnT58cIJSpw"
+  ],
+  "trackSec": 227,
+  "videoSec": 227,
+  "entry": 64,
+  "exit": 128,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 204,
+    "entry": 55,
+    "exit": 94
+   },
+   {
+    "len": 225,
+    "entry": 63,
+    "exit": 100
+   },
+   {
+    "len": 227,
+    "entry": 64,
+    "exit": 128
+   },
+   {
+    "len": 229,
+    "entry": 62,
+    "exit": 100
+   },
+   {
+    "len": 247,
+    "entry": 64,
+    "exit": 101
+   },
+   {
+    "len": 250,
+    "entry": 62,
+    "exit": 126
+   },
+   {
+    "len": 260,
+    "entry": 63,
+    "exit": 127
+   },
+   {
+    "len": 262,
+    "entry": 62,
+    "exit": 126
+   },
+   {
+    "len": 264,
+    "entry": 62,
+    "exit": 126
+   },
+   {
+    "len": 389,
+    "entry": 62,
+    "exit": 126
+   }
+  ]
+ },
+ {
+  "id": "scatman-scatman-john",
+  "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+  "artist": "Scatman John",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1994,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "uacuM82dp1U",
+   "8yXRD75kRMI",
+   "5j3sAh0T24c",
+   "sCaJQNag81c",
+   "roXYMRFn6Ws",
+   "Hy8kmNEo1i8"
+  ],
+  "trackSec": 216,
+  "videoSec": 345,
+  "entry": 56,
+  "exit": 116,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 194,
+    "entry": 70,
+    "exit": 117
+   },
+   {
+    "len": 201,
+    "entry": 29,
+    "exit": 91
+   },
+   {
+    "len": 204,
+    "entry": 27,
+    "exit": 89
+   },
+   {
+    "len": 206,
+    "entry": 70,
+    "exit": 117
+   },
+   {
+    "len": 213,
+    "entry": 70,
+    "exit": 117
+   },
+   {
+    "len": 216,
+    "entry": 56,
+    "exit": 116
+   },
+   {
+    "len": 221,
+    "entry": 71,
+    "exit": 136
+   },
+   {
+    "len": 297,
+    "entry": 58,
+    "exit": 120
+   },
+   {
+    "len": 312,
+    "entry": 84,
+    "exit": 149
+   }
+  ]
+ },
+ {
+  "id": "cotton-eye-joe-rednex",
+  "title": "Cotton Eye Joe",
+  "artist": "Rednex",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1994,
+  "energy": 9,
+  "tags": [
+   "apres-ski"
+  ],
+  "youtube": [
+   "mOYZaiDZ7BM"
+  ],
+  "trackSec": 194,
+  "videoSec": 194,
+  "entry": 66,
+  "exit": 131,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 178,
+    "entry": 65,
+    "exit": 130
+   },
+   {
+    "len": 182,
+    "entry": 65,
+    "exit": 130
+   },
+   {
+    "len": 188,
+    "entry": 64,
+    "exit": 129
+   },
+   {
+    "len": 190,
+    "entry": 65,
+    "exit": 130
+   },
+   {
+    "len": 193,
+    "entry": 65,
+    "exit": 130
+   },
+   {
+    "len": 200,
+    "entry": 72,
+    "exit": 137
+   },
+   {
+    "len": 202,
+    "entry": 64,
+    "exit": 130
+   },
+   {
+    "len": 254,
+    "entry": 65,
+    "exit": 130
+   },
+   {
+    "len": 381,
+    "entry": 65,
+    "exit": 130
+   }
+  ]
+ },
+ {
+  "id": "no-limit-2-unlimited",
+  "title": "No Limit",
+  "artist": "2 Unlimited",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1993,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "r6FVk2k4qsM",
+   "fN5ZHN_0GBg"
+  ],
+  "trackSec": 224,
+  "videoSec": null,
+  "entry": 113,
+  "exit": 156,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 153,
+    "entry": 113,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 175,
+    "entry": 113,
+    "exit": 156,
+    "late": true
+   },
+   {
+    "len": 197,
+    "entry": 113,
+    "exit": 156,
+    "late": true
+   },
+   {
+    "len": 199,
+    "entry": 113,
+    "exit": 156,
+    "late": true
+   },
+   {
+    "len": 210,
+    "entry": 112,
+    "exit": 181,
+    "late": true
+   },
+   {
+    "len": 212,
+    "entry": 12,
+    "exit": 77
+   },
+   {
+    "len": 222,
+    "entry": 113,
+    "exit": 156,
+    "late": true
+   },
+   {
+    "len": 224,
+    "entry": 113,
+    "exit": 156,
+    "late": true
+   },
+   {
+    "len": 239,
+    "entry": 113,
+    "exit": 156,
+    "late": true
+   },
+   {
+    "len": 338,
+    "entry": 113,
+    "exit": 156
+   },
+   {
+    "len": 342,
+    "entry": 113,
+    "exit": 156
+   },
+   {
+    "len": 355,
+    "entry": 113,
+    "exit": 156
+   },
+   {
+    "len": 485,
+    "entry": 113,
+    "exit": 156
+   }
+  ]
+ },
+ {
+  "id": "be-my-lover-la-bouche",
+  "title": "Be My Lover",
+  "artist": "La Bouche",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1995,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "ViP87WipSm0"
+  ],
+  "trackSec": 240,
+  "videoSec": null,
+  "entry": 43,
+  "exit": 96,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 219,
+    "entry": 43,
+    "exit": 96
+   },
+   {
+    "len": 223,
+    "entry": 43,
+    "exit": 92
+   },
+   {
+    "len": 234,
+    "entry": 43,
+    "exit": 96
+   },
+   {
+    "len": 240,
+    "entry": 43,
+    "exit": 96
+   },
+   {
+    "len": 242,
+    "entry": 43,
+    "exit": 97
+   },
+   {
+    "len": 381,
+    "entry": 43,
+    "exit": 96
+   },
+   {
+    "len": 387,
+    "entry": 116,
+    "exit": 168
+   }
+  ]
+ },
+ {
+  "id": "bye-bye-bye-nsync",
+  "title": "Bye Bye Bye",
+  "artist": "*NSYNC",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 2000,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "Eo-KmOd3i7s"
+  ],
+  "trackSec": 239,
+  "videoSec": 239,
+  "entry": 55,
+  "exit": 91,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 197,
+    "entry": 44,
+    "exit": 81
+   },
+   {
+    "len": 199,
+    "entry": 55,
+    "exit": 91
+   },
+   {
+    "len": 201,
+    "entry": 44,
+    "exit": 82
+   },
+   {
+    "len": 203,
+    "entry": 55,
+    "exit": 91
+   },
+   {
+    "len": 239,
+    "entry": 55,
+    "exit": 91
+   },
+   {
+    "len": 241,
+    "entry": 44,
+    "exit": 82
+   }
+  ]
+ },
+ {
+  "id": "can-t-get-you-out-of-my-head-kylie-minogue",
+  "title": "Can't Get You Out of My Head",
+  "artist": "Kylie Minogue",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 2001,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "YPwtJ89jes4"
+  ],
+  "trackSec": 215,
+  "videoSec": null,
+  "entry": 14,
+  "exit": 69,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 80,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 118,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 215,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 228,
+    "entry": 15,
+    "exit": 70
+   },
+   {
+    "len": 230,
+    "entry": 15,
+    "exit": 70
+   },
+   {
+    "len": 232,
+    "entry": 15,
+    "exit": 70
+   },
+   {
+    "len": 235,
+    "entry": 14,
+    "exit": 68
+   },
+   {
+    "len": 246,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 271,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 289,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 299,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 308,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 359,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 397,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 566,
+    "entry": 14,
+    "exit": 69
+   },
+   {
+    "len": 667,
+    "entry": 14,
+    "exit": 69
+   }
+  ]
+ },
+ {
+  "id": "ice-ice-baby-vanilla-ice",
+  "title": "Ice Ice Baby",
+  "artist": "Vanilla Ice",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1990,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "rog8ou-ZepE"
+  ],
+  "trackSec": 237,
+  "videoSec": 237,
+  "entry": 18,
+  "exit": 76,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 217,
+    "entry": 18,
+    "exit": 75
+   },
+   {
+    "len": 225,
+    "entry": 16,
+    "exit": 77
+   },
+   {
+    "len": 230,
+    "entry": 19,
+    "exit": 74
+   },
+   {
+    "len": 232,
+    "entry": 19,
+    "exit": 79
+   },
+   {
+    "len": 236,
+    "entry": 18,
+    "exit": 76
+   },
+   {
+    "len": 238,
+    "entry": 18,
+    "exit": 75
+   },
+   {
+    "len": 241,
+    "entry": 18,
+    "exit": 75
+   },
+   {
+    "len": 246,
+    "entry": 18,
+    "exit": 75
+   },
+   {
+    "len": 250,
+    "entry": 17,
+    "exit": 80
+   },
+   {
+    "len": 254,
+    "entry": 8,
+    "exit": 66
+   },
+   {
+    "len": 257,
+    "entry": 18,
+    "exit": 75
+   },
+   {
+    "len": 265,
+    "entry": 19,
+    "exit": 74
+   },
+   {
+    "len": 267,
+    "entry": 16,
+    "exit": 73
+   },
+   {
+    "len": 271,
+    "entry": 18,
+    "exit": 75
+   },
+   {
+    "len": 274,
+    "entry": 18,
+    "exit": 75
+   },
+   {
+    "len": 301,
+    "entry": 18,
+    "exit": 75
+   }
+  ]
+ },
+ {
+  "id": "u-can-t-touch-this-mc-hammer",
+  "title": "U Can't Touch This",
+  "artist": "MC Hammer",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1990,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "otCpCn0l4Wo"
+  ],
+  "trackSec": 257,
+  "videoSec": null,
+  "entry": 32,
+  "exit": 74,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 238,
+    "entry": 31,
+    "exit": 74
+   },
+   {
+    "len": 249,
+    "entry": 31,
+    "exit": 74
+   },
+   {
+    "len": 253,
+    "entry": 32,
+    "exit": 75
+   },
+   {
+    "len": 255,
+    "entry": 32,
+    "exit": 74
+   },
+   {
+    "len": 257,
+    "entry": 32,
+    "exit": 74
+   },
+   {
+    "len": 260,
+    "entry": 32,
+    "exit": 75
+   },
+   {
+    "len": 262,
+    "entry": 30,
+    "exit": 73
+   },
+   {
+    "len": 266,
+    "entry": 30,
+    "exit": 73
+   },
+   {
+    "len": 273,
+    "entry": 14,
+    "exit": 62
+   }
+  ]
+ },
+ {
+  "id": "gonna-make-you-sweat-c-c-music-factory",
+  "title": "Gonna Make You Sweat (Everybody Dance Now)",
+  "artist": "C+C Music Factory",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1990,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "LaTGrV58wec"
+  ],
+  "trackSec": 246,
+  "videoSec": null,
+  "entry": 94,
+  "exit": 173,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 241,
+    "entry": 125,
+    "exit": 169,
+    "late": true
+   },
+   {
+    "len": 244,
+    "entry": 125,
+    "exit": 169,
+    "late": true
+   },
+   {
+    "len": 246,
+    "entry": 94,
+    "exit": 173
+   },
+   {
+    "len": 248,
+    "entry": 9,
+    "exit": 72
+   },
+   {
+    "len": 358,
+    "entry": 125,
+    "exit": 169
+   },
+   {
+    "len": 409,
+    "entry": 125,
+    "exit": 169
+   },
+   {
+    "len": 411,
+    "entry": 125,
+    "exit": 169
+   }
+  ]
+ },
+ {
+  "id": "sk8er-boi-avril-lavigne",
+  "title": "Sk8er Boi",
+  "artist": "Avril Lavigne",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 2002,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "TIy3n2b7V9k"
+  ],
+  "trackSec": 204,
+  "videoSec": null,
+  "entry": 39,
+  "exit": 112,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 200,
+    "entry": 39,
+    "exit": 112
+   },
+   {
+    "len": 204,
+    "entry": 39,
+    "exit": 112
+   },
+   {
+    "len": 207,
+    "entry": 39,
+    "exit": 114
+   },
+   {
+    "len": 214,
+    "entry": 46,
+    "exit": 110
+   },
+   {
+    "len": 220,
+    "entry": 46,
+    "exit": 120
+   },
+   {
+    "len": 276,
+    "entry": 39,
+    "exit": 112
+   },
+   {
+    "len": 414,
+    "entry": 39,
+    "exit": 113
+   },
+   {
+    "len": 655,
+    "entry": 39,
+    "exit": 113
+   }
+  ]
+ },
+ {
+  "id": "all-star-smash-mouth",
+  "title": "All Star",
+  "artist": "Smash Mouth",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1999,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "L_jWHffIx5E"
+  ],
+  "trackSec": 237,
+  "videoSec": 237,
+  "entry": 55,
+  "exit": 94,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 194,
+    "entry": 18,
+    "exit": 57
+   },
+   {
+    "len": 197,
+    "entry": 18,
+    "exit": 57
+   },
+   {
+    "len": 200,
+    "entry": 18,
+    "exit": 57
+   },
+   {
+    "len": 202,
+    "entry": 18,
+    "exit": 57
+   },
+   {
+    "len": 204,
+    "entry": 22,
+    "exit": 61
+   },
+   {
+    "len": 214,
+    "entry": 17,
+    "exit": 57
+   },
+   {
+    "len": 217,
+    "entry": 24,
+    "exit": 76
+   },
+   {
+    "len": 230,
+    "entry": 35,
+    "exit": 75
+   },
+   {
+    "len": 233,
+    "entry": 18,
+    "exit": 57
+   },
+   {
+    "len": 237,
+    "entry": 55,
+    "exit": 94
+   },
+   {
+    "len": 245,
+    "entry": 18,
+    "exit": 57
+   },
+   {
+    "len": 1460,
+    "entry": 18,
+    "exit": 57
+   }
+  ]
+ },
+ {
+  "id": "livin-la-vida-loca-ricky-martin",
+  "title": "Livin' la Vida Loca",
+  "artist": "Ricky Martin",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1999,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "p47fEXGabaY"
+  ],
+  "trackSec": 243,
+  "videoSec": null,
+  "entry": 37,
+  "exit": 80,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 220,
+    "entry": 39,
+    "exit": 92
+   },
+   {
+    "len": 222,
+    "entry": 39,
+    "exit": 92
+   },
+   {
+    "len": 224,
+    "entry": 38,
+    "exit": 92
+   },
+   {
+    "len": 240,
+    "entry": 37,
+    "exit": 80
+   },
+   {
+    "len": 243,
+    "entry": 37,
+    "exit": 80
+   },
+   {
+    "len": 246,
+    "entry": 37,
+    "exit": 81
+   },
+   {
+    "len": 248,
+    "entry": 37,
+    "exit": 81
+   },
+   {
+    "len": 278,
+    "entry": 37,
+    "exit": 80
+   },
+   {
+    "len": 431,
+    "entry": 37,
+    "exit": 80
+   },
+   {
+    "len": 479,
+    "entry": 37,
+    "exit": 80
+   },
+   {
+    "len": 528,
+    "entry": 37,
+    "exit": 80
+   },
+   {
+    "len": 606,
+    "entry": 37,
+    "exit": 80
+   }
+  ]
+ },
+ {
+  "id": "freestyler-bomfunk-mc-s",
+  "title": "Freestyler",
+  "artist": "Bomfunk MC's",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1999,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "ymNFyxvIdaM"
+  ],
+  "trackSec": 306,
+  "videoSec": null,
+  "entry": 58,
+  "exit": 123,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 172,
+    "entry": 81,
+    "exit": 154,
+    "late": true
+   },
+   {
+    "len": 175,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 183,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 234,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 239,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 247,
+    "entry": 108,
+    "exit": 173,
+    "late": true
+   },
+   {
+    "len": 285,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 289,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 292,
+    "entry": 46,
+    "exit": 109
+   },
+   {
+    "len": 306,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 310,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 340,
+    "entry": 58,
+    "exit": 123
+   }
+  ]
+ },
+ {
+  "id": "mr-brightside-the-killers",
+  "title": "Mr. Brightside",
+  "artist": "The Killers",
+  "lang": "en",
+  "genre": "rock",
+  "year": 2004,
+  "energy": 9,
+  "tags": [
+   "throwback"
+  ],
+  "youtube": [
+   "gGdGFtwCNBE"
+  ],
+  "trackSec": 222,
+  "videoSec": null,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "it-s-my-life-bon-jovi",
+  "title": "It's My Life",
+  "artist": "Bon Jovi",
+  "lang": "en",
+  "genre": "rock",
+  "year": 2000,
+  "energy": 8,
+  "tags": [
+   "throwback"
+  ],
+  "youtube": [
+   "vx2u5uUu3DE"
+  ],
+  "trackSec": 224,
+  "videoSec": null,
+  "entry": 43,
+  "exit": 105,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 214,
+    "entry": 43,
+    "exit": 105
+   },
+   {
+    "len": 224,
+    "entry": 43,
+    "exit": 105
+   },
+   {
+    "len": 227,
+    "entry": 42,
+    "exit": 105
+   },
+   {
+    "len": 229,
+    "entry": 42,
+    "exit": 104
+   },
+   {
+    "len": 232,
+    "entry": 38,
+    "exit": 76
+   },
+   {
+    "len": 241,
+    "entry": 51,
+    "exit": 113
+   },
+   {
+    "len": 246,
+    "entry": 50,
+    "exit": 112
+   },
+   {
+    "len": 267,
+    "entry": 68,
+    "exit": 131
+   }
+  ]
+ },
+ {
+  "id": "don-t-stop-me-now-queen",
+  "title": "Don't Stop Me Now",
+  "artist": "Queen",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1978,
+  "energy": 8,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "HgzGwKwLmgM"
+  ],
+  "trackSec": 209,
+  "videoSec": null,
+  "entry": 51,
+  "exit": 86,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 204,
+    "entry": 51,
+    "exit": 86
+   },
+   {
+    "len": 206,
+    "entry": 51,
+    "exit": 117
+   },
+   {
+    "len": 209,
+    "entry": 51,
+    "exit": 86
+   },
+   {
+    "len": 211,
+    "entry": 51,
+    "exit": 86
+   },
+   {
+    "len": 213,
+    "entry": 52,
+    "exit": 118
+   },
+   {
+    "len": 216,
+    "entry": 56,
+    "exit": 91
+   },
+   {
+    "len": 218,
+    "entry": 52,
+    "exit": 118
+   }
+  ]
+ },
+ {
+  "id": "bohemian-rhapsody-queen",
+  "title": "Bohemian Rhapsody",
+  "artist": "Queen",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1975,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "fJ9rUzIMcZQ"
+  ],
+  "trackSec": 355,
+  "videoSec": null,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "we-will-rock-you-queen",
+  "title": "We Will Rock You",
+  "artist": "Queen",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1977,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "-tJYN-eG1zk"
+  ],
+  "trackSec": 135,
+  "videoSec": 135,
+  "entry": 29,
+  "exit": 67,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 121,
+    "entry": 23,
+    "exit": 95
+   },
+   {
+    "len": 129,
+    "entry": 22,
+    "exit": 60
+   },
+   {
+    "len": 131,
+    "entry": 23,
+    "exit": 61
+   },
+   {
+    "len": 135,
+    "entry": 29,
+    "exit": 67
+   },
+   {
+    "len": 146,
+    "entry": 23,
+    "exit": 61
+   },
+   {
+    "len": 148,
+    "entry": 48,
+    "exit": 85
+   },
+   {
+    "len": 159,
+    "entry": 23,
+    "exit": 61
+   },
+   {
+    "len": 192,
+    "entry": 23,
+    "exit": 95
+   },
+   {
+    "len": 240,
+    "entry": 23,
+    "exit": 95
+   },
+   {
+    "len": 264,
+    "entry": 24,
+    "exit": 61
+   },
+   {
+    "len": 268,
+    "entry": 23,
+    "exit": 61
+   },
+   {
+    "len": 277,
+    "entry": 23,
+    "exit": 61
+   },
+   {
+    "len": 293,
+    "entry": 23,
+    "exit": 61
+   },
+   {
+    "len": 301,
+    "entry": 23,
+    "exit": 60
+   },
+   {
+    "len": 303,
+    "entry": 23,
+    "exit": 95
+   }
+  ]
+ },
+ {
+  "id": "highway-to-hell-ac-dc",
+  "title": "Highway to Hell",
+  "artist": "AC/DC",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1979,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "l482T0yNkeo"
+  ],
+  "trackSec": 208,
+  "videoSec": null,
+  "entry": 52,
+  "exit": 124,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 208,
+    "entry": 52,
+    "exit": 124
+   },
+   {
+    "len": 210,
+    "entry": 52,
+    "exit": 124
+   },
+   {
+    "len": 220,
+    "entry": 52,
+    "exit": 124
+   },
+   {
+    "len": 223,
+    "entry": 52,
+    "exit": 124
+   },
+   {
+    "len": 234,
+    "entry": 52,
+    "exit": 124
+   },
+   {
+    "len": 2489,
+    "entry": 52,
+    "exit": 127
+   },
+   {
+    "len": 2492,
+    "entry": 52,
+    "exit": 127
+   }
+  ]
+ },
+ {
+  "id": "thunderstruck-ac-dc",
+  "title": "Thunderstruck",
+  "artist": "AC/DC",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1990,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "v2AC41dglnM"
+  ],
+  "trackSec": 293,
+  "videoSec": 293,
+  "entry": 159,
+  "exit": 222,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 291,
+    "entry": 152,
+    "exit": 232,
+    "late": true
+   },
+   {
+    "len": 293,
+    "entry": 159,
+    "exit": 222,
+    "late": true
+   },
+   {
+    "len": 295,
+    "entry": 152,
+    "exit": 232,
+    "late": true
+   },
+   {
+    "len": 300,
+    "entry": 161,
+    "exit": 235,
+    "late": true
+   },
+   {
+    "len": 394,
+    "entry": 161,
+    "exit": 235
+   },
+   {
+    "len": 403,
+    "entry": 152,
+    "exit": 232
+   }
+  ]
+ },
+ {
+  "id": "livin-on-a-prayer-bon-jovi",
+  "title": "Livin' on a Prayer",
+  "artist": "Bon Jovi",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1986,
+  "energy": 9,
+  "tags": [
+   "oktoberfest"
+  ],
+  "youtube": [
+   "lDK9QqIzhwk"
+  ],
+  "trackSec": 249,
+  "videoSec": 249,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 241,
+    "entry": 80,
+    "exit": 143
+   },
+   {
+    "len": 246,
+    "entry": 80,
+    "exit": 147
+   },
+   {
+    "len": 249,
+    "entry": 80,
+    "exit": 143
+   },
+   {
+    "len": 251,
+    "entry": 82,
+    "exit": 145
+   },
+   {
+    "len": 253,
+    "entry": 80,
+    "exit": 143
+   },
+   {
+    "len": 256,
+    "entry": 80,
+    "exit": 143
+   },
+   {
+    "len": 284,
+    "entry": 80,
+    "exit": 143
+   },
+   {
+    "len": 295,
+    "entry": 80,
+    "exit": 143
+   },
+   {
+    "len": 305,
+    "entry": 80,
+    "exit": 143
+   },
+   {
+    "len": 309,
+    "entry": 80,
+    "exit": 143
+   },
+   {
+    "len": 311,
+    "entry": 80,
+    "exit": 143
+   }
+  ]
+ },
+ {
+  "id": "sweet-child-o-mine-guns-n-roses",
+  "title": "Sweet Child O' Mine",
+  "artist": "Guns N' Roses",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1987,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "1w7OgIMMRc4"
+  ],
+  "trackSec": 303,
+  "videoSec": 303,
+  "entry": 60,
+  "exit": 123,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 239,
+    "entry": 75,
+    "exit": 138
+   },
+   {
+    "len": 303,
+    "entry": 60,
+    "exit": 123
+   },
+   {
+    "len": 312,
+    "entry": 79,
+    "exit": 148
+   },
+   {
+    "len": 353,
+    "entry": 75,
+    "exit": 137
+   },
+   {
+    "len": 355,
+    "entry": 75,
+    "exit": 138
+   },
+   {
+    "len": 404,
+    "entry": 75,
+    "exit": 138
+   },
+   {
+    "len": 528,
+    "entry": 61,
+    "exit": 123
+   }
+  ]
+ },
+ {
+  "id": "smells-like-teen-spirit-nirvana",
+  "title": "Smells Like Teen Spirit",
+  "artist": "Nirvana",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1991,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "hTWKbfoikeg"
+  ],
+  "trackSec": 278,
+  "videoSec": 278,
+  "entry": 42,
+  "exit": 86,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 180,
+    "entry": 49,
+    "exit": 97
+   },
+   {
+    "len": 202,
+    "entry": 49,
+    "exit": 97
+   },
+   {
+    "len": 275,
+    "entry": 49,
+    "exit": 97
+   },
+   {
+    "len": 279,
+    "entry": 42,
+    "exit": 86
+   },
+   {
+    "len": 284,
+    "entry": 49,
+    "exit": 97
+   },
+   {
+    "len": 292,
+    "entry": 42,
+    "exit": 102
+   },
+   {
+    "len": 298,
+    "entry": 49,
+    "exit": 97
+   },
+   {
+    "len": 301,
+    "entry": 50,
+    "exit": 94
+   }
+  ]
+ },
+ {
+  "id": "seven-nation-army-the-white-stripes",
+  "title": "Seven Nation Army",
+  "artist": "The White Stripes",
+  "lang": "en",
+  "genre": "rock",
+  "year": 2003,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "0J2QdDbelmY"
+  ],
+  "trackSec": 238,
+  "videoSec": 238,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "africa-toto",
+  "title": "Africa",
+  "artist": "Toto",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1982,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "FTQbiNvZqaY"
+  ],
+  "trackSec": 271,
+  "videoSec": 271,
+  "entry": 76,
+  "exit": 142,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 260,
+    "entry": 75,
+    "exit": 112
+   },
+   {
+    "len": 262,
+    "entry": 69,
+    "exit": 131
+   },
+   {
+    "len": 267,
+    "entry": 76,
+    "exit": 142
+   },
+   {
+    "len": 272,
+    "entry": 68,
+    "exit": 136
+   },
+   {
+    "len": 275,
+    "entry": 76,
+    "exit": 142
+   },
+   {
+    "len": 294,
+    "entry": 76,
+    "exit": 142
+   },
+   {
+    "len": 296,
+    "entry": 76,
+    "exit": 144
+   },
+   {
+    "len": 298,
+    "entry": 75,
+    "exit": 140
+   },
+   {
+    "len": 499,
+    "entry": 76,
+    "exit": 142
+   },
+   {
+    "len": 1071,
+    "entry": 76,
+    "exit": 142
+   }
+  ]
+ },
+ {
+  "id": "take-on-me-a-ha",
+  "title": "Take On Me",
+  "artist": "a-ha",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1984,
+  "energy": 8,
+  "tags": [
+   "throwback"
+  ],
+  "youtube": [
+   "djV11Xbc914"
+  ],
+  "trackSec": 225,
+  "videoSec": null,
+  "entry": 50,
+  "exit": 111,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 191,
+    "entry": 50,
+    "exit": 111
+   },
+   {
+    "len": 197,
+    "entry": 50,
+    "exit": 112
+   },
+   {
+    "len": 218,
+    "entry": 50,
+    "exit": 115
+   },
+   {
+    "len": 220,
+    "entry": 51,
+    "exit": 108
+   },
+   {
+    "len": 225,
+    "entry": 50,
+    "exit": 111
+   },
+   {
+    "len": 228,
+    "entry": 53,
+    "exit": 117
+   },
+   {
+    "len": 230,
+    "entry": 50,
+    "exit": 114
+   },
+   {
+    "len": 244,
+    "entry": 50,
+    "exit": 114
+   },
+   {
+    "len": 254,
+    "entry": 34,
+    "exit": 102
+   },
+   {
+    "len": 289,
+    "entry": 50,
+    "exit": 111
+   },
+   {
+    "len": 355,
+    "entry": 50,
+    "exit": 111
+   }
+  ]
+ },
+ {
+  "id": "i-love-rock-n-roll-joan-jett",
+  "title": "I Love Rock 'n' Roll",
+  "artist": "Joan Jett & the Blackhearts",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1981,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "d9jhDwxt22Y",
+   "wMsazR6Tnf8"
+  ],
+  "trackSec": 177,
+  "videoSec": null,
+  "entry": 30,
+  "exit": 96,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 175,
+    "entry": 31,
+    "exit": 92
+   },
+   {
+    "len": 177,
+    "entry": 30,
+    "exit": 96
+   },
+   {
+    "len": 180,
+    "entry": 31,
+    "exit": 96
+   },
+   {
+    "len": 221,
+    "entry": 58,
+    "exit": 123
+   },
+   {
+    "len": 263,
+    "entry": 30,
+    "exit": 96
+   }
+  ]
+ },
+ {
+  "id": "summer-of-69-bryan-adams",
+  "title": "Summer of '69",
+  "artist": "Bryan Adams",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1984,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "9f06QZCVUHg"
+  ],
+  "trackSec": 207,
+  "videoSec": 207,
+  "entry": 69,
+  "exit": 132,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 156,
+    "entry": 69,
+    "exit": 132,
+    "late": true
+   },
+   {
+    "len": 203,
+    "entry": 71,
+    "exit": 135
+   },
+   {
+    "len": 208,
+    "entry": 69,
+    "exit": 132
+   },
+   {
+    "len": 213,
+    "entry": 68,
+    "exit": 131
+   },
+   {
+    "len": 217,
+    "entry": 69,
+    "exit": 132
+   },
+   {
+    "len": 221,
+    "entry": 70,
+    "exit": 134
+   },
+   {
+    "len": 249,
+    "entry": 69,
+    "exit": 131
+   }
+  ]
+ },
+ {
+  "id": "eye-of-the-tiger-survivor",
+  "title": "Eye of the Tiger",
+  "artist": "Survivor",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1982,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "S-LO6dctBms",
+   "btPJPFnesV4"
+  ],
+  "trackSec": 244,
+  "videoSec": 244,
+  "entry": 82,
+  "exit": 146,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 130,
+    "entry": 82,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 227,
+    "entry": 82,
+    "exit": 144
+   },
+   {
+    "len": 229,
+    "entry": 83,
+    "exit": 145
+   },
+   {
+    "len": 240,
+    "entry": 83,
+    "exit": 145
+   },
+   {
+    "len": 243,
+    "entry": 82,
+    "exit": 145
+   },
+   {
+    "len": 245,
+    "entry": 82,
+    "exit": 146
+   },
+   {
+    "len": 248,
+    "entry": 82,
+    "exit": 146
+   },
+   {
+    "len": 251,
+    "entry": 82,
+    "exit": 146
+   },
+   {
+    "len": 254,
+    "entry": 82,
+    "exit": 146
+   },
+   {
+    "len": 257,
+    "entry": 82,
+    "exit": 146
+   },
+   {
+    "len": 263,
+    "entry": 82,
+    "exit": 146
+   },
+   {
+    "len": 275,
+    "entry": 82,
+    "exit": 146
+   },
+   {
+    "len": 356,
+    "entry": 82,
+    "exit": 146
+   },
+   {
+    "len": 2302,
+    "entry": 82,
+    "exit": 146
+   }
+  ]
+ },
+ {
+  "id": "the-final-countdown-europe",
+  "title": "The Final Countdown",
+  "artist": "Europe",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1986,
+  "energy": 9,
+  "tags": [
+   "apres-ski"
+  ],
+  "youtube": [
+   "9jK-NcRmVcw"
+  ],
+  "trackSec": 296,
+  "videoSec": 296,
+  "entry": 116,
+  "exit": 189,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 237,
+    "entry": 65,
+    "exit": 135
+   },
+   {
+    "len": 239,
+    "entry": 65,
+    "exit": 138
+   },
+   {
+    "len": 242,
+    "entry": 65,
+    "exit": 139
+   },
+   {
+    "len": 297,
+    "entry": 116,
+    "exit": 189
+   },
+   {
+    "len": 307,
+    "entry": 116,
+    "exit": 189
+   },
+   {
+    "len": 310,
+    "entry": 116,
+    "exit": 189
+   },
+   {
+    "len": 312,
+    "entry": 117,
+    "exit": 190
+   },
+   {
+    "len": 350,
+    "entry": 116,
+    "exit": 189
+   }
+  ]
+ },
+ {
+  "id": "jump-van-halen",
+  "title": "Jump",
+  "artist": "Van Halen",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1983,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "SwYN7mTi6HM"
+  ],
+  "trackSec": 242,
+  "videoSec": 242,
+  "entry": 59,
+  "exit": 137,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 220,
+    "entry": 51,
+    "exit": 113
+   },
+   {
+    "len": 240,
+    "entry": 64,
+    "exit": 128
+   },
+   {
+    "len": 242,
+    "entry": 60,
+    "exit": 137
+   },
+   {
+    "len": 245,
+    "entry": 59,
+    "exit": 137
+   },
+   {
+    "len": 248,
+    "entry": 66,
+    "exit": 130
+   },
+   {
+    "len": 250,
+    "entry": 60,
+    "exit": 125
+   },
+   {
+    "len": 267,
+    "entry": 60,
+    "exit": 137
+   },
+   {
+    "len": 348,
+    "entry": 60,
+    "exit": 137
+   }
+  ]
+ },
+ {
+  "id": "should-i-stay-or-should-i-go-the-clash",
+  "title": "Should I Stay or Should I Go",
+  "artist": "The Clash",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1982,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "oGIFublvDes"
+  ],
+  "trackSec": 188,
+  "videoSec": null,
+  "entry": 61,
+  "exit": 125,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 181,
+    "entry": 61,
+    "exit": 125
+   },
+   {
+    "len": 186,
+    "entry": 61,
+    "exit": 126
+   },
+   {
+    "len": 188,
+    "entry": 61,
+    "exit": 125
+   },
+   {
+    "len": 190,
+    "entry": 61,
+    "exit": 125
+   }
+  ]
+ },
+ {
+  "id": "wonderwall-oasis",
+  "title": "Wonderwall",
+  "artist": "Oasis",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1995,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "bx1Bh8ZvH84"
+  ],
+  "trackSec": 278,
+  "videoSec": 278,
+  "entry": 74,
+  "exit": 109,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 165,
+    "entry": 77,
+    "exit": 142,
+    "late": true
+   },
+   {
+    "len": 232,
+    "entry": 26,
+    "exit": 64
+   },
+   {
+    "len": 237,
+    "entry": 55,
+    "exit": 93
+   },
+   {
+    "len": 254,
+    "entry": 76,
+    "exit": 142
+   },
+   {
+    "len": 257,
+    "entry": 75,
+    "exit": 139
+   },
+   {
+    "len": 259,
+    "entry": 77,
+    "exit": 142
+   },
+   {
+    "len": 261,
+    "entry": 74,
+    "exit": 109
+   },
+   {
+    "len": 265,
+    "entry": 74,
+    "exit": 109
+   },
+   {
+    "len": 277,
+    "entry": 92,
+    "exit": 158
+   },
+   {
+    "len": 279,
+    "entry": 77,
+    "exit": 142
+   },
+   {
+    "len": 290,
+    "entry": 87,
+    "exit": 127
+   },
+   {
+    "len": 392,
+    "entry": 78,
+    "exit": 144
+   }
+  ]
+ },
+ {
+  "id": "song-2-blur",
+  "title": "Song 2",
+  "artist": "Blur",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1997,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "SSbBvKaM6sk"
+  ],
+  "trackSec": 123,
+  "videoSec": 123,
+  "entry": 43,
+  "exit": null,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 80,
+    "entry": 43,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 112,
+    "entry": 43,
+    "exit": null
+   },
+   {
+    "len": 121,
+    "entry": 43,
+    "exit": null
+   },
+   {
+    "len": 123,
+    "entry": 43,
+    "exit": null
+   },
+   {
+    "len": 125,
+    "entry": 43,
+    "exit": 118
+   },
+   {
+    "len": 127,
+    "entry": 43,
+    "exit": 118
+   },
+   {
+    "len": 131,
+    "entry": 43,
+    "exit": 119
+   },
+   {
+    "len": 134,
+    "entry": 45,
+    "exit": 120
+   },
+   {
+    "len": 210,
+    "entry": 43,
+    "exit": 118
+   },
+   {
+    "len": 244,
+    "entry": 43,
+    "exit": 118
+   }
+  ]
+ },
+ {
+  "id": "sweet-caroline-neil-diamond",
+  "title": "Sweet Caroline",
+  "artist": "Neil Diamond",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1969,
+  "energy": 8,
+  "tags": [
+   "oktoberfest",
+   "ballermann",
+   "hochzeit"
+  ],
+  "youtube": [
+   "GmK5_lnQUbE"
+  ],
+  "trackSec": 204,
+  "videoSec": null,
+  "entry": 56,
+  "exit": 129,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 188,
+    "entry": 56,
+    "exit": 129
+   },
+   {
+    "len": 201,
+    "entry": 62,
+    "exit": 128
+   },
+   {
+    "len": 204,
+    "entry": 56,
+    "exit": 129
+   },
+   {
+    "len": 207,
+    "entry": 56,
+    "exit": 129
+   },
+   {
+    "len": 209,
+    "entry": 51,
+    "exit": 114
+   },
+   {
+    "len": 211,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 224,
+    "entry": 56,
+    "exit": 129
+   },
+   {
+    "len": 275,
+    "entry": 56,
+    "exit": 129
+   },
+   {
+    "len": 402,
+    "entry": 56,
+    "exit": 129
+   },
+   {
+    "len": 2411,
+    "entry": 56,
+    "exit": 129
+   }
+  ]
+ },
+ {
+  "id": "take-me-home-country-roads-john-denver",
+  "title": "Take Me Home, Country Roads",
+  "artist": "John Denver",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1971,
+  "energy": 7,
+  "tags": [
+   "oktoberfest",
+   "apres-ski"
+  ],
+  "youtube": [
+   "1vrEljMfXYo"
+  ],
+  "trackSec": 198,
+  "videoSec": null,
+  "entry": 28,
+  "exit": 104,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 63,
+    "entry": 28,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 138,
+    "entry": 29,
+    "exit": 103
+   },
+   {
+    "len": 151,
+    "entry": 28,
+    "exit": 104
+   },
+   {
+    "len": 182,
+    "entry": 28,
+    "exit": 104
+   },
+   {
+    "len": 188,
+    "entry": 33,
+    "exit": 102
+   },
+   {
+    "len": 191,
+    "entry": 29,
+    "exit": 104
+   },
+   {
+    "len": 194,
+    "entry": 29,
+    "exit": 104
+   },
+   {
+    "len": 196,
+    "entry": 29,
+    "exit": 104
+   },
+   {
+    "len": 198,
+    "entry": 28,
+    "exit": 104
+   },
+   {
+    "len": 230,
+    "entry": 28,
+    "exit": 104
+   }
+  ]
+ },
+ {
+  "id": "dancing-queen-abba",
+  "title": "Dancing Queen",
+  "artist": "ABBA",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1976,
+  "energy": 8,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "xFrGuyw1V8s"
+  ],
+  "trackSec": 233,
+  "videoSec": 233,
+  "entry": 24,
+  "exit": 89,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 219,
+    "entry": 20,
+    "exit": 83
+   },
+   {
+    "len": 223,
+    "entry": 19,
+    "exit": 82
+   },
+   {
+    "len": 231,
+    "entry": 24,
+    "exit": 86
+   },
+   {
+    "len": 233,
+    "entry": 24,
+    "exit": 86
+   },
+   {
+    "len": 254,
+    "entry": 19,
+    "exit": 82
+   },
+   {
+    "len": 279,
+    "entry": 19,
+    "exit": 82
+   },
+   {
+    "len": 355,
+    "entry": 19,
+    "exit": 82
+   },
+   {
+    "len": 425,
+    "entry": 19,
+    "exit": 82
+   }
+  ]
+ },
+ {
+  "id": "mamma-mia-abba",
+  "title": "Mamma Mia",
+  "artist": "ABBA",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1975,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "unfzfe8f9NI"
+  ],
+  "trackSec": 210,
+  "videoSec": 210,
+  "entry": 41,
+  "exit": 84,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 199,
+    "entry": 41,
+    "exit": 89
+   },
+   {
+    "len": 201,
+    "entry": 40,
+    "exit": 84
+   },
+   {
+    "len": 211,
+    "entry": 40,
+    "exit": 84
+   },
+   {
+    "len": 213,
+    "entry": 40,
+    "exit": 83
+   },
+   {
+    "len": 215,
+    "entry": 40,
+    "exit": 84
+   },
+   {
+    "len": 219,
+    "entry": 42,
+    "exit": 90
+   },
+   {
+    "len": 225,
+    "entry": 40,
+    "exit": 83
+   }
+  ]
+ },
+ {
+  "id": "i-m-gonna-be-the-proclaimers",
+  "title": "I'm Gonna Be (500 Miles)",
+  "artist": "The Proclaimers",
+  "lang": "en",
+  "genre": "rock",
+  "year": 1988,
+  "energy": 8,
+  "tags": [
+   "oktoberfest"
+  ],
+  "youtube": [
+   "oUv0NbjbGzQ",
+   "tbNlMtqrYS0"
+  ],
+  "trackSec": 219,
+  "videoSec": 219,
+  "entry": 30,
+  "exit": 94,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 206,
+    "entry": 35,
+    "exit": 111
+   },
+   {
+    "len": 213,
+    "entry": 35,
+    "exit": 111
+   },
+   {
+    "len": 215,
+    "entry": 38,
+    "exit": 113
+   },
+   {
+    "len": 217,
+    "entry": 35,
+    "exit": 111
+   },
+   {
+    "len": 219,
+    "entry": 30,
+    "exit": 94
+   },
+   {
+    "len": 222,
+    "entry": 35,
+    "exit": 110
+   },
+   {
+    "len": 224,
+    "entry": 35,
+    "exit": 111
+   },
+   {
+    "len": 260,
+    "entry": 35,
+    "exit": 111
+   }
+  ]
+ },
+ {
+  "id": "angels-robbie-williams",
+  "title": "Angels",
+  "artist": "Robbie Williams",
+  "lang": "en",
+  "genre": "love",
+  "year": 1997,
+  "energy": 6,
+  "tags": [
+   "oktoberfest"
+  ],
+  "youtube": [
+   "luwAMFcc2f8"
+  ],
+  "trackSec": 265,
+  "videoSec": null,
+  "entry": 54,
+  "exit": 97,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 236,
+    "entry": 54,
+    "exit": 98
+   },
+   {
+    "len": 238,
+    "entry": 55,
+    "exit": 98
+   },
+   {
+    "len": 262,
+    "entry": 52,
+    "exit": 95
+   },
+   {
+    "len": 265,
+    "entry": 54,
+    "exit": 97
+   },
+   {
+    "len": 267,
+    "entry": 55,
+    "exit": 98
+   },
+   {
+    "len": 272,
+    "entry": 54,
+    "exit": 97
+   },
+   {
+    "len": 288,
+    "entry": 53,
+    "exit": 96
+   }
+  ]
+ },
+ {
+  "id": "perfect-ed-sheeran",
+  "title": "Perfect",
+  "artist": "Ed Sheeran",
+  "lang": "en",
+  "genre": "love",
+  "year": 2017,
+  "energy": 4,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "2Vv-BfVoq4g"
+  ],
+  "trackSec": 282,
+  "videoSec": 282,
+  "entry": 79,
+  "exit": 142,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 257,
+    "entry": 65,
+    "exit": 130
+   },
+   {
+    "len": 259,
+    "entry": 60,
+    "exit": 124
+   },
+   {
+    "len": 263,
+    "entry": 61,
+    "exit": 125
+   },
+   {
+    "len": 265,
+    "entry": 165,
+    "exit": 231,
+    "late": true
+   },
+   {
+    "len": 267,
+    "entry": 64,
+    "exit": 127
+   },
+   {
+    "len": 280,
+    "entry": 79,
+    "exit": 142
+   },
+   {
+    "len": 282,
+    "entry": 79,
+    "exit": 142
+   },
+   {
+    "len": 288,
+    "entry": 79,
+    "exit": 142
+   },
+   {
+    "len": 354,
+    "entry": 79,
+    "exit": 142
+   }
+  ]
+ },
+ {
+  "id": "thinking-out-loud-ed-sheeran",
+  "title": "Thinking Out Loud",
+  "artist": "Ed Sheeran",
+  "lang": "en",
+  "genre": "love",
+  "year": 2014,
+  "energy": 4,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "lp-EO5I60KA"
+  ],
+  "trackSec": 282,
+  "videoSec": null,
+  "entry": 76,
+  "exit": 139,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 180,
+    "entry": 84,
+    "exit": 147,
+    "late": true
+   },
+   {
+    "len": 266,
+    "entry": 71,
+    "exit": 137
+   },
+   {
+    "len": 275,
+    "entry": 76,
+    "exit": 139
+   },
+   {
+    "len": 277,
+    "entry": 76,
+    "exit": 138
+   },
+   {
+    "len": 282,
+    "entry": 76,
+    "exit": 139
+   },
+   {
+    "len": 286,
+    "entry": 76,
+    "exit": 139
+   },
+   {
+    "len": 289,
+    "entry": 84,
+    "exit": 147
+   },
+   {
+    "len": 292,
+    "entry": 74,
+    "exit": 137
+   },
+   {
+    "len": 297,
+    "entry": 84,
+    "exit": 147
+   },
+   {
+    "len": 301,
+    "entry": 75,
+    "exit": 139
+   }
+  ]
+ },
+ {
+  "id": "all-of-me-john-legend",
+  "title": "All of Me",
+  "artist": "John Legend",
+  "lang": "en",
+  "genre": "love",
+  "year": 2013,
+  "energy": 3,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "450p7goxZqg"
+  ],
+  "trackSec": 307,
+  "videoSec": 307,
+  "entry": 47,
+  "exit": 109,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 179,
+    "entry": 38,
+    "exit": 98
+   },
+   {
+    "len": 182,
+    "entry": 40,
+    "exit": 99
+   },
+   {
+    "len": 254,
+    "entry": 39,
+    "exit": 99
+   },
+   {
+    "len": 268,
+    "entry": 39,
+    "exit": 101
+   },
+   {
+    "len": 270,
+    "entry": 39,
+    "exit": 99
+   },
+   {
+    "len": 285,
+    "entry": 47,
+    "exit": 109
+   },
+   {
+    "len": 307,
+    "entry": 47,
+    "exit": 109
+   }
+  ]
+ },
+ {
+  "id": "a-thousand-years-christina-perri",
+  "title": "A Thousand Years",
+  "artist": "Christina Perri",
+  "lang": "en",
+  "genre": "love",
+  "year": 2011,
+  "energy": 3,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "rtOvBOTyX00"
+  ],
+  "trackSec": 285,
+  "videoSec": null,
+  "entry": 53,
+  "exit": 89,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 270,
+    "entry": 53,
+    "exit": 121
+   },
+   {
+    "len": 285,
+    "entry": 53,
+    "exit": 89
+   },
+   {
+    "len": 288,
+    "entry": 53,
+    "exit": 121
+   },
+   {
+    "len": 290,
+    "entry": 59,
+    "exit": 126
+   }
+  ]
+ },
+ {
+  "id": "can-t-help-falling-in-love-elvis-presley",
+  "title": "Can't Help Falling in Love",
+  "artist": "Elvis Presley",
+  "lang": "en",
+  "genre": "love",
+  "year": 1961,
+  "energy": 3,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "vGJTaP6anOU"
+  ],
+  "trackSec": 181,
+  "videoSec": null,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "i-will-always-love-you-whitney-houston",
+  "title": "I Will Always Love You",
+  "artist": "Whitney Houston",
+  "lang": "en",
+  "genre": "love",
+  "year": 1992,
+  "energy": 4,
+  "tags": [],
+  "youtube": [
+   "3JWTaaS7LdU"
+  ],
+  "trackSec": 271,
+  "videoSec": null,
+  "entry": 42,
+  "exit": 127,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 262,
+    "entry": 38,
+    "exit": 105
+   },
+   {
+    "len": 264,
+    "entry": 48,
+    "exit": 112
+   },
+   {
+    "len": 266,
+    "entry": 37,
+    "exit": 117
+   },
+   {
+    "len": 268,
+    "entry": 44,
+    "exit": 126
+   },
+   {
+    "len": 271,
+    "entry": 42,
+    "exit": 127
+   },
+   {
+    "len": 274,
+    "entry": 41,
+    "exit": 108
+   },
+   {
+    "len": 281,
+    "entry": 42,
+    "exit": 127
+   }
+  ]
+ },
+ {
+  "id": "halo-beyonce",
+  "title": "Halo",
+  "artist": "Beyoncé",
+  "lang": "en",
+  "genre": "love",
+  "year": 2008,
+  "energy": 5,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "bnVUHWCynig"
+  ],
+  "trackSec": 225,
+  "videoSec": 225,
+  "entry": 48,
+  "exit": 87,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 200,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 224,
+    "entry": 60,
+    "exit": 99
+   },
+   {
+    "len": 230,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 262,
+    "entry": 61,
+    "exit": 99
+   },
+   {
+    "len": 264,
+    "entry": 61,
+    "exit": 99
+   }
+  ]
+ },
+ {
+  "id": "make-you-feel-my-love-adele",
+  "title": "Make You Feel My Love",
+  "artist": "Adele",
+  "lang": "en",
+  "genre": "love",
+  "year": 2008,
+  "energy": 3,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "0put0_a--Ng"
+  ],
+  "trackSec": 212,
+  "videoSec": null,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "just-the-way-you-are-bruno-mars",
+  "title": "Just the Way You Are",
+  "artist": "Bruno Mars",
+  "lang": "en",
+  "genre": "love",
+  "year": 2010,
+  "energy": 6,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "LjhCEhWiKXk"
+  ],
+  "trackSec": 221,
+  "videoSec": null,
+  "entry": 49,
+  "exit": 86,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 214,
+    "entry": 46,
+    "exit": 87
+   },
+   {
+    "len": 216,
+    "entry": 50,
+    "exit": 88
+   },
+   {
+    "len": 218,
+    "entry": 50,
+    "exit": 88
+   },
+   {
+    "len": 221,
+    "entry": 49,
+    "exit": 86
+   },
+   {
+    "len": 224,
+    "entry": 55,
+    "exit": 92
+   },
+   {
+    "len": 237,
+    "entry": 50,
+    "exit": 88
+   },
+   {
+    "len": 242,
+    "entry": 66,
+    "exit": 104
+   },
+   {
+    "len": 248,
+    "entry": 50,
+    "exit": 87
+   },
+   {
+    "len": 290,
+    "entry": 49,
+    "exit": 86
+   },
+   {
+    "len": 337,
+    "entry": 49,
+    "exit": 86
+   }
+  ]
+ },
+ {
+  "id": "marry-you-bruno-mars",
+  "title": "Marry You",
+  "artist": "Bruno Mars",
+  "lang": "en",
+  "genre": "love",
+  "year": 2010,
+  "energy": 7,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "dElRVQFqj-k"
+  ],
+  "trackSec": 227,
+  "videoSec": 227,
+  "entry": 11,
+  "exit": 74,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 222,
+    "entry": 62,
+    "exit": 98
+   },
+   {
+    "len": 226,
+    "entry": 12,
+    "exit": 75
+   },
+   {
+    "len": 228,
+    "entry": 11,
+    "exit": 74
+   },
+   {
+    "len": 230,
+    "entry": 12,
+    "exit": 76
+   }
+  ]
+ },
+ {
+  "id": "die-with-a-smile-lady-gaga",
+  "title": "Die With A Smile",
+  "artist": "Lady Gaga & Bruno Mars",
+  "lang": "en",
+  "genre": "love",
+  "year": 2024,
+  "energy": 5,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "kPa7bsKwL-c"
+  ],
+  "trackSec": 252,
+  "videoSec": 252,
+  "entry": 28,
+  "exit": 82,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 95,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 134,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 180,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 196,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 221,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 239,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 250,
+    "entry": 29,
+    "exit": 82
+   },
+   {
+    "len": 252,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 269,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 281,
+    "entry": 44,
+    "exit": 98
+   },
+   {
+    "len": 297,
+    "entry": 28,
+    "exit": 82
+   },
+   {
+    "len": 321,
+    "entry": 28,
+    "exit": 82
+   }
+  ]
+ },
+ {
+  "id": "shallow-lady-gaga",
+  "title": "Shallow",
+  "artist": "Lady Gaga & Bradley Cooper",
+  "lang": "en",
+  "genre": "love",
+  "year": 2018,
+  "energy": 5,
+  "tags": [],
+  "youtube": [
+   "bo_efYhYU2A"
+  ],
+  "trackSec": 216,
+  "videoSec": null,
+  "entry": 25,
+  "exit": 90,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 209,
+    "entry": 25,
+    "exit": 90
+   },
+   {
+    "len": 212,
+    "entry": 24,
+    "exit": 90
+   },
+   {
+    "len": 216,
+    "entry": 25,
+    "exit": 90
+   },
+   {
+    "len": 237,
+    "entry": 25,
+    "exit": 90
+   },
+   {
+    "len": 482,
+    "entry": 25,
+    "exit": 90
+   }
+  ]
+ },
+ {
+  "id": "kiss-me-sixpence-none-the-richer",
+  "title": "Kiss Me",
+  "artist": "Sixpence None the Richer",
+  "lang": "en",
+  "genre": "love",
+  "year": 1997,
+  "energy": 5,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "8N-qO3sPMjc"
+  ],
+  "trackSec": 210,
+  "videoSec": null,
+  "entry": 39,
+  "exit": 102,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 80,
+    "entry": 39,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 181,
+    "entry": 39,
+    "exit": 102
+   },
+   {
+    "len": 191,
+    "entry": 39,
+    "exit": 102
+   },
+   {
+    "len": 194,
+    "entry": 36,
+    "exit": 99
+   },
+   {
+    "len": 197,
+    "entry": 40,
+    "exit": 103
+   },
+   {
+    "len": 199,
+    "entry": 40,
+    "exit": 103
+   },
+   {
+    "len": 201,
+    "entry": 40,
+    "exit": 102
+   },
+   {
+    "len": 203,
+    "entry": 40,
+    "exit": 103
+   },
+   {
+    "len": 206,
+    "entry": 39,
+    "exit": 102
+   },
+   {
+    "len": 210,
+    "entry": 39,
+    "exit": 102
+   },
+   {
+    "len": 214,
+    "entry": 40,
+    "exit": 103
+   },
+   {
+    "len": 219,
+    "entry": 39,
+    "exit": 102
+   },
+   {
+    "len": 244,
+    "entry": 39,
+    "exit": 102
+   },
+   {
+    "len": 318,
+    "entry": 39,
+    "exit": 102
+   }
+  ]
+ },
+ {
+  "id": "hier-kommt-alex-die-toten-hosen",
+  "title": "Hier kommt Alex",
+  "artist": "Die Toten Hosen",
+  "lang": "de",
+  "genre": "deutschrock",
+  "year": 1988,
+  "energy": 8,
+  "tags": [
+   "oktoberfest"
+  ],
+  "youtube": [
+   "6z8o7qAIlIU"
+  ],
+  "trackSec": 234,
+  "videoSec": null,
+  "entry": 59,
+  "exit": 101,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 181,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 218,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 227,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 229,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 231,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 234,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 236,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 238,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 240,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 245,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 248,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 260,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 268,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 271,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 300,
+    "entry": 59,
+    "exit": 101
+   },
+   {
+    "len": 929,
+    "entry": 59,
+    "exit": 101
+   }
+  ]
+ },
+ {
+  "id": "das-beste-silbermond",
+  "title": "Das Beste",
+  "artist": "Silbermond",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2006,
+  "energy": 4,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "LyYAQHDMqfA"
+  ],
+  "trackSec": 270,
+  "videoSec": 270,
+  "entry": 51,
+  "exit": 96,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 265,
+    "entry": 52,
+    "exit": 96
+   },
+   {
+    "len": 268,
+    "entry": 52,
+    "exit": 96
+   },
+   {
+    "len": 270,
+    "entry": 51,
+    "exit": 96
+   },
+   {
+    "len": 285,
+    "entry": 52,
+    "exit": 96
+   },
+   {
+    "len": 411,
+    "entry": 52,
+    "exit": 96
+   },
+   {
+    "len": 466,
+    "entry": 52,
+    "exit": 96
+   }
+  ]
+ },
+ {
+  "id": "du-hast-den-schonsten-arsch-der-welt-alex-christensen",
+  "title": "Du hast den schönsten Arsch der Welt",
+  "artist": "Alex Christensen",
+  "lang": "de",
+  "genre": "ballermann",
+  "year": 2007,
+  "energy": 9,
+  "tags": [
+   "apres-ski"
+  ],
+  "youtube": [
+   "CQian1hYNaA"
+  ],
+  "trackSec": 155,
+  "videoSec": null,
+  "entry": 14,
+  "exit": 82,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 134,
+    "entry": 12,
+    "exit": 55
+   },
+   {
+    "len": 155,
+    "entry": 14,
+    "exit": 82
+   }
+  ]
+ },
+ {
+  "id": "ein-bi-chen-frieden-nicole",
+  "title": "Ein bißchen Frieden",
+  "artist": "Nicole",
+  "lang": "de",
+  "genre": "schlager",
+  "year": 1982,
+  "energy": 4,
+  "tags": [],
+  "youtube": [
+   "GGaXOdJ9kE4"
+  ],
+  "trackSec": 183,
+  "videoSec": 183,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 180,
+    "entry": 51,
+    "exit": 88
+   },
+   {
+    "len": 182,
+    "entry": 52,
+    "exit": 87
+   }
+  ]
+ },
+ {
+  "id": "baller-abor",
+  "title": "Baller",
+  "artist": "Abor & Tynna",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2025,
+  "energy": 8,
+  "tags": [
+   "edm"
+  ],
+  "youtube": [
+   "ETZ96rSw25g"
+  ],
+  "trackSec": 167,
+  "videoSec": 167,
+  "entry": 18,
+  "exit": 73,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 160,
+    "entry": 49,
+    "exit": 87
+   },
+   {
+    "len": 167,
+    "entry": 18,
+    "exit": 73
+   },
+   {
+    "len": 171,
+    "entry": 49,
+    "exit": 87
+   },
+   {
+    "len": 175,
+    "entry": 18,
+    "exit": 73
+   },
+   {
+    "len": 180,
+    "entry": 49,
+    "exit": 87
+   },
+   {
+    "len": 182,
+    "entry": 18,
+    "exit": 73
+   },
+   {
+    "len": 204,
+    "entry": 18,
+    "exit": 73
+   },
+   {
+    "len": 219,
+    "entry": 18,
+    "exit": 73
+   },
+   {
+    "len": 221,
+    "entry": 18,
+    "exit": 73
+   }
+  ]
+ },
+ {
+  "id": "kein-wort-juju",
+  "title": "Kein Wort",
+  "artist": "Juju",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2020,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "fm_hC0bjJ5M"
+  ],
+  "trackSec": 162,
+  "videoSec": null,
+  "entry": 11,
+  "exit": 84,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 160,
+    "entry": 11,
+    "exit": 84
+   },
+   {
+    "len": 162,
+    "entry": 11,
+    "exit": 84
+   },
+   {
+    "len": 191,
+    "entry": 11,
+    "exit": 85
+   }
+  ]
+ },
+ {
+  "id": "bonnie-and-clyde-loredana",
+  "title": "Bonnie & Clyde",
+  "artist": "Loredana",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2018,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "K_VSYdbgZIY"
+  ],
+  "trackSec": 176,
+  "videoSec": null,
+  "entry": 10,
+  "exit": 93,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 174,
+    "entry": 10,
+    "exit": 93
+   },
+   {
+    "len": 176,
+    "entry": 10,
+    "exit": 93
+   },
+   {
+    "len": 178,
+    "entry": 10,
+    "exit": 93
+   },
+   {
+    "len": 229,
+    "entry": 32,
+    "exit": 115
+   },
+   {
+    "len": 233,
+    "entry": 10,
+    "exit": 93
+   }
+  ]
+ },
+ {
+  "id": "easy-cro",
+  "title": "Easy",
+  "artist": "Cro",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2011,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "4wOoLLDXbDY"
+  ],
+  "trackSec": 195,
+  "videoSec": 195,
+  "entry": 155,
+  "exit": null,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 172,
+    "entry": 109,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 195,
+    "entry": 155,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 274,
+    "entry": 155,
+    "exit": 220,
+    "late": true
+   },
+   {
+    "len": 288,
+    "entry": 155,
+    "exit": 220,
+    "late": true
+   }
+  ]
+ },
+ {
+  "id": "einmal-um-die-welt-cro",
+  "title": "Einmal um die Welt",
+  "artist": "Cro",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2012,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "u2pySXCmwpc"
+  ],
+  "trackSec": 152,
+  "videoSec": 152,
+  "entry": 14,
+  "exit": 76,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 118,
+    "entry": 54,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 139,
+    "entry": 54,
+    "exit": 116
+   },
+   {
+    "len": 142,
+    "entry": 54,
+    "exit": 116
+   },
+   {
+    "len": 145,
+    "entry": 53,
+    "exit": 116
+   },
+   {
+    "len": 152,
+    "entry": 14,
+    "exit": 76
+   },
+   {
+    "len": 248,
+    "entry": 54,
+    "exit": 116
+   },
+   {
+    "len": 270,
+    "entry": 54,
+    "exit": 116
+   }
+  ]
+ },
+ {
+  "id": "du-cro",
+  "title": "Du",
+  "artist": "Cro",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2012,
+  "energy": 5,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "ZV4fONSDFUQ"
+  ],
+  "trackSec": 175,
+  "videoSec": null,
+  "entry": 43,
+  "exit": 119,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 152,
+    "entry": 54,
+    "exit": 138
+   },
+   {
+    "len": 173,
+    "entry": 43,
+    "exit": 119
+   },
+   {
+    "len": 175,
+    "entry": 43,
+    "exit": 119
+   },
+   {
+    "len": 179,
+    "entry": 43,
+    "exit": 119
+   },
+   {
+    "len": 185,
+    "entry": 35,
+    "exit": 111
+   },
+   {
+    "len": 204,
+    "entry": 43,
+    "exit": 119
+   }
+  ]
+ },
+ {
+  "id": "der-letzte-song-kummer",
+  "title": "Der letzte Song (Alles wird gut)",
+  "artist": "KUMMER & Fred Rabe",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2021,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "e3qLmEfjXfs"
+  ],
+  "trackSec": 172,
+  "videoSec": null,
+  "entry": 39,
+  "exit": 78,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 119,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 164,
+    "entry": 28,
+    "exit": 67
+   },
+   {
+    "len": 172,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 174,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 178,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 181,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 199,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 231,
+    "entry": 39,
+    "exit": 78
+   },
+   {
+    "len": 456,
+    "entry": 39,
+    "exit": 78
+   }
+  ]
+ },
+ {
+  "id": "madonna-apache-207",
+  "title": "Madonna",
+  "artist": "Apache 207",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2021,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "dKhBE_no8d8"
+  ],
+  "trackSec": 196,
+  "videoSec": null,
+  "entry": 52,
+  "exit": 104,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 196,
+    "entry": 52,
+    "exit": 104
+   },
+   {
+    "len": 211,
+    "entry": 60,
+    "exit": 123
+   },
+   {
+    "len": 252,
+    "entry": 52,
+    "exit": 104
+   }
+  ]
+ },
+ {
+  "id": "angst-apache-207",
+  "title": "Angst",
+  "artist": "Apache 207",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2021,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "sAalOFYwmjE"
+  ],
+  "trackSec": 202,
+  "videoSec": null,
+  "entry": 38,
+  "exit": 101,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 202,
+    "entry": 38,
+    "exit": 101
+   },
+   {
+    "len": 228,
+    "entry": 37,
+    "exit": 101
+   },
+   {
+    "len": 286,
+    "entry": 38,
+    "exit": 101
+   },
+   {
+    "len": 302,
+    "entry": 38,
+    "exit": 101
+   }
+  ]
+ },
+ {
+  "id": "fuffies-im-club-sido",
+  "title": "Fuffies im Club",
+  "artist": "Sido",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2004,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "U2J5whBEN3A"
+  ],
+  "trackSec": 228,
+  "videoSec": null,
+  "entry": 34,
+  "exit": 96,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 156,
+    "entry": 34,
+    "exit": 100
+   },
+   {
+    "len": 161,
+    "entry": 34,
+    "exit": 96
+   },
+   {
+    "len": 163,
+    "entry": 34,
+    "exit": 100
+   },
+   {
+    "len": 202,
+    "entry": 34,
+    "exit": 96
+   },
+   {
+    "len": 204,
+    "entry": 34,
+    "exit": 96
+   },
+   {
+    "len": 226,
+    "entry": 35,
+    "exit": 99
+   },
+   {
+    "len": 228,
+    "entry": 34,
+    "exit": 96
+   }
+  ]
+ },
+ {
+  "id": "mein-block-sido",
+  "title": "Mein Block",
+  "artist": "Sido",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2004,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "0UKtOhLVeyA"
+  ],
+  "trackSec": 249,
+  "videoSec": null,
+  "entry": 53,
+  "exit": 115,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 199,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 216,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 247,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 249,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 251,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 270,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 285,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 295,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 299,
+    "entry": 53,
+    "exit": 115
+   },
+   {
+    "len": 301,
+    "entry": 47,
+    "exit": 128
+   }
+  ]
+ },
+ {
+  "id": "verknallt-in-einen-talahon-butterbro",
+  "title": "Verknallt in einen Talahon",
+  "artist": "Butterbro",
+  "lang": "de",
+  "genre": "ballermann",
+  "year": 2024,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "o0aG3S3iD6Y"
+  ],
+  "trackSec": 244,
+  "videoSec": null,
+  "entry": 32,
+  "exit": 97,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 143,
+    "entry": 32,
+    "exit": 97
+   },
+   {
+    "len": 244,
+    "entry": 32,
+    "exit": 97
+   }
+  ]
+ },
+ {
+  "id": "wie-schon-du-bist-sarah-connor",
+  "title": "Wie schön du bist",
+  "artist": "Sarah Connor",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2015,
+  "energy": 4,
+  "tags": [
+   "hochzeit"
+  ],
+  "youtube": [
+   "1gDbpWC_9pE"
+  ],
+  "trackSec": 219,
+  "videoSec": null,
+  "entry": 39,
+  "exit": 101,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 190,
+    "entry": 39,
+    "exit": 101
+   },
+   {
+    "len": 210,
+    "entry": 39,
+    "exit": 101
+   },
+   {
+    "len": 217,
+    "entry": 39,
+    "exit": 101
+   },
+   {
+    "len": 219,
+    "entry": 39,
+    "exit": 101
+   }
+  ]
+ },
+ {
+  "id": "suchtig-juli",
+  "title": "Süchtig",
+  "artist": "Juli",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2011,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "sfc83MjcopQ"
+  ],
+  "trackSec": 226,
+  "videoSec": null,
+  "entry": 66,
+  "exit": 101,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 202,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 204,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 207,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 226,
+    "entry": 66,
+    "exit": 101
+   },
+   {
+    "len": 228,
+    "entry": 66,
+    "exit": 101
+   }
+  ]
+ },
+ {
+  "id": "ahnma-beginner",
+  "title": "Ahnma",
+  "artist": "Beginner",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 2016,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "C6_Uk_2rkQg"
+  ],
+  "trackSec": 254,
+  "videoSec": null,
+  "entry": 83,
+  "exit": 132,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 251,
+    "entry": 83,
+    "exit": 132
+   },
+   {
+    "len": 254,
+    "entry": 83,
+    "exit": 132
+   },
+   {
+    "len": 258,
+    "entry": 83,
+    "exit": 132
+   }
+  ]
+ },
+ {
+  "id": "lass-die-sonne-rein-die-fantastischen-vier",
+  "title": "Lass die Sonne rein",
+  "artist": "Die Fantastischen Vier",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 1993,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "0H1eKVbOW5U"
+  ],
+  "trackSec": 249,
+  "videoSec": 267,
+  "entry": 152,
+  "exit": 236,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 249,
+    "entry": 152,
+    "exit": 236,
+    "late": true
+   },
+   {
+    "len": 342,
+    "entry": 152,
+    "exit": 236,
+    "late": true
+   }
+  ]
+ },
+ {
+  "id": "saft-die-fantastischen-vier",
+  "title": "Saft",
+  "artist": "Die Fantastischen Vier",
+  "lang": "de",
+  "genre": "deutschrap",
+  "year": 1992,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "hWgMUJLaOAE"
+  ],
+  "trackSec": 275,
+  "videoSec": null,
+  "entry": 12,
+  "exit": 92,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 220,
+    "entry": 90,
+    "exit": 153
+   },
+   {
+    "len": 275,
+    "entry": 12,
+    "exit": 92
+   },
+   {
+    "len": 277,
+    "entry": 12,
+    "exit": 92
+   }
+  ]
+ },
+ {
+  "id": "es-tut-wieder-weh-jennifer-rostock",
+  "title": "Es tut wieder weh",
+  "artist": "Jennifer Rostock",
+  "lang": "de",
+  "genre": "deutschrock",
+  "year": 2009,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "CqEHWJUFu1Y"
+  ],
+  "trackSec": 222,
+  "videoSec": null,
+  "entry": 34,
+  "exit": 72,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 220,
+    "entry": 37,
+    "exit": 73
+   },
+   {
+    "len": 222,
+    "entry": 34,
+    "exit": 72
+   },
+   {
+    "len": 224,
+    "entry": 34,
+    "exit": 72
+   },
+   {
+    "len": 301,
+    "entry": 34,
+    "exit": 72
+   }
+  ]
+ },
+ {
+  "id": "sommer-89-kettcar",
+  "title": "Sommer '89 (Er schnitt Löcher in den Zaun)",
+  "artist": "Kettcar",
+  "lang": "de",
+  "genre": "deutschrock",
+  "year": 2017,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "UIE8uHNUeRA"
+  ],
+  "trackSec": 322,
+  "videoSec": null,
+  "entry": 94,
+  "exit": 159,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 299,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 301,
+    "entry": 70,
+    "exit": 135
+   },
+   {
+    "len": 322,
+    "entry": 94,
+    "exit": 159
+   }
+  ]
+ },
+ {
+  "id": "nessaja-peter-maffay",
+  "title": "Nessaja",
+  "artist": "Peter Maffay",
+  "lang": "de",
+  "genre": "deutschpop",
+  "year": 2002,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "OGv1ZaUe-wQ"
+  ],
+  "trackSec": 209,
+  "videoSec": 209,
+  "entry": 20,
+  "exit": 101,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 210,
+    "entry": 20,
+    "exit": 101
+   },
+   {
+    "len": 247,
+    "entry": 20,
+    "exit": 101
+   },
+   {
+    "len": 252,
+    "entry": 20,
+    "exit": 101
+   },
+   {
+    "len": 257,
+    "entry": 20,
+    "exit": 101
+   },
+   {
+    "len": 289,
+    "entry": 20,
+    "exit": 101
+   },
+   {
+    "len": 318,
+    "entry": 20,
+    "exit": 101
+   },
+   {
+    "len": 322,
+    "entry": 20,
+    "exit": 101
+   },
+   {
+    "len": 330,
+    "entry": 26,
+    "exit": 63
+   }
+  ]
+ },
+ {
+  "id": "verdammt-wir-leben-noch-falco",
+  "title": "Verdammt wir leben noch",
+  "artist": "Falco",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1999,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "A4pS3SNtlkU"
+  ],
+  "trackSec": 218,
+  "videoSec": 218,
+  "entry": 16,
+  "exit": 80,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 219,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 232,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 235,
+    "entry": 17,
+    "exit": 85
+   },
+   {
+    "len": 266,
+    "entry": 16,
+    "exit": 80
+   },
+   {
+    "len": 320,
+    "entry": 16,
+    "exit": 80
+   }
+  ]
+ },
+ {
+  "id": "vienna-calling-falco",
+  "title": "Vienna Calling",
+  "artist": "Falco",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1985,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "MTlSjRMx5Ic"
+  ],
+  "trackSec": 250,
+  "videoSec": null,
+  "entry": 23,
+  "exit": 106,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 173,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 223,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 239,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 242,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 248,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 250,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 253,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 255,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 262,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 289,
+    "entry": 49,
+    "exit": 112
+   },
+   {
+    "len": 301,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 320,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 326,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 422,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 458,
+    "entry": 23,
+    "exit": 106
+   },
+   {
+    "len": 460,
+    "entry": 69,
+    "exit": 136
+   }
+  ]
+ },
+ {
+  "id": "hasta-la-vista-eav",
+  "title": "Hasta la vista",
+  "artist": "EAV",
+  "lang": "de",
+  "genre": "ndw",
+  "year": 1999,
+  "energy": 8,
+  "tags": [
+   "karneval"
+  ],
+  "youtube": [
+   "9NGqVERkyM4"
+  ],
+  "trackSec": null,
+  "videoSec": null,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "du-hast-rammstein",
+  "title": "Du hast",
+  "artist": "Rammstein",
+  "lang": "de",
+  "genre": "deutschrock",
+  "year": 1997,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "W3q8Od5qJio"
+  ],
+  "trackSec": 235,
+  "videoSec": 235,
+  "entry": 30,
+  "exit": 103,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 200,
+    "entry": 30,
+    "exit": 103
+   },
+   {
+    "len": 232,
+    "entry": 79,
+    "exit": 141
+   },
+   {
+    "len": 235,
+    "entry": 30,
+    "exit": 103
+   },
+   {
+    "len": 238,
+    "entry": 30,
+    "exit": 103
+   },
+   {
+    "len": 324,
+    "entry": 30,
+    "exit": 103
+   },
+   {
+    "len": 403,
+    "entry": 30,
+    "exit": 103
+   },
+   {
+    "len": 1167,
+    "entry": 30,
+    "exit": 103
+   }
+  ]
+ },
+ {
+  "id": "sonne-rammstein",
+  "title": "Sonne",
+  "artist": "Rammstein",
+  "lang": "de",
+  "genre": "deutschrock",
+  "year": 2001,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "StZcUAPRRac"
+  ],
+  "trackSec": 272,
+  "videoSec": null,
+  "entry": 51,
+  "exit": 116,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 171,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 190,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 208,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 238,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 246,
+    "entry": 50,
+    "exit": 101
+   },
+   {
+    "len": 249,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 253,
+    "entry": 47,
+    "exit": 113
+   },
+   {
+    "len": 268,
+    "entry": 48,
+    "exit": 98
+   },
+   {
+    "len": 272,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 275,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 277,
+    "entry": 53,
+    "exit": 117
+   },
+   {
+    "len": 351,
+    "entry": 51,
+    "exit": 116
+   },
+   {
+    "len": 1380,
+    "entry": 52,
+    "exit": 92
+   }
+  ]
+ },
+ {
+  "id": "engel-rammstein",
+  "title": "Engel",
+  "artist": "Rammstein",
+  "lang": "de",
+  "genre": "deutschrock",
+  "year": 1997,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "x2rQzv8OWEY"
+  ],
+  "trackSec": 265,
+  "videoSec": 266,
+  "entry": 59,
+  "exit": 123,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 227,
+    "entry": 59,
+    "exit": 122
+   },
+   {
+    "len": 259,
+    "entry": 60,
+    "exit": 123
+   },
+   {
+    "len": 264,
+    "entry": 59,
+    "exit": 123
+   },
+   {
+    "len": 268,
+    "entry": 59,
+    "exit": 122
+   },
+   {
+    "len": 270,
+    "entry": 59,
+    "exit": 122
+   },
+   {
+    "len": 273,
+    "entry": 59,
+    "exit": 122
+   },
+   {
+    "len": 276,
+    "entry": 59,
+    "exit": 104
+   },
+   {
+    "len": 313,
+    "entry": 61,
+    "exit": 107
+   },
+   {
+    "len": 356,
+    "entry": 59,
+    "exit": 122
+   },
+   {
+    "len": 1206,
+    "entry": 60,
+    "exit": 123
+   }
+  ]
+ },
+ {
+  "id": "ich-will-rammstein",
+  "title": "Ich will",
+  "artist": "Rammstein",
+  "lang": "de",
+  "genre": "deutschrock",
+  "year": 2001,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "EOnSh3QlpbQ"
+  ],
+  "trackSec": 217,
+  "videoSec": null,
+  "entry": 100,
+  "exit": 147,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 191,
+    "entry": 100,
+    "exit": 147,
+    "late": true
+   },
+   {
+    "len": 217,
+    "entry": 100,
+    "exit": 147,
+    "late": true
+   },
+   {
+    "len": 220,
+    "entry": 100,
+    "exit": 147,
+    "late": true
+   },
+   {
+    "len": 236,
+    "entry": 99,
+    "exit": 146,
+    "late": true
+   },
+   {
+    "len": 238,
+    "entry": 18,
+    "exit": 90
+   },
+   {
+    "len": 246,
+    "entry": 12,
+    "exit": 74
+   },
+   {
+    "len": 250,
+    "entry": 121,
+    "exit": 167,
+    "late": true
+   },
+   {
+    "len": 256,
+    "entry": 100,
+    "exit": 147
+   },
+   {
+    "len": 258,
+    "entry": 108,
+    "exit": 154,
+    "late": true
+   },
+   {
+    "len": 262,
+    "entry": 113,
+    "exit": 160,
+    "late": true
+   },
+   {
+    "len": 265,
+    "entry": 108,
+    "exit": 154
+   },
+   {
+    "len": 284,
+    "entry": 100,
+    "exit": 147
+   },
+   {
+    "len": 374,
+    "entry": 97,
+    "exit": 160
+   },
+   {
+    "len": 380,
+    "entry": 100,
+    "exit": 147
+   },
+   {
+    "len": 382,
+    "entry": 108,
+    "exit": 154
+   },
+   {
+    "len": 1624,
+    "entry": 100,
+    "exit": 147
+   }
+  ]
+ },
+ {
+  "id": "deutschland-rammstein",
+  "title": "Deutschland",
+  "artist": "Rammstein",
+  "lang": "de",
+  "genre": "deutschrock",
+  "year": 2019,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "NeQM1c-XCDc"
+  ],
+  "trackSec": 322,
+  "videoSec": null,
+  "entry": 111,
+  "exit": 176,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 248,
+    "entry": 111,
+    "exit": 176,
+    "late": true
+   },
+   {
+    "len": 260,
+    "entry": 111,
+    "exit": 176,
+    "late": true
+   },
+   {
+    "len": 264,
+    "entry": 87,
+    "exit": 152
+   },
+   {
+    "len": 310,
+    "entry": 111,
+    "exit": 176
+   },
+   {
+    "len": 314,
+    "entry": 111,
+    "exit": 175
+   },
+   {
+    "len": 322,
+    "entry": 111,
+    "exit": 176
+   },
+   {
+    "len": 326,
+    "entry": 116,
+    "exit": 180
+   },
+   {
+    "len": 348,
+    "entry": 111,
+    "exit": 176
+   },
+   {
+    "len": 370,
+    "entry": 126,
+    "exit": 191
+   },
+   {
+    "len": 407,
+    "entry": 111,
+    "exit": 176
+   },
+   {
+    "len": 410,
+    "entry": 175,
+    "exit": 240,
+    "late": true
+   },
+   {
+    "len": 563,
+    "entry": 177,
+    "exit": 241
+   },
+   {
+    "len": 1758,
+    "entry": 111,
+    "exit": 176
+   },
+   {
+    "len": 1848,
+    "entry": 111,
+    "exit": 176
+   },
+   {
+    "len": 2307,
+    "entry": 111,
+    "exit": 176
+   }
+  ]
+ },
+ {
+  "id": "hyper-hyper-scooter",
+  "title": "Hyper Hyper",
+  "artist": "Scooter",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1994,
+  "energy": 9,
+  "tags": [
+   "edm",
+   "ballermann"
+  ],
+  "youtube": [
+   "7Twnmhe948A"
+  ],
+  "trackSec": 212,
+  "videoSec": 212,
+  "entry": 36,
+  "exit": 90,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 179,
+    "entry": 36,
+    "exit": 90
+   },
+   {
+    "len": 203,
+    "entry": 36,
+    "exit": 90
+   },
+   {
+    "len": 210,
+    "entry": 36,
+    "exit": 90
+   },
+   {
+    "len": 212,
+    "entry": 36,
+    "exit": 90
+   },
+   {
+    "len": 215,
+    "entry": 36,
+    "exit": 90
+   },
+   {
+    "len": 284,
+    "entry": 36,
+    "exit": 90
+   },
+   {
+    "len": 309,
+    "entry": 36,
+    "exit": 90
+   },
+   {
+    "len": 311,
+    "entry": 36,
+    "exit": 90
+   }
+  ]
+ },
+ {
+  "id": "move-your-ass-scooter",
+  "title": "Move Your Ass!",
+  "artist": "Scooter",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1995,
+  "energy": 9,
+  "tags": [
+   "edm"
+  ],
+  "youtube": [
+   "2RneoccuJwY"
+  ],
+  "trackSec": 206,
+  "videoSec": 207,
+  "entry": 18,
+  "exit": 70,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 206,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 215,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 218,
+    "entry": 38,
+    "exit": 101
+   },
+   {
+    "len": 232,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 235,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 238,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 241,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 255,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 333,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 338,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 348,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 351,
+    "entry": 18,
+    "exit": 70
+   },
+   {
+    "len": 438,
+    "entry": 18,
+    "exit": 70
+   }
+  ]
+ },
+ {
+  "id": "one-scooter",
+  "title": "One (Always Hardcore)",
+  "artist": "Scooter",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2004,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "Y5pdgyOzJtE"
+  ],
+  "trackSec": 234,
+  "videoSec": 234,
+  "entry": 49,
+  "exit": 105,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 105,
+    "entry": 64,
+    "exit": null,
+    "late": true
+   },
+   {
+    "len": 139,
+    "entry": 64,
+    "exit": 106,
+    "late": true
+   },
+   {
+    "len": 225,
+    "entry": 64,
+    "exit": 106
+   },
+   {
+    "len": 227,
+    "entry": 64,
+    "exit": 106
+   },
+   {
+    "len": 230,
+    "entry": 64,
+    "exit": 106
+   },
+   {
+    "len": 233,
+    "entry": 58,
+    "exit": 115
+   },
+   {
+    "len": 275,
+    "entry": 49,
+    "exit": 105
+   },
+   {
+    "len": 330,
+    "entry": 64,
+    "exit": 106
+   }
+  ]
+ },
+ {
+  "id": "posse-scooter",
+  "title": "Posse (I Need You on the Floor)",
+  "artist": "Scooter",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2001,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "F4w5UjMJAFY"
+  ],
+  "trackSec": 165,
+  "videoSec": null,
+  "entry": 65,
+  "exit": 150,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 165,
+    "entry": 65,
+    "exit": 150
+   },
+   {
+    "len": 227,
+    "entry": 35,
+    "exit": 98
+   },
+   {
+    "len": 230,
+    "entry": 34,
+    "exit": 98
+   },
+   {
+    "len": 232,
+    "entry": 34,
+    "exit": 97
+   },
+   {
+    "len": 286,
+    "entry": 35,
+    "exit": 98
+   },
+   {
+    "len": 400,
+    "entry": 35,
+    "exit": 98
+   }
+  ]
+ },
+ {
+  "id": "everytime-we-touch-cascada",
+  "title": "Everytime We Touch",
+  "artist": "Cascada",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2005,
+  "energy": 9,
+  "tags": [
+   "apres-ski",
+   "ballermann"
+  ],
+  "youtube": [
+   "4G6QDNC4jPs"
+  ],
+  "trackSec": 196,
+  "videoSec": null,
+  "entry": 28,
+  "exit": 99,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 127,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 137,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 158,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 188,
+    "entry": 48,
+    "exit": 115
+   },
+   {
+    "len": 196,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 199,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 201,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 203,
+    "entry": 27,
+    "exit": 97
+   },
+   {
+    "len": 206,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 208,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 215,
+    "entry": 32,
+    "exit": 103
+   },
+   {
+    "len": 328,
+    "entry": 28,
+    "exit": 99
+   },
+   {
+    "len": 334,
+    "entry": 28,
+    "exit": 99
+   }
+  ]
+ },
+ {
+  "id": "miracle-cascada",
+  "title": "Miracle",
+  "artist": "Cascada",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2004,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "UCzz4_FPbug"
+  ],
+  "trackSec": 219,
+  "videoSec": null,
+  "entry": 25,
+  "exit": 61,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 178,
+    "entry": 22,
+    "exit": 59
+   },
+   {
+    "len": 199,
+    "entry": 25,
+    "exit": 61
+   },
+   {
+    "len": 206,
+    "entry": 25,
+    "exit": 61
+   },
+   {
+    "len": 219,
+    "entry": 25,
+    "exit": 61
+   },
+   {
+    "len": 221,
+    "entry": 25,
+    "exit": 61
+   },
+   {
+    "len": 223,
+    "entry": 25,
+    "exit": 61
+   },
+   {
+    "len": 228,
+    "entry": 26,
+    "exit": 61
+   },
+   {
+    "len": 381,
+    "entry": 25,
+    "exit": 61
+   },
+   {
+    "len": 414,
+    "entry": 25,
+    "exit": 61
+   }
+  ]
+ },
+ {
+  "id": "around-the-world-atc",
+  "title": "Around the World (La La La La La)",
+  "artist": "ATC",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 2000,
+  "energy": 9,
+  "tags": [
+   "ballermann",
+   "apres-ski"
+  ],
+  "youtube": [
+   "pXnpsBBBMo4"
+  ],
+  "trackSec": 216,
+  "videoSec": null,
+  "entry": 18,
+  "exit": 53,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 186,
+    "entry": 19,
+    "exit": 68
+   },
+   {
+    "len": 189,
+    "entry": 19,
+    "exit": 68
+   },
+   {
+    "len": 203,
+    "entry": 21,
+    "exit": 88
+   },
+   {
+    "len": 214,
+    "entry": 21,
+    "exit": 88
+   },
+   {
+    "len": 216,
+    "entry": 18,
+    "exit": 53
+   },
+   {
+    "len": 218,
+    "entry": 21,
+    "exit": 88
+   },
+   {
+    "len": 311,
+    "entry": 21,
+    "exit": 88
+   },
+   {
+    "len": 326,
+    "entry": 21,
+    "exit": 88
+   },
+   {
+    "len": 338,
+    "entry": 18,
+    "exit": 67
+   }
+  ]
+ },
+ {
+  "id": "captain-jack-captain-jack",
+  "title": "Captain Jack",
+  "artist": "Captain Jack",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1995,
+  "energy": 9,
+  "tags": [],
+  "youtube": [
+   "0Bb_w7nOBwg"
+  ],
+  "trackSec": 251,
+  "videoSec": 251,
+  "entry": 83,
+  "exit": 129,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 184,
+    "entry": 83,
+    "exit": 129,
+    "late": true
+   },
+   {
+    "len": 194,
+    "entry": 83,
+    "exit": 129,
+    "late": true
+   },
+   {
+    "len": 246,
+    "entry": 83,
+    "exit": 129
+   },
+   {
+    "len": 249,
+    "entry": 84,
+    "exit": 129
+   },
+   {
+    "len": 251,
+    "entry": 83,
+    "exit": 129
+   },
+   {
+    "len": 308,
+    "entry": 58,
+    "exit": 129
+   },
+   {
+    "len": 316,
+    "entry": 83,
+    "exit": 129
+   }
+  ]
+ },
+ {
+  "id": "run-away-real-mccoy",
+  "title": "Run Away",
+  "artist": "Real McCoy",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1994,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "vWgMnubJ4dQ"
+  ],
+  "trackSec": 244,
+  "videoSec": null,
+  "entry": 13,
+  "exit": 77,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 185,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 187,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 229,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 232,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 235,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 238,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 240,
+    "entry": 14,
+    "exit": 60
+   },
+   {
+    "len": 242,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 244,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 246,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 280,
+    "entry": 13,
+    "exit": 77
+   },
+   {
+    "len": 347,
+    "entry": 14,
+    "exit": 89
+   },
+   {
+    "len": 361,
+    "entry": 13,
+    "exit": 77
+   }
+  ]
+ },
+ {
+  "id": "feel-the-heat-of-the-night-masterboy",
+  "title": "Feel the Heat of the Night",
+  "artist": "Masterboy",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1994,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "IBnshjEceKA"
+  ],
+  "trackSec": 221,
+  "videoSec": null,
+  "entry": 62,
+  "exit": 99,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 156,
+    "entry": 62,
+    "exit": 101
+   },
+   {
+    "len": 181,
+    "entry": 62,
+    "exit": 101
+   },
+   {
+    "len": 187,
+    "entry": 62,
+    "exit": 101
+   },
+   {
+    "len": 221,
+    "entry": 62,
+    "exit": 99
+   },
+   {
+    "len": 223,
+    "entry": 62,
+    "exit": 102
+   },
+   {
+    "len": 237,
+    "entry": 62,
+    "exit": 101
+   },
+   {
+    "len": 354,
+    "entry": 62,
+    "exit": 101
+   },
+   {
+    "len": 399,
+    "entry": 62,
+    "exit": 101
+   },
+   {
+    "len": 403,
+    "entry": 62,
+    "exit": 101
+   }
+  ]
+ },
+ {
+  "id": "sweet-dreams-la-bouche",
+  "title": "Sweet Dreams",
+  "artist": "La Bouche",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1996,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "EzUX2jbBJAc"
+  ],
+  "trackSec": 208,
+  "videoSec": 208,
+  "entry": 43,
+  "exit": 80,
+  "sure": true,
+  "cuts": [
+   {
+    "len": 148,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 151,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 183,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 194,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 200,
+    "entry": 43,
+    "exit": 105
+   },
+   {
+    "len": 202,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 205,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 208,
+    "entry": 43,
+    "exit": 80
+   },
+   {
+    "len": 223,
+    "entry": 50,
+    "exit": 103
+   },
+   {
+    "len": 226,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 236,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 290,
+    "entry": 59,
+    "exit": 127
+   },
+   {
+    "len": 306,
+    "entry": 43,
+    "exit": 81
+   },
+   {
+    "len": 364,
+    "entry": 43,
+    "exit": 81
+   }
+  ]
+ },
+ {
+  "id": "life-haddaway",
+  "title": "Life",
+  "artist": "Haddaway",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1993,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "xyaGQPjXGyE"
+  ],
+  "trackSec": 257,
+  "videoSec": null,
+  "entry": 63,
+  "exit": 128,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 254,
+    "entry": 63,
+    "exit": 117
+   },
+   {
+    "len": 257,
+    "entry": 63,
+    "exit": 128
+   },
+   {
+    "len": 270,
+    "entry": 106,
+    "exit": 171
+   },
+   {
+    "len": 285,
+    "entry": 106,
+    "exit": 171
+   },
+   {
+    "len": 373,
+    "entry": 35,
+    "exit": 100
+   }
+  ]
+ },
+ {
+  "id": "horny-98-mousse-t",
+  "title": "Horny '98",
+  "artist": "Mousse T. & Hot 'n' Juicy",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1998,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "dH8WvayAo1M"
+  ],
+  "trackSec": 230,
+  "videoSec": null,
+  "entry": 55,
+  "exit": 118,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 188,
+    "entry": 51,
+    "exit": 115
+   },
+   {
+    "len": 224,
+    "entry": 55,
+    "exit": 118
+   },
+   {
+    "len": 226,
+    "entry": 55,
+    "exit": 118
+   },
+   {
+    "len": 228,
+    "entry": 55,
+    "exit": 118
+   },
+   {
+    "len": 230,
+    "entry": 55,
+    "exit": 118
+   },
+   {
+    "len": 235,
+    "entry": 55,
+    "exit": 118
+   },
+   {
+    "len": 272,
+    "entry": 110,
+    "exit": 173
+   },
+   {
+    "len": 373,
+    "entry": 110,
+    "exit": 173
+   }
+  ]
+ },
+ {
+  "id": "brother-louie-modern-talking",
+  "title": "Brother Louie",
+  "artist": "Modern Talking",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1986,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "Lp2qcCrdBLA"
+  ],
+  "trackSec": 218,
+  "videoSec": null,
+  "entry": 51,
+  "exit": 91,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 206,
+    "entry": 51,
+    "exit": 91
+   },
+   {
+    "len": 208,
+    "entry": 49,
+    "exit": 101
+   },
+   {
+    "len": 212,
+    "entry": 50,
+    "exit": 103
+   },
+   {
+    "len": 215,
+    "entry": 48,
+    "exit": 87
+   },
+   {
+    "len": 218,
+    "entry": 51,
+    "exit": 91
+   },
+   {
+    "len": 221,
+    "entry": 52,
+    "exit": 90
+   },
+   {
+    "len": 223,
+    "entry": 53,
+    "exit": 92
+   },
+   {
+    "len": 225,
+    "entry": 49,
+    "exit": 89
+   },
+   {
+    "len": 246,
+    "entry": 52,
+    "exit": 108
+   },
+   {
+    "len": 330,
+    "entry": 51,
+    "exit": 91
+   }
+  ]
+ },
+ {
+  "id": "maria-magdalena-sandra",
+  "title": "(I'll Never Be) Maria Magdalena",
+  "artist": "Sandra",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1985,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "epHOF91ZUFk"
+  ],
+  "trackSec": 237,
+  "videoSec": null,
+  "entry": 63,
+  "exit": 99,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 171,
+    "entry": 63,
+    "exit": 105
+   },
+   {
+    "len": 235,
+    "entry": 63,
+    "exit": 102
+   },
+   {
+    "len": 237,
+    "entry": 63,
+    "exit": 99
+   },
+   {
+    "len": 240,
+    "entry": 64,
+    "exit": 103
+   },
+   {
+    "len": 428,
+    "entry": 63,
+    "exit": 105
+   }
+  ]
+ },
+ {
+  "id": "ecuador-sash",
+  "title": "Ecuador",
+  "artist": "Sash!",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1997,
+  "energy": 9,
+  "tags": [
+   "edm"
+  ],
+  "youtube": [
+   "fPsMR7HvuZM"
+  ],
+  "trackSec": 217,
+  "videoSec": null,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 212,
+    "entry": 31,
+    "exit": 91
+   },
+   {
+    "len": 215,
+    "entry": 28,
+    "exit": 94
+   }
+  ]
+ },
+ {
+  "id": "9-pm-atb",
+  "title": "9 PM (Till I Come)",
+  "artist": "ATB",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1998,
+  "energy": 8,
+  "tags": [
+   "edm"
+  ],
+  "youtube": [
+   "ri6Efk1SPJc"
+  ],
+  "trackSec": 197,
+  "videoSec": null,
+  "entry": 45,
+  "exit": 105,
+  "sure": false,
+  "cuts": []
+ },
+ {
+  "id": "cheerleader-omi",
+  "title": "Cheerleader (Felix Jaehn Remix)",
+  "artist": "OMI",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2012,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "I_NVUZNsh2E"
+  ],
+  "trackSec": 261,
+  "videoSec": null,
+  "entry": 28,
+  "exit": 101,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 80,
+    "entry": 14,
+    "exit": 49
+   },
+   {
+    "len": 131,
+    "entry": 14,
+    "exit": 49
+   },
+   {
+    "len": 172,
+    "entry": 14,
+    "exit": 49
+   },
+   {
+    "len": 174,
+    "entry": 14,
+    "exit": 49
+   },
+   {
+    "len": 176,
+    "entry": 14,
+    "exit": 49
+   },
+   {
+    "len": 181,
+    "entry": 28,
+    "exit": 100
+   },
+   {
+    "len": 183,
+    "entry": 14,
+    "exit": 49
+   },
+   {
+    "len": 190,
+    "entry": 14,
+    "exit": 49
+   },
+   {
+    "len": 217,
+    "entry": 26,
+    "exit": 89
+   },
+   {
+    "len": 261,
+    "entry": 28,
+    "exit": 101
+   },
+   {
+    "len": 273,
+    "entry": 14,
+    "exit": 49
+   }
+  ]
+ },
+ {
+  "id": "she-moves-alle-farben",
+  "title": "She Moves (Far Away)",
+  "artist": "Alle Farben",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2014,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "lp0J_Sv_Q3o"
+  ],
+  "trackSec": 413,
+  "videoSec": null,
+  "entry": 200,
+  "exit": 282,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 181,
+    "entry": 8,
+    "exit": 83
+   },
+   {
+    "len": 183,
+    "entry": 8,
+    "exit": 83
+   },
+   {
+    "len": 187,
+    "entry": 9,
+    "exit": 82
+   },
+   {
+    "len": 191,
+    "entry": 16,
+    "exit": 92
+   },
+   {
+    "len": 193,
+    "entry": 17,
+    "exit": 93
+   },
+   {
+    "len": 198,
+    "entry": 16,
+    "exit": 92
+   },
+   {
+    "len": 203,
+    "entry": 16,
+    "exit": 92
+   },
+   {
+    "len": 238,
+    "entry": 32,
+    "exit": 108
+   },
+   {
+    "len": 240,
+    "entry": 16,
+    "exit": 92
+   },
+   {
+    "len": 243,
+    "entry": 33,
+    "exit": 83
+   },
+   {
+    "len": 378,
+    "entry": 16,
+    "exit": 92
+   },
+   {
+    "len": 413,
+    "entry": 200,
+    "exit": 282,
+    "late": true
+   }
+  ]
+ },
+ {
+  "id": "hypnotized-purple-disco-machine",
+  "title": "Hypnotized",
+  "artist": "Purple Disco Machine & Sophie and the Giants",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2020,
+  "energy": 7,
+  "tags": [],
+  "youtube": [
+   "UbYQErtM9Zk"
+  ],
+  "trackSec": 225,
+  "videoSec": null,
+  "entry": 26,
+  "exit": 65,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 181,
+    "entry": 26,
+    "exit": 65
+   },
+   {
+    "len": 194,
+    "entry": 26,
+    "exit": 65
+   },
+   {
+    "len": 196,
+    "entry": 26,
+    "exit": 65
+   },
+   {
+    "len": 211,
+    "entry": 26,
+    "exit": 65
+   },
+   {
+    "len": 225,
+    "entry": 26,
+    "exit": 65
+   },
+   {
+    "len": 309,
+    "entry": 60,
+    "exit": 125
+   },
+   {
+    "len": 318,
+    "entry": 26,
+    "exit": 65
+   },
+   {
+    "len": 347,
+    "entry": 89,
+    "exit": 129
+   }
+  ]
+ },
+ {
+  "id": "stolen-dance-milky-chance",
+  "title": "Stolen Dance",
+  "artist": "Milky Chance",
+  "lang": "en",
+  "genre": "pop",
+  "year": 2013,
+  "energy": 6,
+  "tags": [],
+  "youtube": [
+   "iX-QaNzd-0Y"
+  ],
+  "trackSec": 197,
+  "videoSec": null,
+  "entry": 25,
+  "exit": 87,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 197,
+    "entry": 25,
+    "exit": 87
+   },
+   {
+    "len": 203,
+    "entry": 25,
+    "exit": 87
+   },
+   {
+    "len": 206,
+    "entry": 9,
+    "exit": 75
+   },
+   {
+    "len": 284,
+    "entry": 17,
+    "exit": 80
+   },
+   {
+    "len": 288,
+    "entry": 25,
+    "exit": 87
+   },
+   {
+    "len": 292,
+    "entry": 25,
+    "exit": 87
+   },
+   {
+    "len": 309,
+    "entry": 25,
+    "exit": 87
+   },
+   {
+    "len": 312,
+    "entry": 24,
+    "exit": 86
+   },
+   {
+    "len": 314,
+    "entry": 24,
+    "exit": 88
+   },
+   {
+    "len": 316,
+    "entry": 25,
+    "exit": 87
+   },
+   {
+    "len": 322,
+    "entry": 25,
+    "exit": 87
+   }
+  ]
+ },
+ {
+  "id": "samba-de-janeiro-bellini",
+  "title": "Samba de Janeiro",
+  "artist": "Bellini",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1997,
+  "energy": 9,
+  "tags": [
+   "ballermann"
+  ],
+  "youtube": [
+   "HAiHEQblKeQ"
+  ],
+  "trackSec": 168,
+  "videoSec": null,
+  "entry": 42,
+  "exit": 98,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 168,
+    "entry": 42,
+    "exit": 98
+   },
+   {
+    "len": 361,
+    "entry": 56,
+    "exit": 121
+   }
+  ]
+ },
+ {
+  "id": "where-do-you-go-no-mercy",
+  "title": "Where Do You Go",
+  "artist": "No Mercy",
+  "lang": "en",
+  "genre": "throwback",
+  "year": 1996,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "tyANFcnrM8I"
+  ],
+  "trackSec": 272,
+  "videoSec": null,
+  "entry": 38,
+  "exit": 105,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 256,
+    "entry": 78,
+    "exit": 115
+   },
+   {
+    "len": 258,
+    "entry": 78,
+    "exit": 115
+   },
+   {
+    "len": 263,
+    "entry": 83,
+    "exit": 121
+   },
+   {
+    "len": 272,
+    "entry": 38,
+    "exit": 105
+   },
+   {
+    "len": 275,
+    "entry": 38,
+    "exit": 105
+   },
+   {
+    "len": 442,
+    "entry": 38,
+    "exit": 105
+   },
+   {
+    "len": 449,
+    "entry": 108,
+    "exit": 168
+   }
+  ]
+ },
+ {
+  "id": "pedro-jaxomy-agatino-romero",
+  "title": "Pedro",
+  "artist": "Jaxomy, Agatino Romero & Raffaella Carrà",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2024,
+  "energy": 9,
+  "tags": [
+   "ballermann"
+  ],
+  "youtube": [
+   "HxL19VWL9TM"
+  ],
+  "trackSec": 145,
+  "videoSec": null,
+  "entry": 25,
+  "exit": 88,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 108,
+    "entry": 25,
+    "exit": 88
+   },
+   {
+    "len": 145,
+    "entry": 25,
+    "exit": 88
+   },
+   {
+    "len": 159,
+    "entry": 25,
+    "exit": 88
+   },
+   {
+    "len": 187,
+    "entry": 25,
+    "exit": 88
+   }
+  ]
+ },
+ {
+  "id": "move-adam-port-stryv",
+  "title": "Move",
+  "artist": "Adam Port, Stryv & Keinemusik",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2024,
+  "energy": 8,
+  "tags": [],
+  "youtube": [
+   "si6Ox8IuZeU"
+  ],
+  "trackSec": 177,
+  "videoSec": null,
+  "entry": 16,
+  "exit": 90,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 152,
+    "entry": 16,
+    "exit": 90
+   },
+   {
+    "len": 155,
+    "entry": 16,
+    "exit": 90
+   },
+   {
+    "len": 167,
+    "entry": 16,
+    "exit": 90
+   },
+   {
+    "len": 170,
+    "entry": 16,
+    "exit": 90
+   },
+   {
+    "len": 177,
+    "entry": 16,
+    "exit": 90
+   },
+   {
+    "len": 191,
+    "entry": 16,
+    "exit": 90
+   },
+   {
+    "len": 242,
+    "entry": 16,
+    "exit": 90
+   },
+   {
+    "len": 352,
+    "entry": 16,
+    "exit": 90
+   }
+  ]
+ },
+ {
+  "id": "stamp-on-the-ground-italobrothers",
+  "title": "Stamp on the Ground",
+  "artist": "ItaloBrothers",
+  "lang": "en",
+  "genre": "edm",
+  "year": 2009,
+  "energy": 9,
+  "tags": [
+   "ballermann"
+  ],
+  "youtube": [
+   "cHcVU5cGUNE"
+  ],
+  "trackSec": 198,
+  "videoSec": null,
+  "entry": 28,
+  "exit": 81,
+  "sure": false,
+  "cuts": [
+   {
+    "len": 133,
+    "entry": 28,
+    "exit": 81
+   },
+   {
+    "len": 184,
+    "entry": 28,
+    "exit": 81
+   },
+   {
+    "len": 188,
+    "entry": 28,
+    "exit": 81
+   },
+   {
+    "len": 196,
+    "entry": 15,
+    "exit": 81
+   },
+   {
+    "len": 198,
+    "entry": 28,
+    "exit": 81
+   },
+   {
+    "len": 200,
+    "entry": 28,
+    "exit": 81
+   },
+   {
+    "len": 202,
+    "entry": 28,
+    "exit": 81
+   },
+   {
+    "len": 204,
+    "entry": 28,
+    "exit": 81
+   },
+   {
+    "len": 211,
+    "entry": 28,
+    "exit": 70
+   },
+   {
+    "len": 214,
+    "entry": 28,
+    "exit": 81
+   },
+   {
+    "len": 357,
+    "entry": 28,
+    "exit": 81
+   }
+  ]
+ }
+]
