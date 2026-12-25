@@ -68,55 +68,18 @@ const Row = memo(function Row({ cue, index, state, dict, onJump }: {
   );
 });
 
-/** One YouTube player with the song it holds. The player itself is mounted by the engine. */
-function Deck({ id, mount, dict, snap, cues, ready }: {
-  id: DeckId;
-  mount: React.RefObject<HTMLDivElement | null>;
-  dict: Dict;
-  snap: EngineSnapshot;
-  cues: Cue[];
-  ready: boolean;
-}) {
-  const started = snap.index >= 0;
-  const isLive = snap.liveDeck ? snap.liveDeck === id : id === "A";
-  // before the first song plays, show what is being loaded; before that, what is planned
-  const active = snap.deckCue.A >= 0 || snap.deckCue.B >= 0;
-  const cue = cues[active ? snap.deckCue[id] : id === "A" ? 0 : 1];
-  const color = id === "A" ? "var(--color-a)" : "var(--color-b)";
+/** One YouTube player, at the smallest size YouTube allows. The player itself is mounted by the engine. */
+function Tile({ id, mount, live, ready }: { id: DeckId; mount: React.RefObject<HTMLDivElement | null>; live: boolean; ready: boolean }) {
+  const color = `var(--color-${id === "A" ? "a" : "b"})`;
   return (
-    <div className="deck min-w-0" data-deck={id} data-live={isLive}>
-      <div className="overflow-hidden rounded-xl border-2" style={{ borderColor: isLive ? color : "var(--color-line)" }}>
-        <div className="deck-screen relative">
-          {!ready && (
-            <span aria-hidden="true" className="display absolute inset-0 grid place-content-center text-8xl opacity-40" style={{ color }}>
-              {id}
-            </span>
-          )}
-          {/* the engine puts the YouTube iframe in here */}
-          <div ref={mount} className="absolute inset-0" />
-        </div>
-      </div>
-      <div className="mt-3 min-h-28">
-        <p className="text-sm" style={{ color }}>
-          {fmt(dict.player.deck, { id })}{" "}
-          <span className="text-mute">{started && (isLive ? dict.player.nowPlaying : dict.player.upNext)}</span>
-        </p>
-        {cue && (
-          <>
-            <p className="display mt-1 truncate pb-0.5 text-2xl">{cue.title}</p>
-            <p className="truncate text-mute">{cue.artist}</p>
-            <div className="mt-3">
-              <Strip
-                entry={cue.entry}
-                end={isLive && snap.full ? null : cue.end}
-                len={isLive && snap.duration ? snap.duration : cue.len}
-                deck={id}
-                position={isLive && started ? snap.position : undefined}
-              />
-            </div>
-          </>
-        )}
-      </div>
+    <div className="tile overflow-hidden rounded-xl" data-deck={id} data-live={live}>
+      {!ready && (
+        <span aria-hidden="true" className="display absolute inset-0 grid place-content-center text-8xl opacity-40" style={{ color }}>
+          {id}
+        </span>
+      )}
+      {/* the engine puts the YouTube iframe in here */}
+      <div ref={mount} className="absolute inset-0" />
     </div>
   );
 }
@@ -131,6 +94,7 @@ export function Booth({ dict, lang, cues: planned, onNeedMore }: {
   const p = dict.player;
   const mountA = useRef<HTMLDivElement>(null);
   const mountB = useRef<HTMLDivElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
   const [engine, setEngine] = useState<PlayerEngine | null>(null);
   const [asking, setAsking] = useState(false);
   const [creating, setCreating] = useState(false);
@@ -195,6 +159,8 @@ export function Booth({ dict, lang, cues: planned, onNeedMore }: {
   const boot = async () => {
     setAsking(false);
     setCreating(true);
+    // the consent box sits below the player; bring the player back on screen before it starts
+    stage.current?.scrollIntoView({ block: "start" });
     const ios = isIOS();
     setSingle(ios);
     // YouTube replaces the element it gets, so hand it a throwaway child React doesn't track
@@ -246,35 +212,80 @@ export function Booth({ dict, lang, cues: planned, onNeedMore }: {
     say(`${current.title}: ${p.thanks}`);
   };
 
-  const deckProps = { dict, snap, cues, ready: !!engine };
+  // What the live deck holds. Before the first song plays that is the one being loaded; before that, the planned one.
+  const liveDeck: DeckId = snap.liveDeck ?? "A";
+  const active = snap.deckCue.A >= 0 || snap.deckCue.B >= 0;
+  const nowIndex = active ? snap.deckCue[liveDeck] : 0;
+  const now = cues[nowIndex];
+  const waiting = snap.deckCue[liveDeck === "A" ? "B" : "A"];
+  const next = cues[waiting > nowIndex ? waiting : nowIndex + 1];
+  const liveColor = `var(--color-${liveDeck === "A" ? "a" : "b"})`;
+  const nowEnd = snap.full ? null : (now?.end ?? null);
+  const nowLen = started && snap.duration ? snap.duration : (now?.len ?? null);
+  const left = started && !snap.fading && snap.windowEnd > snap.position ? snap.windowEnd - snap.position : null;
 
   const mainLabel = snap.status === "playing" ? p.pause : snap.status === "loading" || creating ? p.loading : p.play;
   const small = "min-h-11 cursor-pointer rounded-lg border border-line px-3 py-2 text-sm hover:border-mute disabled:cursor-default disabled:opacity-40 disabled:hover:border-line";
 
   return (
     <>
-      <div className="booth grid gap-5">
-        <Deck id="A" mount={mountA} {...deckProps} />
-        {!single && <Deck id="B" mount={mountB} {...deckProps} />}
+      <div ref={stage} className="booth scroll-mt-4">
+        <div className="now min-w-0">
+          <p style={{ color: liveColor }}>
+            {fmt(p.deck, { id: liveDeck })} <span className="text-mute">{started ? p.nowPlaying : p.startsWith}</span>
+          </p>
+          {now && (
+            <>
+              <p data-now className={`display mt-2 pb-1 [overflow-wrap:anywhere] ${now.title.length > 20 ? "text-5xl md:text-7xl lg:text-8xl" : "text-6xl md:text-8xl lg:text-9xl"}`}>
+                {now.title}
+              </p>
+              <p className="mt-2 text-xl text-mute">{now.artist}</p>
+              <div className="mt-6">
+                <Strip big entry={now.entry} end={nowEnd} len={nowLen} deck={liveDeck} position={started ? snap.position : undefined} />
+              </div>
+              <p className="mt-2 flex justify-between gap-4 text-mute">
+                <span>
+                  {fmtTime(started ? snap.position : now.entry)}
+                  {nowLen ? ` / ${fmtTime(nowLen)}` : ""}
+                </span>
+                <span>{nowEnd === null ? p.playsFull : fmt(p.window, { in: fmtTime(now.entry), out: fmtTime(nowEnd) })}</span>
+              </p>
+            </>
+          )}
+        </div>
 
-        <div className="mixer flex flex-col gap-2 md:pt-1">
-          <button
-            type="button"
-            onClick={onPlay}
-            disabled={creating || snap.status === "loading"}
-            className="min-h-16 cursor-pointer rounded-xl bg-a px-4 text-xl font-bold text-ground hover:opacity-90 disabled:cursor-default disabled:opacity-60"
-          >
-            {mainLabel}
-          </button>
-          <button
-            type="button"
-            onClick={() => engine?.skip()}
-            disabled={!started}
-            className="min-h-14 cursor-pointer rounded-xl bg-raised px-4 text-lg font-semibold hover:bg-line disabled:cursor-default disabled:opacity-40"
-          >
-            {p.skip}
-          </button>
-          <div className="grid grid-cols-2 gap-2 md:grid-cols-1">
+        <div className="tiles">
+          <Tile id="A" mount={mountA} live={liveDeck === "A"} ready={!!engine} />
+          {!single && <Tile id="B" mount={mountB} live={liveDeck === "B"} ready={!!engine} />}
+          {next && (
+            <div className="next min-w-0">
+              <p className="text-mute">{left === null ? p.upNext : fmt(p.upNextIn, { time: fmtTime(left) })}</p>
+              <p className="display mt-1 line-clamp-3 pb-0.5 text-2xl">{next.title}</p>
+              <p className="line-clamp-2 text-mute">{next.artist}</p>
+            </div>
+          )}
+        </div>
+
+        <div className="mixer grid gap-2">
+          <div className="grid grid-cols-2 gap-2">
+            <button
+              type="button"
+              onClick={onPlay}
+              disabled={creating || snap.status === "loading"}
+              className="min-h-16 cursor-pointer rounded-xl bg-a px-4 text-xl font-bold text-ground hover:opacity-90 disabled:cursor-default disabled:opacity-60"
+            >
+              {mainLabel}
+            </button>
+            <button
+              type="button"
+              onClick={() => engine?.skip()}
+              disabled={!started}
+              className="min-h-16 cursor-pointer rounded-xl bg-raised px-4 text-xl font-semibold hover:bg-line disabled:cursor-default disabled:opacity-40"
+            >
+              {p.skip}
+            </button>
+          </div>
+          <div className="grid grid-cols-2 gap-2 md:grid-cols-4">
             <button type="button" className={small} disabled={!started} onClick={() => engine?.back()}>
               {p.back}
             </button>

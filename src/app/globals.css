@@ -51,44 +51,63 @@ body {
   border-radius: 3px;
 }
 
-/* Both YouTube players. Side by side from 768 px; on phones they share one cell and the
-   live one is on top, so the visible player never drops below YouTube's 200 px minimum. */
-.deck {
+.strip[data-big="true"],
+.strip[data-big="true"] > i {
+  border-radius: 8px;
+}
+.strip[data-big="true"] {
+  height: 16px;
+}
+
+/* The song title is the screen; the YouTube players are small tiles. 200 x 200 px is the smallest
+   player YouTube allows and hidden players are forbidden, so don't shrink or cover them.
+   On phones both share one cell with the live one on top. */
+.booth {
+  display: grid;
+  gap: 1.5rem;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 1rem;
+}
+.tile {
+  position: relative;
   grid-area: 1 / 1;
+  width: 200px;
+  height: 200px;
+  background: #000;
   transition: opacity 1.2s ease;
 }
-.deck-screen {
-  aspect-ratio: 16 / 9;
-  min-height: 200px;
-  width: 100%;
-  background: #05060b;
-}
-.deck-screen iframe {
+.tile iframe {
   display: block;
   width: 100%;
   height: 100%;
 }
-.deck[data-live="false"] {
+.tile[data-live="false"] {
   opacity: 0;
   z-index: 0;
 }
-.deck[data-live="true"] {
+.tile[data-live="true"] {
   z-index: 1;
 }
 @media (min-width: 768px) {
   .booth {
-    grid-template-columns: minmax(0, 1fr) 176px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) 200px;
+    grid-template-rows: 1fr auto;
+    column-gap: 3rem;
   }
-  .deck[data-deck="A"] {
-    grid-area: 1 / 1;
+  .tiles {
+    grid-area: 1 / 2 / span 2;
+    grid-template-columns: 200px;
+    align-content: start;
   }
-  .deck[data-deck="B"] {
-    grid-area: 1 / 3;
+  .next {
+    grid-area: 2 / 1;
+    min-height: 7.5rem;
   }
-  .mixer {
-    grid-area: 1 / 2;
-  }
-  .deck[data-live="false"] {
+  .tile[data-live="false"] {
+    grid-area: 3 / 1;
     opacity: 0.55;
   }
 }

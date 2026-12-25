@@ -118,6 +118,9 @@ function titleMatches(song, ytTitle) {
   return hit / t.length >= 0.6;
 }
 
+/** Instrumentals, remixes and the like: only used when a song has no normal version. */
+const isOtherVersion = (ytTitle) => /instrumental|karaoke|remix|choreograph|b-side|acoustic|\blive\b/i.test(ytTitle);
+
 // ---------- 4. LRCLIB + chorus detection ----------
 // Lyric lines are only needed to see which ones repeat, so each line is reduced to its
 // time stamp, a hash, its length and "contains the song title" before anything is cached.
@@ -277,11 +280,13 @@ for (const s of seed) {
       .filter((w) => s.artist.includes(w.artist) && norm(w.title) === norm(s.title))
       .map((w) => w.yt),
   ];
-  const ids = [];
+  const found = [];
   for (const id of [...new Set(cands)]) {
     const o = await oembed(id);
-    if (o.ok && titleMatches(s, o.title)) ids.push(id); // never trust an ID whose YouTube title doesn't match
+    if (o.ok && titleMatches(s, o.title)) found.push({ id, other: isOtherVersion(o.title) }); // never trust an ID whose YouTube title doesn't match
   }
+  const normal = found.filter((f) => !f.other);
+  const ids = (normal.length ? normal : found).map((f) => f.id);
   if (!ids.length) {
     missing.push(s);
     continue;

@@ -169,16 +169,16 @@ scenarios.broken = async (check) => { // ---------- broken videos ----------
 scenarios.start = async (check) => { // ---------- the first songs of the set don't load ----------
   const songs = JSON.parse(fs.readFileSync(new URL("../src/data/songs.json", import.meta.url), "utf8"));
   const { ctx, page } = await open({ startBlocked: true });
-  const seen = () => page.evaluate(() => ({ id: window.__decks[0]?.id, title: document.querySelector('[data-deck="A"] .display.truncate')?.textContent }));
+  const seen = () => page.evaluate(() => ({ id: window.__decks[0]?.id, title: document.querySelector('[data-now]')?.textContent }));
   const titleOf = (id) => songs.find((s) => s.youtube.includes(id))?.title;
   await page.waitForFunction(() => window.__decks?.[0]?.id);
   const first = (await seen()).id;
-  await page.waitForFunction((id) => window.__decks[0].id !== id && document.querySelector('[data-deck="A"] .display.truncate'), first);
+  await page.waitForFunction((id) => window.__decks[0].id !== id && document.querySelector('[data-now]'), first);
   await page.evaluate(() => { window.__blockAll = false; });
   await page.waitForFunction(() => Math.max(...(window.__log.at(-1)?.v ?? [0])) === 100, null, { timeout: 10000 });
   const s = await seen();
   check("starts with the first song that works", s.id !== first);
-  check("deck A names the song it really holds", s.title === titleOf(s.id), `${s.title} / ${titleOf(s.id)}`);
+  check("the big title names the song that is really loaded", s.title === titleOf(s.id), `${s.title} / ${titleOf(s.id)}`);
   check("no script errors", !page.errors.length, page.errors.join("; "));
   await ctx.close();
   // and while still loading
@@ -186,7 +186,7 @@ scenarios.start = async (check) => { // ---------- the first songs of the set do
   await again.page.waitForFunction(() => window.__decks?.[0]?.id);
   let wrong = 0, n = 0;
   for (let i = 0; i < 12; i++) {
-    const r = await again.page.evaluate(() => new Promise((res) => requestAnimationFrame(() => requestAnimationFrame(() => res({ id: window.__decks[0].id, st: window.__decks[0].st, title: document.querySelector('[data-deck="A"] .display.truncate')?.textContent })))));
+    const r = await again.page.evaluate(() => new Promise((res) => requestAnimationFrame(() => requestAnimationFrame(() => res({ id: window.__decks[0].id, st: window.__decks[0].st, title: document.querySelector('[data-now]')?.textContent })))));
     if (r.st === 3) { n++; if (r.title !== titleOf(r.id)) wrong++; }
     await again.page.waitForTimeout(60);
   }
