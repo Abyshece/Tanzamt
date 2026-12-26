@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LangSwitch } from "@/components/lang-switch";
+import { Wallpaper } from "@/components/wallpaper";
 import { getDictionary, isLang } from "@/i18n";
 import { BRAND } from "@/lib/brand";
-import { archivo } from "@/lib/fonts";
+import { inter } from "@/lib/fonts";
 import { LANGS } from "@/lib/genres";
 import { alternates } from "@/lib/seo";
 import "../globals.css";
@@ -31,11 +32,12 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   if (!isLang(lang)) notFound();
   const dict = getDictionary(lang);
   return (
-    <html lang={lang} className={archivo.variable}>
+    <html lang={lang} className={inter.variable}>
       <body className="min-h-dvh">
-        <div className="mx-auto flex min-h-dvh max-w-6xl flex-col px-4 sm:px-6">
-          <header className="flex items-center justify-between gap-4 border-b border-line py-3">
-            {/* a full page load on purpose: it always brings you back to a fresh wizard */}
+        <Wallpaper />
+        <div className="mx-auto flex min-h-dvh max-w-[80rem] flex-col px-4 sm:px-6">
+          <header className="flex items-center justify-between gap-4 py-3">
+            {/* a full page load on purpose: it always brings you back to a fresh start */}
             <a href={`/${lang}`} className="display text-2xl">
               {BRAND.name}
             </a>
@@ -47,7 +49,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
             </nav>
           </header>
           <main className="flex-1">{children}</main>
-          <footer className="mt-16 flex flex-wrap justify-between gap-x-8 gap-y-3 border-t border-line py-6 text-sm text-mute">
+          <footer className="mt-8 flex flex-wrap justify-between gap-x-8 gap-y-3 py-6">
             <p className="max-w-[60ch]">{dict.footer.tagline}</p>
             <p className="flex gap-5">
               <Link href={`/${lang}/impressum`} className="hover:text-ink">

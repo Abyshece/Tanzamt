@@ -8,7 +8,7 @@
   "bad-romance-lady-gaga": "qrO4YZeyl0I",
   "poker-face-lady-gaga": "bESGLojNYSo",
   "party-in-the-u-s-a-miley-cyrus": "M11SvDtPBhA",
-  "flowers-miley-cyrus": "G7KNmW9a6Ey",
+  "flowers-miley-cyrus": "G7KNmW9a75Y",
   "i-gotta-feeling-the-black-eyed-peas": "uSD4vsh1zDA",
   "treasure-bruno-mars": "nPvuNsRccVw",
   "24k-magic-bruno-mars": "UqyT8IEBkvY",
@@ -34,15 +34,28 @@
   "just-the-way-you-are-bruno-mars": "LjhCEhWiKXk",
   "marry-you-bruno-mars": "dElRVQFqj-k",
   "die-with-a-smile-lady-gaga": "kPa7bsKwL-c",
-  "haus-am-see-peter-fox": "gMqIuAJ92tM",
+  "haus-am-see-peter-fox": [
+    "TNHyXpiYuss",
+    "cIfx8QiNXfs",
+    "YN2YT23x6J0"
+  ],
   "low-flo-rida": "U2waT9TxPU0",
-  "murder-on-the-dancefloor-sophie-ellis-bextor": "CTAud5O7Qqk",
-  "i-do-it-for-you-bryan-adams": "Eg2nCmVyStU",
-  "layla-dj-robin": "TUBoR0nrH4U",
-  "tage-wie-diese-die-toten-hosen": "Y_GaB5mEYDk",
-  "skandal-im-sperrbezirk-spider-murphy-gang": "JIrm0dHdJdQ",
+  "murder-on-the-dancefloor-sophie-ellis-bextor": "hAx6mYeC6pY",
+  "i-do-it-for-you-bryan-adams": "Y0pdQU87dc8",
+  "layla-dj-robin": [
+    "vQIIpesCiew",
+    "45TwfNmwuRU"
+  ],
+  "tage-wie-diese-die-toten-hosen": "j09hpp3AxIE",
+  "skandal-im-sperrbezirk-spider-murphy-gang": [
+    "36zMDvqRRMw",
+    "C2bchlW6eY0"
+  ],
   "hulapalu-andreas-gabalier": "XxVAJm3wLZs",
-  "viva-colonia-hohner": "MtWGC_s7_gE",
+  "viva-colonia-hohner": [
+    "hChWC3L2teQ",
+    "37RPcWyHxLE"
+  ],
   "dieser-weg-xavier-naidoo": "Mrb4lH4vhNw",
   "durch-den-monsun-tokio-hotel": "fVbk8xt6UXA",
   "easy-cro": [
@@ -138,9 +151,7 @@
   "miracle-cascada": [
     "UCzz4_FPbug"
   ],
-  "the-power-snap": [
-    "j1BNcSBApOU"
-  ],
+  "the-power-snap": "nm6DO_7px1I",
   "around-the-world-atc": [
     "pXnpsBBBMo4"
   ],
@@ -207,7 +218,79 @@
   "stamp-on-the-ground-italobrothers": [
     "cHcVU5cGUNE"
   ],
-  "rhythm-is-a-dancer-snap": [
-    "KkhGkRahU6g"
-  ]
+  "rhythm-is-a-dancer-snap": "JYIaWeVL1JM",
+  "last-christmas-wham": "E8gmARGvPlI",
+  "all-i-want-for-christmas-is-you-mariah-carey": [
+    "yXQViqx6GMY",
+    "aAkMkVFwAoo"
+  ],
+  "driving-home-for-christmas-chris-rea": "DDt3u2Ev1cI",
+  "do-they-know-it-s-christmas-band-aid": "bjQzJAKxTrE",
+  "merry-christmas-everyone-shakin-stevens": "N-PyWfVkjZc",
+  "santa-tell-me-ariana-grande": "nlR0MkrRklg",
+  "underneath-the-tree-kelly-clarkson": "YfF10ow4YEo",
+  "rockin-around-the-christmas-tree-brenda-lee": "1qYz7rfgLWE",
+  "jingle-bell-rock-bobby-helms": [
+    "Z0ajuTaHBtM",
+    "itcMLwMEeMQ"
+  ],
+  "feliz-navidad-jose-feliciano": [
+    "N8NcQzMQN_U",
+    "xMtuVP8Mj4o"
+  ],
+  "it-s-beginning-to-look-a-lot-like-christmas-michael-buble": "QJ5DOWPGxwg",
+  "snowman-sia": "gset79KMmt0",
+  "mistletoe-justin-bieber": "LUjn3RpkcKY",
+  "let-it-snow-let-it-snow-let-it-snow-dean-martin": [
+    "Rnil5LyK_B0",
+    "mN7LW0Y00kE"
+  ],
+  "wonderful-christmastime-paul-mccartney": "94Ye-3C1FC8",
+  "happy-xmas-john-lennon": [
+    "yN4Uu0OlmTg",
+    "flA5ndOyZbI"
+  ],
+  "fairytale-of-new-york-the-pogues": "j9jbdgZidu8",
+  "happy-new-year-abba": "3Uo0JAUWijM",
+  "in-der-weihnachtsbackerei-rolf-zuckowski": [
+    "KRh2f93VQJE",
+    "K-MuhDK5Y7s",
+    "jdDgRg_htSY"
+  ],
+  "uptown-funk-mark-ronson": "OPf0YbXqDm0",
+  "auf-uns-andreas-bourani": "k9EYjn5f_nE",
+  "kernkraft-400-zombie-nation": "z5LW07FTJbI",
+  "show-me-love-robin-s": "Ps2Jc28tQrw",
+  "insomnia-faithless": "P8JEm4d6Wu4",
+  "twist-and-shout-the-beatles": "2RicaUqd9Hg",
+  "one-dance-drake": "iAbnEUA0wpA",
+  "da-da-da-trio": "lNYcviXK4rg",
+  "schrei-nach-liebe-die-arzte": "6X9CEi8wkBc",
+  "ein-stern-dj-otzi": [
+    "pa3ZIJQ91ZU",
+    "2Ua9af7xC9c",
+    "EzWF-SpEqBE"
+  ],
+  "schatzi-schenk-mir-ein-foto-mickie-krause": "SW2pudHbd0M",
+  "au-revoir-mark-forster": "MtDPKJSsBgc",
+  "chore-mark-forster": "Cy58BTi-vCQ",
+  "wahnsinn-wolfgang-petry": [
+    "ExgfgiW-BJI",
+    "eSHl9yLhgfw"
+  ],
+  "ich-war-noch-niemals-in-new-york-udo-jurgens": "To80MnCyULs",
+  "i-sing-a-liad-fur-di-andreas-gabalier": [
+    "SiNI7YY_w-4",
+    "eDn3ey-nlkY"
+  ],
+  "zukunft-pink-peter-fox": [
+    "JyNSLuDQtVQ",
+    "kNT87WiK1dg"
+  ],
+  "ding-seeed": "_yWU0lFghxU",
+  "wackelkontakt-oimara": [
+    "1SXQfd8f-o0",
+    "HUPXN3TeZ_s"
+  ],
+  "friesenjung-ski-aggu": "LMzAssOr2zE"
 }

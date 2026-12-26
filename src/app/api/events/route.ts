@@ -1,10 +1,10 @@
 // POST /api/events  { events: [{ t, type, songId?, at?, value? }] }
 //
-// Listening feedback (skips, "play full", "cut too early/late"). This prototype has no
+// Listening feedback (skips, "play full", changed cuts, wishes). This prototype has no
 // database yet: events are validated and counted, then dropped. Connect Postgres
 // (e.g. Neon through the Vercel Marketplace) and insert them here to share what the
 // crowd skips across all users.
-const TYPES = new Set(["play", "skip", "full", "cut_early", "cut_late", "error", "set_built", "set_end"]);
+const TYPES = new Set(["play", "skip", "full", "tune", "wish", "remove", "vibe", "error", "set_built", "set_end"]);
 
 export async function POST(request: Request) {
   let body: { events?: unknown };

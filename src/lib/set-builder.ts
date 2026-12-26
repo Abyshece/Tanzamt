@@ -1,14 +1,19 @@
-import { SONGS, inGenre, type Lang, type Song } from "./catalog";
+import { SEASONAL, SONGS, inGenre, type Lang, type Song } from "./catalog";
 import { MIN_WINDOW } from "./fit";
-import { OCCASIONS, type Crowd, type Moment, type OccasionKey } from "./occasions";
+import { CROWDS, MOMENTS, OCCASIONS, kindOf, type Crowd, type KindKey, type Moment, type OccasionKey } from "./occasions";
 
 export type Answers = {
   occasion: OccasionKey;
+  kind?: KindKey; // e.g. the dinner at a wedding
   langs: Lang[];
   genres: string[]; // empty = all genres of the chosen languages
   moment: Moment;
   crowd: Crowd;
+  artists?: string[]; // favourites, they come up more often
 };
+
+/** What this party has liked so far: genre → score, below zero after quick skips. */
+export type Taste = Record<string, number>;
 
 /** One song in a set, with the exact window to play. */
 export type Cue = {
@@ -37,6 +42,8 @@ const CROWD_ADJUST: Record<Crowd, number> = { small: 15, medium: 0, large: -10 }
 export function targetEnergy(moment: Moment, slot: number) {
   const t = Math.min(slot / (SET_SIZE - 1), 1);
   switch (moment) {
+    case "background":
+      return 3.8 + Math.sin(slot / 3) * 0.6;
     case "warmup":
       return slot < SET_SIZE ? 4.5 + 3 * t : 7.5 + Math.sin(slot / 3) * 0.8; // then it becomes a peak
     case "peak":
@@ -85,6 +92,8 @@ export function toCue(s: Song, crowd: Crowd): Cue {
 }
 
 function matches(s: Song, a: Answers) {
+  // Christmas songs are for everybody, whatever the language, but only when asked for
+  if (s.genre === SEASONAL) return a.genres.includes(SEASONAL);
   if (!a.langs.includes(s.lang)) {
     // English party classics count for German party genres (e.g. "Cotton Eye Joe" on the Ballermann)
     return s.lang === "en" && a.genres.some((g) => s.tags.includes(g) && ["ballermann", "apres-ski", "oktoberfest"].includes(g));
@@ -97,19 +106,22 @@ export type SetResult = { cues: Cue[]; seed: number; offset: number; topUp: numb
 
 export function buildSet(
   a: Answers,
-  { exclude = [], seed = Date.now() % 2147483647, offset = 0, count = SET_SIZE }: { exclude?: string[]; seed?: number; offset?: number; count?: number } = {},
+  { exclude = [], seed = Date.now() % 2147483647, offset = 0, count = SET_SIZE, taste = {} }: { exclude?: string[]; seed?: number; offset?: number; count?: number; taste?: Taste } = {},
 ): SetResult {
   const rand = mulberry32(seed + offset * 7919);
   const excluded = new Set(exclude);
   const occasion = OCCASIONS.find((o) => o.key === a.occasion);
+  const christmas = kindOf(a.occasion, a.kind)?.christmas ?? 0.5;
+  // "Christmas songs, start to finish": rather repeat one than play something else
+  const onlyChristmas = a.genres.length === 1 && a.genres[0] === SEASONAL;
 
   let pool = SONGS.filter((s) => !excluded.has(s.id) && matches(s, a));
   const poolSize = pool.length;
   let topUp = 0;
   const exact = new Set(pool);
-  if (pool.length < count) {
+  if (pool.length < count && !onlyChristmas) {
     // not enough matching songs left: fill with the closest neighbours (same languages, any genre)
-    const extra = SONGS.filter((s) => !excluded.has(s.id) && !pool.includes(s) && a.langs.includes(s.lang));
+    const extra = SONGS.filter((s) => !excluded.has(s.id) && !pool.includes(s) && s.genre !== SEASONAL && a.langs.includes(s.lang));
     extra.sort((x, y) => Math.abs(x.energy - targetEnergy(a.moment, offset)) - Math.abs(y.energy - targetEnergy(a.moment, offset)));
     const add = extra.slice(0, count - pool.length);
     topUp = add.length;
@@ -117,13 +129,15 @@ export function buildSet(
   }
   if (pool.length < count) {
     // everything was played already: allow repeats of the least recent songs
-    pool = pool.concat(SONGS.filter((s) => a.langs.includes(s.lang) && excluded.has(s.id)));
+    pool = pool.concat(SONGS.filter((s) => excluded.has(s.id) && (onlyChristmas ? s.genre === SEASONAL : a.langs.includes(s.lang) && (s.genre !== SEASONAL || matches(s, a)))));
   }
 
   const langTotals = { de: 0, en: 0 } as Record<Lang, number>;
   for (const s of pool) langTotals[s.lang]++;
   const chosen: Song[] = [];
   const remaining = [...pool];
+  const favourites = new Set(a.artists);
+  const mixesChristmas = a.genres.includes(SEASONAL) && !onlyChristmas;
   const bothLangs = a.langs.length === 2 && langTotals.de > 0 && langTotals.en > 0;
 
   for (let i = 0; i < count && remaining.length; i++) {
@@ -135,6 +149,13 @@ export function buildSet(
     remaining.forEach((s, idx) => {
       let score = -Math.abs(s.energy - target) * 1.1 + rand() * 1.4;
       if (occasion?.tag && s.tags.includes(occasion.tag)) score += 1.2;
+      if (favourites.has(s.artist)) score += 3;
+      score += Math.max(-4, Math.min(2, taste[s.genre] ?? 0));
+      if (mixesChristmas) {
+        // spread the Christmas songs out evenly
+        const share = chosen.length ? chosen.filter((c) => c.genre === SEASONAL).length / chosen.length : 0;
+        score += (s.genre === SEASONAL ? 1 : -1) * (christmas - share) * 6;
+      }
       if (recent.some((r) => r.artist === s.artist)) score -= 6;
       if (chosen.slice(-2).every((r) => r.genre === s.genre) && chosen.length >= 2) score -= 0.8;
       if (!s.sure) score -= 0.3;
@@ -162,9 +183,33 @@ export function parseAnswers(x: unknown): Answers | null {
   const o = x as Record<string, unknown>;
   const langs = Array.isArray(o.langs) ? o.langs.filter((l): l is Lang => l === "de" || l === "en") : [];
   const genres = Array.isArray(o.genres) ? o.genres.filter((g): g is string => typeof g === "string").slice(0, 20) : [];
-  const moment = ["warmup", "peak", "bangers", "winddown"].includes(o.moment as string) ? (o.moment as Moment) : null;
-  const crowd = ["small", "medium", "large"].includes(o.crowd as string) ? (o.crowd as Crowd) : null;
+  const moment = MOMENTS.includes(o.moment as Moment) ? (o.moment as Moment) : null;
+  const crowd = CROWDS.includes(o.crowd as Crowd) ? (o.crowd as Crowd) : null;
   const occasion = OCCASIONS.some((oc) => oc.key === o.occasion) ? (o.occasion as OccasionKey) : "party";
+  const kind = kindOf(occasion, o.kind as KindKey)?.key;
+  const artists = Array.isArray(o.artists) ? o.artists.filter((x): x is string => typeof x === "string").slice(0, 20) : [];
   if (!langs.length || !moment || !crowd) return null;
-  return { occasion, langs: [...new Set(langs)], genres, moment, crowd };
+  return { occasion, kind, langs: [...new Set(langs)], genres, moment, crowd, artists };
+}
+
+export function parseTaste(x: unknown): Taste {
+  if (!x || typeof x !== "object") return {};
+  return Object.fromEntries(Object.entries(x).filter((e): e is [string, number] => typeof e[1] === "number" && Number.isFinite(e[1])).slice(0, 30));
+}
+
+/** Finds songs by title or artist, best matches first. */
+export function searchSongs(query: string, crowd: Crowd = "medium", limit = 12): Cue[] {
+  const plain = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f'’!?.,()]/g, "").replace(/ß/g, "ss");
+  const words = plain(query).split(/\s+/).filter(Boolean).slice(0, 8);
+  if (!words.length) return [];
+  return SONGS.map((s) => {
+    const title = plain(s.title);
+    const all = `${title} ${plain(s.artist)}`;
+    if (!words.every((w) => all.includes(w))) return null;
+    return { s, rank: (title.startsWith(words[0]) ? 0 : 2) + (all.split(/\s+/).some((x) => x.startsWith(words[0])) ? 0 : 1) - s.energy / 100 };
+  })
+    .filter((x) => !!x)
+    .sort((x, y) => x.rank - y.rank)
+    .slice(0, limit)
+    .map(({ s }) => toCue(s, crowd));
 }

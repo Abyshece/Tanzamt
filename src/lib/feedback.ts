@@ -3,6 +3,7 @@
 // Everything here lives in localStorage. Skips and cut corrections change future sets
 // on this device; sharing them between users needs a database (see api/events).
 
+import { shiftWindow } from "./fit";
 import type { Cue } from "./set-builder";
 
 type SongFeedback = { quickSkips?: number; entryAdj?: number; endAdj?: number };
@@ -10,8 +11,8 @@ type Store = Record<string, SongFeedback>;
 
 const KEY = "pawrty.feedback";
 const CONSENT_KEY = "pawrty.youtube-consent";
-const ENTRY_STEP = 5;
-const END_STEP = 10;
+export const ENTRY_STEP = 5;
+export const END_STEP = 10;
 const QUICK_SKIP_SEC = 20;
 const SKIPS_TO_DROP = 2;
 
@@ -50,14 +51,15 @@ export function droppedSongs() {
     .map(([id]) => id);
 }
 
+/** Skipped within the first seconds: not a song for this crowd. */
+export const isQuickSkip = (cue: Cue, at: number) => at - cue.entry <= QUICK_SKIP_SEC;
+
 export function noteSkip(cue: Cue, at: number) {
-  if (at - cue.entry <= QUICK_SKIP_SEC) update(cue.id, (f) => ({ ...f, quickSkips: (f.quickSkips ?? 0) + 1 }));
+  if (isQuickSkip(cue, at)) update(cue.id, (f) => ({ ...f, quickSkips: (f.quickSkips ?? 0) + 1 }));
 }
-export function noteCutEarly(cue: Cue) {
-  update(cue.id, (f) => ({ ...f, endAdj: Math.min(60, (f.endAdj ?? 0) + END_STEP) }));
-}
-export function noteCameInLate(cue: Cue) {
-  update(cue.id, (f) => ({ ...f, entryAdj: Math.max(-30, (f.entryAdj ?? 0) - ENTRY_STEP) }));
+/** Moves where a song comes in or goes out, on this device, for good. */
+export function noteTuning(id: string, { entry = 0, end = 0 }: { entry?: number; end?: number }) {
+  update(id, (f) => ({ ...f, entryAdj: (f.entryAdj ?? 0) + entry, endAdj: (f.endAdj ?? 0) + end }));
 }
 
 /** Applies this device's corrections to a fresh set. */
@@ -66,12 +68,7 @@ export function applyFeedback(cues: Cue[]): Cue[] {
   return cues.map((c) => {
     const f = s[c.id];
     if (!f) return c;
-    const adjust = <T extends { entry: number; end: number | null }>(w: T): T => ({
-      ...w,
-      entry: Math.max(0, w.entry + (f.entryAdj ?? 0)),
-      end: w.end === null ? null : w.end + (f.endAdj ?? 0),
-    });
-    return { ...adjust(c), cuts: c.cuts.map(adjust) };
+    return shiftWindow(c, { entry: f.entryAdj, end: f.endAdj });
   });
 }
 

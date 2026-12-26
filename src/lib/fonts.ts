@@ -1,4 +1,5 @@
-import { Archivo } from "next/font/google";
+import { Inter } from "next/font/google";
 
-// One family in two widths: condensed for headings (see the "display" utility), normal for text.
-export const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
+// Apple devices use their own San Francisco (first in the list in globals.css) and never
+// download this; everyone else gets Inter, which is close to it. Hence no preload.
+export const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap", preload: false });

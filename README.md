@@ -1,7 +1,11 @@
 # PAWRTY
 
-A party DJ for German and English hits. Pick occasion, languages, genres, moment and crowd size; PAWRTY builds a
-30-song set, starts each song at the chorus and crossfades between two YouTube players. The queue refills itself.
+A party DJ for German and English hits. Pick what you are celebrating and press start: PAWRTY builds a set, starts each
+song at the chorus and crossfades between two YouTube players. The queue refills itself.
+
+While it plays you can reorder, remove and add songs (from the library or with a YouTube link), jump inside a song, play
+one in full, adjust where a song comes in and goes out, change the mood from the next song on, and save the set. Two quick
+skips of the same kind of music and there is less of it from then on.
 
 ## Run it
 
@@ -18,10 +22,23 @@ set `NEXT_PUBLIC_SITE_URL`.
 | Product name | `src/lib/brand.ts` (also spelled out in the texts in `src/i18n/`) |
 | German / English texts | `src/i18n/de.ts`, `src/i18n/en.ts` |
 | How sets are picked | `src/lib/set-builder.ts` |
-| Two-deck player, crossfade, recovery | `src/lib/player-engine.ts` |
+| Two-deck player, crossfade, recovery, queue | `src/lib/player-engine.ts` |
+| Start screen / player screen | `src/components/setup.tsx`, `src/components/player.tsx` |
+| Occasions, parts of a wedding, kinds of Christmas | `src/lib/occasions.ts` |
+| Wallpaper colours | `src/lib/looks.ts` |
+| Glass | `src/lib/glass/`, `src/components/glass/` |
 | Song list you edit | `data/seed.tsv` |
 | YouTube IDs added by hand | `data/youtube-overrides.json` |
 | Generated library, don't edit | `src/data/songs.json` |
+
+## Glass
+
+The glass is a port of [Backdrop](https://github.com/Kyant0/AndroidLiquidGlass), an Android library. Chromium browsers bend
+the live page with an SVG displacement map. Safari and Firefox can't do that, so there WebGL draws the bent rim from our own
+wallpaper and the middle is a normal blur. Add `?glass` to the address to see that version in Chromium.
+
+A pane of glass inside another one only sees its parent, so buttons on sheets are flat, and glass buttons sit directly on the
+page. The wallpaper has clear edges on purpose: without them there is nothing to bend.
 
 ## Adding songs
 
@@ -36,12 +53,18 @@ are kept, and the player picks the one whose length matches the video. Lyrics th
 ## Tests
 
 `npm run build && npx next start -p 3210`, then `npm run test:engine` (needs Playwright). It drives the real page with a
-simulated YouTube player: crossfades, skipping, broken videos, stalls, network loss, iPhone mode.
+simulated YouTube player: crossfades, skipping, broken videos, stalls, network loss, iPhone mode, every way to change the
+queue, saved sets, and that nothing ever covers the players. Name scenarios to run only those: `node tests/engine.mjs queue`.
 
 ## Not done yet
 
-- No database: skips and cut corrections stay in the browser, `/api/events` counts events and drops them.
-- No accounts, saved sets or song requests.
+- No database and no accounts: saved sets, skips and adjusted clips stay in the browser, `/api/events` counts events and
+  drops them.
+- The glass was checked in Chromium only, including the version for Safari and Firefox.
 - `impressum` and `datenschutz` are drafts with marked blanks and are set to noindex.
 - Check YouTube's terms with a lawyer before launch. Commercial use, playing only parts of songs, and public events
   (GEMA) are the open questions.
+
+## Licenses
+
+Work by others is listed in `licenses/`.

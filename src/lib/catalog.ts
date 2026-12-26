@@ -38,6 +38,13 @@ export function genreCounts() {
   return out;
 }
 
+/** Every artist with songs in the library, those with the most songs first. */
+export function artists() {
+  const n = new Map<string, number>();
+  for (const s of SONGS) n.set(s.artist, (n.get(s.artist) ?? 0) + 1);
+  return [...n].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([name]) => name);
+}
+
 export function songById(id: string) {
   return SONGS.find((s) => s.id === id);
 }

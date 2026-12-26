@@ -9,11 +9,12 @@ export function WithdrawConsent({ label, done }: { label: string; done: string }
     <p>
       <button
         type="button"
+        data-look="flat"
         onClick={() => {
           withdrawConsent();
           setOk(true);
         }}
-        className="min-h-11 cursor-pointer rounded-lg border border-line px-4 hover:border-mute"
+        className="liquid"
       >
         {label}
       </button>{" "}
