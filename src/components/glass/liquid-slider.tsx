@@ -32,6 +32,9 @@ export function LiquidSlider({ label, value, max, from, to, text, disabled, onSe
 
   useEffect(() => {
     const el = root.current!;
+    // the last frame can come after React has emptied the refs
+    const bar = fill.current!;
+    const bubble = tip.current!;
     drop.current = makeDrop(thumb.current!, {
       value: 0,
       pressedScale: 1.5,
@@ -39,8 +42,8 @@ export function LiquidSlider({ label, value, max, from, to, text, disabled, onSe
         const w = el.clientWidth;
         const x = Math.max(-10, Math.min(w - 30, w * v - 20));
         const start = latest.current.max ? latest.current.from / latest.current.max : 0;
-        fill.current!.style.left = `${Math.min(start, v) * 100}%`;
-        fill.current!.style.width = `${Math.max(0, v - start) * 100}%`;
+        bar.style.left = `${Math.min(start, v) * 100}%`;
+        bar.style.width = `${Math.max(0, v - start) * 100}%`;
         return `translateX(${x}px)`;
       },
     });
@@ -50,9 +53,9 @@ export function LiquidSlider({ label, value, max, from, to, text, disabled, onSe
       return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
     };
     const show = (v: number) => {
-      tip.current!.textContent = latest.current.text(v * latest.current.max);
-      tip.current!.style.left = `${v * 100}%`;
-      tip.current!.dataset.on = "true";
+      bubble.textContent = latest.current.text(v * latest.current.max);
+      bubble.style.left = `${v * 100}%`;
+      bubble.dataset.on = "true";
     };
     let holding = false;
     const down = (e: PointerEvent) => {
@@ -70,7 +73,7 @@ export function LiquidSlider({ label, value, max, from, to, text, disabled, onSe
     const up = (e: PointerEvent) => {
       if (!holding) return;
       holding = false;
-      tip.current!.dataset.on = "false";
+      bubble.dataset.on = "false";
       if (e.type === "pointerup") latest.current.onSeek(d.target * latest.current.max);
       d.drop();
     };
