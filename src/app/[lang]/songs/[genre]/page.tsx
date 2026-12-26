@@ -9,6 +9,8 @@ import { listedGenres, songsIn } from "@/lib/catalog";
 import { fmtTime, LANGS, SEASONAL, type GenreKey } from "@/lib/genres";
 import { alternates } from "@/lib/seo";
 
+const LISTED = 200; // the biggest genres have over a thousand songs
+
 export function generateStaticParams() {
   return [...new Set(LANGS.flatMap((l) => listedGenres(l)))].map((genre) => ({ genre }));
 }
@@ -62,7 +64,7 @@ export default async function GenreSongs({ params }: PageProps<"/[lang]/songs/[g
           </tr>
         </thead>
         <tbody className="divide-y divide-line">
-          {hit.songs.map((s) => (
+          {hit.songs.slice(0, LISTED).map((s) => (
             <tr key={s.id}>
               <td className="py-3 pr-4 pl-3">
                 <span className="font-semibold">{s.title}</span> <span className="text-mute">{s.artist}</span>
@@ -76,6 +78,7 @@ export default async function GenreSongs({ params }: PageProps<"/[lang]/songs/[g
           ))}
         </tbody>
       </table>
+      {hit.songs.length > LISTED && <p className="px-3 pt-4 pb-2 text-mute">{fmt(t.rest, { n: hit.songs.length - LISTED })}</p>}
       </div>
     </div>
   );

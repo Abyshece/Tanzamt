@@ -72,7 +72,7 @@ const de = {
     pop: "Pop",
     hiphop: "Hip-Hop & R&B",
     edm: "Dance & EDM",
-    throwback: "80er, 90er & 2000er",
+    throwback: "70er bis 2000er",
     rock: "Rock-Klassiker",
     love: "Love Songs",
     christmas: "Weihnachten",
@@ -199,7 +199,7 @@ const de = {
   songsPage: {
     title: "Partysongs nach Genre",
     intro:
-      "Alle Songs, die PAWRTY spielen kann, mit dem Moment, an dem der Refrain einsetzt. Wähle ein Genre für die komplette Liste.",
+      "Alle Songs, die PAWRTY spielen kann, mit dem Moment, an dem der Refrain einsetzt. Wähle ein Genre für die bekanntesten Songs.",
     genreTitle: "Die besten {genre}-Partysongs",
     genreIntro:
       "{n} {genre}-Songs für deine Party, jeweils mit dem Zeitpunkt, an dem PAWRTY einsteigt. Starte ein Set und alle laufen direkt ab dem Refrain.",
@@ -210,6 +210,7 @@ const de = {
     cta: "Set mit diesen Songs starten",
     all: "Alle Genres",
     songsCount: "{n} Songs",
+    rest: "Dazu kommen {n} weitere Songs, die PAWRTY in deinen Sets spielt.",
   },
   footer: {
     tagline: "Ein Prototyp. Musik und Videos gehören den jeweiligen Rechteinhabern und laufen über YouTube.",

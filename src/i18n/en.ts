@@ -74,7 +74,7 @@ const en: Dict = {
     pop: "Pop",
     hiphop: "Hip-hop & R&B",
     edm: "Dance & EDM",
-    throwback: "80s, 90s & 2000s",
+    throwback: "70s to 2000s",
     rock: "Rock classics",
     love: "Love songs",
     christmas: "Christmas",
@@ -201,7 +201,7 @@ const en: Dict = {
   songsPage: {
     title: "Party songs by genre",
     intro:
-      "Every song PAWRTY can play, with the moment the chorus kicks in. Pick a genre for the full list.",
+      "Every song PAWRTY can play, with the moment the chorus kicks in. Pick a genre for the best-known songs.",
     genreTitle: "The best {genre} party songs",
     genreIntro:
       "{n} {genre} songs for your party, each with the point where PAWRTY comes in. Start a set and they all play from the chorus.",
@@ -212,6 +212,7 @@ const en: Dict = {
     cta: "Start a set with these songs",
     all: "All genres",
     songsCount: "{n} songs",
+    rest: "Plus {n} more songs that PAWRTY plays in your sets.",
   },
   footer: {
     tagline: "A prototype. Music and videos belong to their rights holders and play through YouTube.",

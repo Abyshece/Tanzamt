@@ -102,6 +102,10 @@ function matches(s: Song, a: Answers) {
   return a.genres.some((g) => inGenre(s, g));
 }
 
+/** "Dreams" by three artists is one title. */
+const titleKey = (s: Song) => s.title.toLowerCase().replace(/\(.*?\)/g, "").replace(/[^\p{L}\p{N}]+/gu, "") || s.title.toLowerCase();
+const TITLES = new Map(SONGS.map((s) => [s.id, titleKey(s)]));
+
 export type SetResult = { cues: Cue[]; seed: number; offset: number; topUp: number; poolSize: number };
 
 export function buildSet(
@@ -137,6 +141,7 @@ export function buildSet(
   const chosen: Song[] = [];
   const remaining = [...pool];
   const favourites = new Set(a.artists);
+  const titles = new Set(exclude.map((id) => TITLES.get(id)));
   const mixesChristmas = a.genres.includes(SEASONAL) && !onlyChristmas;
   const bothLangs = a.langs.length === 2 && langTotals.de > 0 && langTotals.en > 0;
 
@@ -144,20 +149,24 @@ export function buildSet(
     const target = targetEnergy(a.moment, offset + i);
     const recent = chosen.slice(-6);
     const de = chosen.filter((s) => s.lang === "de").length;
+    const lastTwo = chosen.slice(-2);
+    const christmasShare = chosen.length ? chosen.filter((c) => c.genre === SEASONAL).length / chosen.length : 0;
     let best = -Infinity;
     let bestIdx = 0;
     remaining.forEach((s, idx) => {
       let score = -Math.abs(s.energy - target) * 1.1 + rand() * 1.4;
+      score += Math.min(s.pop ?? 50, 70) * 0.018; // well-known songs first; above 70 all are hits, so sets stay varied
+      if (titles.has(TITLES.get(s.id))) score -= 8; // another version of a song that already played
       if (occasion?.tag && s.tags.includes(occasion.tag)) score += 1.2;
       if (favourites.has(s.artist)) score += 3;
       score += Math.max(-4, Math.min(2, taste[s.genre] ?? 0));
       if (mixesChristmas) {
         // spread the Christmas songs out evenly
-        const share = chosen.length ? chosen.filter((c) => c.genre === SEASONAL).length / chosen.length : 0;
-        score += (s.genre === SEASONAL ? 1 : -1) * (christmas - share) * 6;
+        score += (s.genre === SEASONAL ? 1 : -1) * (christmas - christmasShare) * 6;
       }
       if (recent.some((r) => r.artist === s.artist)) score -= 6;
-      if (chosen.slice(-2).every((r) => r.genre === s.genre) && chosen.length >= 2) score -= 0.8;
+      if (s.genre === SEASONAL && a.langs.length === 1 && s.lang === a.langs[0]) score += 2;
+      if (lastTwo.length === 2 && lastTwo.every((r) => r.genre === s.genre)) score -= 0.8;
       if (!s.sure) score -= 0.3;
       if (!exact.has(s)) score -= 4; // what was asked for comes first, fillers after
       if (bothLangs) {
@@ -171,7 +180,9 @@ export function buildSet(
         bestIdx = idx;
       }
     });
-    chosen.push(remaining.splice(bestIdx, 1)[0]);
+    const next = remaining.splice(bestIdx, 1)[0];
+    chosen.push(next);
+    titles.add(TITLES.get(next.id));
   }
 
   return { cues: chosen.map((s) => toCue(s, a.crowd)), seed, offset: offset + chosen.length, topUp, poolSize };
@@ -206,7 +217,7 @@ export function searchSongs(query: string, crowd: Crowd = "medium", limit = 12):
     const title = plain(s.title);
     const all = `${title} ${plain(s.artist)}`;
     if (!words.every((w) => all.includes(w))) return null;
-    return { s, rank: (title.startsWith(words[0]) ? 0 : 2) + (all.split(/\s+/).some((x) => x.startsWith(words[0])) ? 0 : 1) - s.energy / 100 };
+    return { s, rank: (title.startsWith(words[0]) ? 0 : 2) + (all.split(/\s+/).some((x) => x.startsWith(words[0])) ? 0 : 1) - (s.pop ?? 50) / 200 };
   })
     .filter((x) => !!x)
     .sort((x, y) => x.rank - y.rank)

@@ -19,6 +19,7 @@ export type Song = {
   exit: number | null; // seconds: where we cut out; null = play to the end
   sure: boolean; // entry/exit were timed on a version as long as the video
   cuts: { len: number; entry: number; exit: number | null; late?: boolean }[]; // one per known version length
+  pop?: number; // 0–100: how well known it is among songs of its language and decade
 };
 
 export const SONGS = songsJson as Song[];
@@ -49,8 +50,9 @@ export function songById(id: string) {
   return SONGS.find((s) => s.id === id);
 }
 
+/** The songs of a genre, the best known first. */
 export function songsIn(lang: Lang, genre: string) {
-  return SONGS.filter((s) => s.lang === lang && inGenre(s, genre)).sort((a, b) => b.energy - a.energy || a.title.localeCompare(b.title));
+  return SONGS.filter((s) => s.lang === lang && inGenre(s, genre)).sort((a, b) => (b.pop ?? 50) - (a.pop ?? 50) || a.title.localeCompare(b.title));
 }
 
 /** Genres with enough songs to deserve a public list page. */

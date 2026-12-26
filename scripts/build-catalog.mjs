@@ -3,12 +3,14 @@
 //
 //   1. YouTube video IDs: Wikidata (property P1651), then data/youtube-overrides.json.
 //      Every ID is checked with YouTube's public oEmbed endpoint, which fails for
-//      removed, private or non-embeddable videos.
+//      removed, private or non-embeddable videos. Wikidata also lists other artists'
+//      versions of a song, so its videos must name the artist too.
 //   2. IN / OUT points: synced (time-stamped) lyrics from LRCLIB. Lines that repeat
 //      mark the chorus; the set starts at the first chorus and ends after a later one.
 //      LRCLIB has several versions of most songs (album, radio edit, music video). All
 //      their cuts are kept; the player uses the one that matches the video's length.
 //      Lyrics are analysed in memory; only time stamps and hashes are cached.
+//   3. How well known a song is, from data/popularity.json (0–100, optional).
 //
 // Run: NODE_USE_ENV_PROXY=1 node scripts/build-catalog.mjs   (results cached in data/.cache)
 
@@ -80,7 +82,8 @@ async function wikidataIds() {
   for (let i = 0; i < artistNames.length; i += 40) {
     const chunk = artistNames.slice(i, i + 40);
     const values = chunk
-      .flatMap((n) => [`"${n.replace(/"/g, '\\"')}"@en`, `"${n.replace(/"/g, '\\"')}"@de`])
+      .map((n) => n.replace(/["\\]/g, "\\$&")) // quotes, and the backslash in "Axwell /\\ Ingrosso"
+      .flatMap((n) => [`"${n}"@en`, `"${n}"@de`])
       .join(" ");
     const q = `SELECT ?name ?songLabel ?yt WHERE {
       VALUES ?name { ${values} }
@@ -88,9 +91,11 @@ async function wikidataIds() {
       ?song wdt:P175 ?perf ; wdt:P1651 ?yt ; rdfs:label ?songLabel .
       FILTER(LANG(?songLabel) IN ("en","de"))
     }`;
-    const res = await cached(`wd-${i}-${chunk.length}`, () =>
-      getJSON("https://query.wikidata.org/sparql?format=json&query=" + encodeURIComponent(q)),
-    );
+    const res = await cached(`wd-${i}-${chunk.length}`, async () => {
+      const r = await getJSON("https://query.wikidata.org/sparql?format=json&query=" + encodeURIComponent(q));
+      if (r.__status) throw new Error("Wikidata is busy. Run the script again in a while."); // must not be cached
+      return r;
+    });
     for (const b of res?.results?.bindings ?? [])
       out.push({ artist: b.name.value, title: b.songLabel.value, yt: b.yt.value });
     await sleep(1200);
@@ -119,6 +124,12 @@ function titleMatches(song, ytTitle) {
   if (!t.length) return ` ${y} `.includes(` ${own} `) || (together(own).length > 2 && together(y).includes(together(own)));
   const hit = t.filter((w) => y.includes(w)).length;
   return hit / t.length >= 0.6;
+}
+/** The artist (or one of them) is named in the video's title or channel. */
+function artistMatches(song, o) {
+  const flat = (x) => norm(x.replace(/[()[\]]/g, " ").replace(/[$]/g, "s")).replace(/ /g, "").replace(/^the/, "");
+  const y = flat(`x ${o.title} ${o.author}`);
+  return song.artist.split(/ & |, | feat\.? | x /i).some((a) => flat(a) && y.includes(flat(a)));
 }
 /** Instrumentals, remixes and the like: only used when a song has no normal version. */
 const isOtherVersion = (ytTitle) => /instrumental|karaoke|remix|choreograph|b-side|acoustic|\blive\b/i.test(ytTitle);
@@ -268,6 +279,10 @@ const overrides = fs.existsSync(path.join(ROOT, "data/youtube-overrides.json"))
   ? JSON.parse(fs.readFileSync(path.join(ROOT, "data/youtube-overrides.json"), "utf8"))
   : {};
 
+const popularity = fs.existsSync(path.join(ROOT, "data/popularity.json"))
+  ? JSON.parse(fs.readFileSync(path.join(ROOT, "data/popularity.json"), "utf8"))
+  : {};
+
 const wd = await wikidataIds();
 console.log(`Wikidata returned ${wd.length} song→video links for ${artistNames.length} artist names`);
 
@@ -276,10 +291,12 @@ async function each(items, n, fn) {
   const todo = [...items];
   await Promise.all(Array.from({ length: n }, async () => { while (todo.length) await fn(todo.shift()); }));
 }
+const chosen = (s) => (overrides[s.id] ? [].concat(overrides[s.id]) : []);
 const candidates = (s) => [
   ...new Set([
-    ...(overrides[s.id] ? [].concat(overrides[s.id]) : []),
-    ...wd.filter((w) => s.artist.includes(w.artist) && norm(w.title) === norm(s.title)).map((w) => w.yt),
+    ...chosen(s),
+    // with two videos picked by hand there is a fallback already
+    ...(chosen(s).length > 1 ? [] : wd.filter((w) => s.artist.includes(w.artist) && norm(w.title) === norm(s.title)).map((w) => w.yt)),
   ]),
 ];
 // Ask ahead for what isn't cached yet. LRCLIB refuses more than about two requests at a time.
@@ -293,7 +310,7 @@ for (const s of seed) {
   const found = [];
   for (const id of candidates(s)) {
     const o = await oembed(id);
-    if (o.ok && titleMatches(s, o.title)) found.push({ id, other: isOtherVersion(o.title) }); // never trust an ID whose YouTube title doesn't match
+    if (o.ok && titleMatches(s, o.title) && (chosen(s).includes(id) || artistMatches(s, o))) found.push({ id, other: isOtherVersion(o.title) }); // never trust an ID whose YouTube title doesn't match
   }
   const normal = found.filter((f) => !f.other);
   const ids = (normal.length ? normal : found).map((f) => f.id);
@@ -326,13 +343,14 @@ for (const s of seed) {
     exit: cut ? cut.exit : 105,
     sure: !!cut && !cut.late && pair.status === "matched",
     cuts,
+    ...(popularity[s.id] === undefined ? {} : { pop: popularity[s.id] }),
   });
 }
 console.log("lyric timing vs. video length:", tally);
 console.log(`title is sung inside the window: ${titleCheck.inWindow}, not: ${titleCheck.missed.length} (${titleCheck.missed.join("; ")})`);
 
 if (busy) console.log(`LRCLIB was too busy for ${busy} songs. Run the script again to time them.`);
-fs.writeFileSync(path.join(ROOT, "src/data/songs.json"), JSON.stringify(out, null, 1) + "\n");
+fs.writeFileSync(path.join(ROOT, "src/data/songs.json"), "[\n" + out.map((s) => JSON.stringify(s)).join(",\n") + "\n]\n");
 fs.writeFileSync(
   path.join(CACHE, "missing.tsv"),
   missing.map((s) => [s.id, s.title, s.artist].join("\t")).join("\n") + "\n",

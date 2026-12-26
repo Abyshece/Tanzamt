@@ -364,8 +364,19 @@ scenarios.christmas = async (check) => { // ---------- what ends up in a set ---
   check("a Christmas party mixes them in", party > 0.25 && party < 0.55, `${Math.round(party * 100)} %`);
   const all = await ask({ ...xmas, kind: "xmas-all", genres: ["christmas"] });
   check("Christmas songs only means only those", share(all) === 1, `${all.length} songs`);
-  const more = await ask({ ...xmas, kind: "xmas-all", genres: ["christmas"] }, all.map((c) => c.id));
-  check("and it goes on when all of them were played", more.length > 10 && share(more) === 1, `${more.length} songs`);
+  const played = all.map((c) => c.id);
+  const further = [];
+  for (let i = 0; i < 5; i++) {
+    const next = await ask({ ...xmas, kind: "xmas-all", genres: ["christmas"] }, played);
+    further.push(next);
+    played.push(...next.map((c) => c.id));
+  }
+  check("and it goes on when all of them were played", further.every((c) => c.length > 10 && share(c) === 1) && new Set(played).size < played.length, `${further.map((c) => c.length).join(", ")} songs`);
+  for (const lang of ["de", "en"]) {
+    const own = await ask({ ...xmas, kind: "xmas-all", langs: [lang], genres: ["christmas"] });
+    const n = own.filter((c) => c.lang === lang).length;
+    check(`mostly the chosen language at Christmas (${lang})`, n > own.length / 2, `${n} of ${own.length}`);
+  }
   const abba = await Promise.all(Array.from({ length: 6 }, () => ask({ ...base, langs: ["en"], artists: ["ABBA"] })));
   check("favourite artists come up", abba.every((c) => c.some((x) => x.artist === "ABBA")));
   const calm = await ask({ ...base, moment: "background" });

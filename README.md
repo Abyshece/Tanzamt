@@ -47,7 +47,11 @@ page. The wallpaper has clear edges on purpose: without them there is nothing to
    lower case with dashes; `data/.cache/missing.tsv` lists the exact keys after a build. For many songs at once,
    `scripts/find-videos.mjs` looks through the artists' official channels and checks what it finds. Look over the
    result: studio versions and official videos belong first, live recordings and remixes don't.
-3. `npm run catalog`. IDs whose YouTube title doesn't match the song are rejected.
+3. Optional: how well known the song is, from 0 to 100, in `data/popularity.json` (same key). It is the song's place
+   among songs of its language and decade, taken from Deezer. Sets prefer well-known songs; without a value a song
+   counts as average.
+4. `npm run catalog`. IDs whose YouTube title doesn't match the song are rejected, and videos from Wikidata must also
+   name the artist (it lists covers too).
 
 Cut points come from time-stamped lyrics (LRCLIB): the lines that repeat are the chorus. Several versions of each song
 are kept, and the player picks the one whose length matches the video. Lyrics themselves are not stored.
