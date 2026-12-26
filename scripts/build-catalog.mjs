@@ -45,7 +45,7 @@ async function getJSON(url, { tries = 4 } = {}) {
   for (let i = 0; i < tries; i++) {
     const r = await fetch(url, { headers: UA });
     if (r.status === 429 || r.status >= 500) {
-      await sleep(2000 * (i + 1));
+      await sleep(Number(r.headers.get("retry-after")) * 1000 || 2000 * (i + 1));
       continue;
     }
     if (!r.ok) return { __status: r.status };
@@ -101,23 +101,25 @@ async function wikidataIds() {
 // ---------- 3. oEmbed check ----------
 async function oembed(id) {
   return cached(`oe-${id}`, async () => {
-    const r = await fetch(
+    const j = await getJSON(
       `https://www.youtube.com/oembed?format=json&url=${encodeURIComponent("https://www.youtube.com/watch?v=" + id)}`,
-      { headers: UA },
     );
-    if (!r.ok) return { ok: false, status: r.status };
-    const j = await r.json();
+    // "too many requests" says nothing about the video, so it must not be cached
+    if (j.__status === 429 || j.__status >= 500) throw new Error("YouTube is busy. Run the script again in a while.");
+    if (j.__status) return { ok: false, status: j.__status };
     return { ok: true, title: j.title, author: j.author_name };
   });
 }
+
 function titleMatches(song, ytTitle) {
-  const t = norm(song.title).split(" ").filter((w) => w.length > 2);
-  const y = norm(ytTitle);
-  if (!t.length) return y.includes(norm(song.title));
+  const own = norm(song.title);
+  const t = own.split(" ").filter((w) => w.length > 2);
+  const y = norm(ytTitle.replace(/[()[\]]/g, " ")); // the song's name can be in brackets
+  const together = (x) => x.replace(/ /g, ""); // Y.M.C.A. is also written YMCA
+  if (!t.length) return ` ${y} `.includes(` ${own} `) || (together(own).length > 2 && together(y).includes(together(own)));
   const hit = t.filter((w) => y.includes(w)).length;
   return hit / t.length >= 0.6;
 }
-
 /** Instrumentals, remixes and the like: only used when a song has no normal version. */
 const isOtherVersion = (ytTitle) => /instrumental|karaoke|remix|choreograph|b-side|acoustic|\blive\b/i.test(ytTitle);
 
@@ -144,21 +146,19 @@ async function lyricVersions(song) {
   return cached(`lrct-${song.id}`, async () => {
     const a = song.artist.split(/ & |, /)[0];
     const plain = song.title.replace(/\(.*?\)/g, "").trim() || song.title;
-    const urls = [
-      `https://lrclib.net/api/search?track_name=${encodeURIComponent(plain)}&artist_name=${encodeURIComponent(a)}`,
-      `https://lrclib.net/api/search?q=${encodeURIComponent(`${plain} ${a}`)}`,
-    ];
+    // an answer lost to the request limit must not be cached as "no timing known"
+    const ask = async (path) => {
+      const r = await getJSON("https://lrclib.net/api/" + path);
+      if (r.__status === 429 || r.__status >= 500) throw new Error("LRCLIB is busy");
+      return r;
+    };
     const found = new Map();
-    const exact = await getJSON(
-      `https://lrclib.net/api/get?artist_name=${encodeURIComponent(a)}&track_name=${encodeURIComponent(song.title)}`,
-    );
-    if (!exact.__status && exact.syncedLyrics) found.set(exact.id, exact);
-    for (const u of urls) {
-      const r = await getJSON(u);
-      if (!Array.isArray(r)) continue;
-      for (const x of r)
+    const add = (list) => {
+      for (const x of Array.isArray(list) ? list : [])
         if (x.syncedLyrics && titleMatches(song, x.trackName) && norm(x.artistName).includes(norm(a).split(" ").at(-1))) found.set(x.id, x);
-    }
+    };
+    add(await ask(`search?q=${encodeURIComponent(`${plain} ${a}`)}`));
+    if (found.size < 3) add(await ask(`search?track_name=${encodeURIComponent(plain)}&artist_name=${encodeURIComponent(a)}`));
     await sleep(150);
     return [...found.values()].map((x) => ({ duration: x.duration, lines: parseLrc(x.syncedLyrics, norm(song.title)) }));
   });
@@ -271,17 +271,27 @@ const overrides = fs.existsSync(path.join(ROOT, "data/youtube-overrides.json"))
 const wd = await wikidataIds();
 console.log(`Wikidata returned ${wd.length} song→video links for ${artistNames.length} artist names`);
 
+/** Runs `fn` for every item, `n` at a time. */
+async function each(items, n, fn) {
+  const todo = [...items];
+  await Promise.all(Array.from({ length: n }, async () => { while (todo.length) await fn(todo.shift()); }));
+}
+const candidates = (s) => [
+  ...new Set([
+    ...(overrides[s.id] ? [].concat(overrides[s.id]) : []),
+    ...wd.filter((w) => s.artist.includes(w.artist) && norm(w.title) === norm(s.title)).map((w) => w.yt),
+  ]),
+];
+// Ask ahead for what isn't cached yet. LRCLIB refuses more than about two requests at a time.
+let busy = 0;
+await each(seed.flatMap(candidates), 6, oembed);
+await each(seed.filter((s) => candidates(s).length), 2, (s) => lyricVersions(s).catch(() => busy++));
+
 const out = [];
 const missing = [];
 for (const s of seed) {
-  const cands = [
-    ...(overrides[s.id] ? [].concat(overrides[s.id]) : []),
-    ...wd
-      .filter((w) => s.artist.includes(w.artist) && norm(w.title) === norm(s.title))
-      .map((w) => w.yt),
-  ];
   const found = [];
-  for (const id of [...new Set(cands)]) {
+  for (const id of candidates(s)) {
     const o = await oembed(id);
     if (o.ok && titleMatches(s, o.title)) found.push({ id, other: isOtherVersion(o.title) }); // never trust an ID whose YouTube title doesn't match
   }
@@ -291,7 +301,7 @@ for (const s of seed) {
     missing.push(s);
     continue;
   }
-  const versions = await lyricVersions(s);
+  const versions = await lyricVersions(s).catch(() => []);
   const pair = pairUp(ids, versions);
   const cut = pair.lrc ? findCut(pair.lrc) : null;
   // one cut per distinct length; the player picks by the real video length at load time
@@ -321,6 +331,7 @@ for (const s of seed) {
 console.log("lyric timing vs. video length:", tally);
 console.log(`title is sung inside the window: ${titleCheck.inWindow}, not: ${titleCheck.missed.length} (${titleCheck.missed.join("; ")})`);
 
+if (busy) console.log(`LRCLIB was too busy for ${busy} songs. Run the script again to time them.`);
 fs.writeFileSync(path.join(ROOT, "src/data/songs.json"), JSON.stringify(out, null, 1) + "\n");
 fs.writeFileSync(
   path.join(CACHE, "missing.tsv"),

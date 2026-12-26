@@ -42,9 +42,11 @@ page. The wallpaper has clear edges on purpose: without them there is nothing to
 
 ## Adding songs
 
-1. Add a line to `data/seed.tsv` (tab separated).
+1. Add a line at the end of `data/seed.tsv` (tab separated).
 2. If Wikidata has no video for it, add the ID to `data/youtube-overrides.json`. The key is title plus first artist in
-   lower case with dashes; `data/.cache/missing.tsv` lists the exact keys after a build.
+   lower case with dashes; `data/.cache/missing.tsv` lists the exact keys after a build. For many songs at once,
+   `scripts/find-videos.mjs` looks through the artists' official channels and checks what it finds. Look over the
+   result: studio versions and official videos belong first, live recordings and remixes don't.
 3. `npm run catalog`. IDs whose YouTube title doesn't match the song are rejected.
 
 Cut points come from time-stamped lyrics (LRCLIB): the lines that repeat are the chorus. Several versions of each song
